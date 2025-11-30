@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C335AA38-E790-4CD9-92EE-8101CAF94935}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Claro.SIOP.Negocios</RootNamespace>
+    <AssemblyName>Claro.SIOP.Negocios</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="log4net">
+      <HintPath>bin\Debug\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="clbcActualizacionFecha.cs" />
+    <Compile Include="clbcAjusteMasivo.cs" />
+    <Compile Include="clbcArchEstructura.cs" />
+    <Compile Include="clbcArchPlantilla.cs" />
+    <Compile Include="clbcATM.cs" />
+    <Compile Include="ClbcAuditProcess.cs" />
+    <Compile Include="clbcAuditReportConcil.cs" />
+    <Compile Include="clbcBssBillingManagement.cs" />
+    <Compile Include="clbcCac.cs" />
+    <Compile Include="clbcCamposArchivo.cs" />
+    <Compile Include="clbcCiclo.cs" />
+    <Compile Include="clbcCliente.cs" />
+    <Compile Include="clbcComision.cs" />
+    <Compile Include="clbcConsultaCliente.cs" />
+    <Compile Include="clbcConsultaLineaCuenta.cs" />
+    <Compile Include="clbcConsultaLineaCuentaCBIO.cs" />
+    <Compile Include="clbcContractSearch.cs" />
+    <Compile Include="clbcCreacionOCC.cs" />
+    <Compile Include="clbcCuentaSap.cs" />
+    <Compile Include="clbcEliminaOCC.cs" />
+    <Compile Include="clbcEntidad.cs" />
+    <Compile Include="clbcEntidadRec.cs" />
+    <Compile Include="clbcEnvioCorreo.cs" />
+    <Compile Include="clbcEstado.cs" />
+    <Compile Include="clbcEstadoCuenta.cs" />
+    <Compile Include="clbcFecha.cs" />
+    <Compile Include="clbcFinanciamiento.cs" />
+    <Compile Include="clbcFinanciamiento_OAC.cs" />
+    <Compile Include="clbcFinanciamiento_SIOP.cs" />
+    <Compile Include="clbcInOut.cs" />
+    <Compile Include="clbcInsertaOCCCBIO.cs" />
+    <Compile Include="clbcLogProceso.cs" />
+    <Compile Include="clbcMedioPago.cs" />
+    <Compile Include="clbcMoneda.cs" />
+    <Compile Include="clbcMontoAjuste.cs" />
+    <Compile Include="clbcOCC.cs" />
+    <Compile Include="clbcOperador.cs" />
+    <Compile Include="clbcPagosDoblesMasivo.cs" />
+    <Compile Include="clbcParametro.cs" />
+    <Compile Include="clbcPlataforma.cs" />
+    <Compile Include="clbcPortabilidad.cs" />
+    <Compile Include="clbcPrebilling.cs" />
+    <Compile Include="clbcPrefijo.cs" />
+    <Compile Include="clbcProducto.cs" />
+    <Compile Include="clbcReglasFinanciamiento.cs" />
+    <Compile Include="clbcReglasFin_DecisionDet.cs" />
+    <Compile Include="clbcReglasFin_Roaming.cs" />
+    <Compile Include="clbcReglasFin_RoamingDet.cs" />
+    <Compile Include="clbcRelacionEntidadRec.cs" />
+    <Compile Include="clbcReporteSeguimiento.cs" />
+    <Compile Include="clbcReprocConcilCajas.cs" />
+    <Compile Include="clbcReprocesoConciliacion.cs" />
+    <Compile Include="clbcSeguridadNegocios.cs" />
+    <Compile Include="clbcServicio.cs" />
+    <Compile Include="clbcTipoPago.cs" />
+    <Compile Include="clbcSolicitud.cs" />
+    <Compile Include="clbcSeguimiento.cs" />
+    <Compile Include="clbcConsolidadoConciliacion.cs" />
+    <Compile Include="clbcValidaCuentaMigradaOCC.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Claro.SIOP.Common\Claro.SIOP.Common.csproj">
+      <Project>{1CA37F05-F78D-48C3-AEB8-88DE020A8681}</Project>
+      <Name>Claro.SIOP.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Claro.SIOP.Datos\Claro.SIOP.Datos.csproj">
+      <Project>{120A4E7F-869C-4DE2-97B9-DB534B2A9B6D}</Project>
+      <Name>Claro.SIOP.Datos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Claro.SIOP.Entidades\Claro.SIOP.Entidades.csproj">
+      <Project>{33DB7E83-C77A-4BBC-89E0-80157A323255}</Project>
+      <Name>Claro.SIOP.Entidades</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Claro.SIOP.SAP\Claro.SIOP.SAP.csproj">
+      <Project>{24D67FB6-1671-4705-90CD-8B05E84C9EFA}</Project>
+      <Name>Claro.SIOP.SAP</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Claro.SIOP.WS\Claro.SIOP.WS.csproj">
+      <Project>{BFBDAE49-0A96-40FA-A675-ED6D6ED25A94}</Project>
+      <Name>Claro.SIOP.WS</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

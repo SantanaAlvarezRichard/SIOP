@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DiscoveryClientResultsFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Results>
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://limdesosbv05.tim.com.pe:8909/OAC_Services/Inquiry/ConsultaEstadoCuenta?SCHEMA/Utilities/xsd/Audit" filename="Audit.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.ContractReference" url="http://limdesosbv05.tim.com.pe:8909/OAC_Services/Inquiry/ConsultaEstadoCuenta?wsdl" filename="ConsultaEstadoCuenta.wsdl" />
+  </Results>
+</DiscoveryClientResultsFile>

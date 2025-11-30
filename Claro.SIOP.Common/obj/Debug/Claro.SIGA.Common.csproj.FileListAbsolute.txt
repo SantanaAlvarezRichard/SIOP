@@ -1,0 +1,5 @@
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Common\bin\Debug\Claro.SIGA.Common.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Common\bin\Debug\Claro.SIGA.Common.pdb
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Common\obj\Debug\ResolveAssemblyReference.cache
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Common\obj\Debug\Claro.SIGA.Common.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Common\obj\Debug\Claro.SIGA.Common.pdb

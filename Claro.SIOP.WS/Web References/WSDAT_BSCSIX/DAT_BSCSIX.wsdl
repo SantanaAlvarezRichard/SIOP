@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WL5G3N0:definitions xmlns:WL5G3N9="http://claro.com.pe/esb/data/generico/claroGenericHeader/v1/" xmlns:WL5G3N2="http://claro.com.pe/esb/message/bscsix/obtenerNumTelefonoCoid/v1/" xmlns:WL5G3N5="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:WL5G3N11="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:WL5G3N6="http://claro.com.pe/esb/message/bscsix/infoClientePortado/v1/" xmlns:WL5G3N8="http://claro.com.pe/esb/data/generico/claroFault/v1/" xmlns:WL5G3N1="http://claro.com.pe/esb/message/bscsix/obtenerPenalidadCancelacion/v1/" xmlns:WL5G3N7="http://claro.com.pe/esb/message/bscsix/infoClienteLinea/v1/" xmlns:WL5G3N10="http://claro.com.pe/esb/postventa/bscsix/v1/" xmlns:WL5G3N3="http://claro.com.pe/esb/message/bscsix/obtenerProductosXCustomer/v1/" xmlns:WL5G3N4="http://claro.com.pe/esb/message/bscsix/obtenerEstadoPo/v1/" name="DAT_BSCSIX" targetNamespace="http://claro.com.pe/esb/postventa/bscsix/v1/" xmlns:WL5G3N0="http://schemas.xmlsoap.org/wsdl/">
+  <WL5G3N0:types>
+    <schema xmlns:tns="http://claro.com.pe/esb/postventa/bscsix/v1/" xmlns:ns2="http://claro.com.pe/esb/message/bscsix/obtenerNumTelefonoCoid/v1/" xmlns:header="http://claro.com.pe/esb/data/generico/claroGenericHeader/v1/" xmlns:ns6="http://claro.com.pe/esb/message/bscsix/infoClientePortado/v1/" xmlns:fault="http://claro.com.pe/esb/data/generico/claroFault/v1/" xmlns:ns3="http://claro.com.pe/esb/message/bscsix/obtenerProductosXCustomer/v1/" xmlns:WL5G3N11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ns7="http://claro.com.pe/esb/message/bscsix/infoClienteLinea/v1/" xmlns:soap11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:ns5="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:ns4="http://claro.com.pe/esb/message/bscsix/obtenerEstadoPo/v1/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:ns1="http://claro.com.pe/esb/message/bscsix/obtenerPenalidadCancelacion/v1/" xmlns:WL5G3N12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns="http://www.w3.org/2001/XMLSchema">
+      <import schemaLocation="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService?SCHEMA%2FDAT_BSCSIX%2FSRV_BSCSIX%2FResources%2FXSD%2FobtenerPenalidadCancelacion_v1" namespace="http://claro.com.pe/esb/message/bscsix/obtenerPenalidadCancelacion/v1/" />
+    </schema>
+    <schema xmlns:tns="http://claro.com.pe/esb/postventa/bscsix/v1/" xmlns:ns2="http://claro.com.pe/esb/message/bscsix/obtenerNumTelefonoCoid/v1/" xmlns:header="http://claro.com.pe/esb/data/generico/claroGenericHeader/v1/" xmlns:ns6="http://claro.com.pe/esb/message/bscsix/infoClientePortado/v1/" xmlns:fault="http://claro.com.pe/esb/data/generico/claroFault/v1/" xmlns:ns3="http://claro.com.pe/esb/message/bscsix/obtenerProductosXCustomer/v1/" xmlns:WL5G3N11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ns7="http://claro.com.pe/esb/message/bscsix/infoClienteLinea/v1/" xmlns:soap11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:ns5="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:ns4="http://claro.com.pe/esb/message/bscsix/obtenerEstadoPo/v1/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:ns1="http://claro.com.pe/esb/message/bscsix/obtenerPenalidadCancelacion/v1/" xmlns:WL5G3N12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns="http://www.w3.org/2001/XMLSchema">
+      <import schemaLocation="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService?SCHEMA%2FDAT_BSCSIX%2FSRV_BSCSIX%2FResources%2FXSD%2FobtenerNumTelefonoCoid_v1" namespace="http://claro.com.pe/esb/message/bscsix/obtenerNumTelefonoCoid/v1/" />
+    </schema>
+    <schema xmlns:tns="http://claro.com.pe/esb/postventa/bscsix/v1/" xmlns:ns2="http://claro.com.pe/esb/message/bscsix/obtenerNumTelefonoCoid/v1/" xmlns:header="http://claro.com.pe/esb/data/generico/claroGenericHeader/v1/" xmlns:ns6="http://claro.com.pe/esb/message/bscsix/infoClientePortado/v1/" xmlns:fault="http://claro.com.pe/esb/data/generico/claroFault/v1/" xmlns:ns3="http://claro.com.pe/esb/message/bscsix/obtenerProductosXCustomer/v1/" xmlns:WL5G3N11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ns7="http://claro.com.pe/esb/message/bscsix/infoClienteLinea/v1/" xmlns:soap11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:ns5="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:ns4="http://claro.com.pe/esb/message/bscsix/obtenerEstadoPo/v1/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:ns1="http://claro.com.pe/esb/message/bscsix/obtenerPenalidadCancelacion/v1/" xmlns:WL5G3N12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns="http://www.w3.org/2001/XMLSchema">
+      <import schemaLocation="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService?SCHEMA%2FDAT_BSCSIX%2FSRV_BSCSIX%2FResources%2FXSD%2FobtenerProductosXCustomer_v1" namespace="http://claro.com.pe/esb/message/bscsix/obtenerProductosXCustomer/v1/" />
+    </schema>
+    <schema xmlns:tns="http://claro.com.pe/esb/postventa/bscsix/v1/" xmlns:ns2="http://claro.com.pe/esb/message/bscsix/obtenerNumTelefonoCoid/v1/" xmlns:header="http://claro.com.pe/esb/data/generico/claroGenericHeader/v1/" xmlns:ns6="http://claro.com.pe/esb/message/bscsix/infoClientePortado/v1/" xmlns:fault="http://claro.com.pe/esb/data/generico/claroFault/v1/" xmlns:ns3="http://claro.com.pe/esb/message/bscsix/obtenerProductosXCustomer/v1/" xmlns:WL5G3N11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ns7="http://claro.com.pe/esb/message/bscsix/infoClienteLinea/v1/" xmlns:soap11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:ns5="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:ns4="http://claro.com.pe/esb/message/bscsix/obtenerEstadoPo/v1/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:ns1="http://claro.com.pe/esb/message/bscsix/obtenerPenalidadCancelacion/v1/" xmlns:WL5G3N12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns="http://www.w3.org/2001/XMLSchema">
+      <import schemaLocation="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService?SCHEMA%2FDAT_BSCSIX%2FSRV_BSCSIX%2FResources%2FXSD%2FobtenerEstadoPo_v1" namespace="http://claro.com.pe/esb/message/bscsix/obtenerEstadoPo/v1/" />
+    </schema>
+    <schema xmlns:tns="http://claro.com.pe/esb/postventa/bscsix/v1/" xmlns:ns2="http://claro.com.pe/esb/message/bscsix/obtenerNumTelefonoCoid/v1/" xmlns:header="http://claro.com.pe/esb/data/generico/claroGenericHeader/v1/" xmlns:ns6="http://claro.com.pe/esb/message/bscsix/infoClientePortado/v1/" xmlns:fault="http://claro.com.pe/esb/data/generico/claroFault/v1/" xmlns:ns3="http://claro.com.pe/esb/message/bscsix/obtenerProductosXCustomer/v1/" xmlns:WL5G3N11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ns7="http://claro.com.pe/esb/message/bscsix/infoClienteLinea/v1/" xmlns:soap11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:ns5="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:ns4="http://claro.com.pe/esb/message/bscsix/obtenerEstadoPo/v1/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:ns1="http://claro.com.pe/esb/message/bscsix/obtenerPenalidadCancelacion/v1/" xmlns:WL5G3N12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns="http://www.w3.org/2001/XMLSchema">
+      <import schemaLocation="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService?SCHEMA%2FDAT_BSCSIX%2FSRV_BSCSIX%2FResources%2FXSD%2FspGetLineasContrato_v1" namespace="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" />
+    </schema>
+    <schema xmlns:tns="http://claro.com.pe/esb/postventa/bscsix/v1/" xmlns:ns2="http://claro.com.pe/esb/message/bscsix/obtenerNumTelefonoCoid/v1/" xmlns:header="http://claro.com.pe/esb/data/generico/claroGenericHeader/v1/" xmlns:ns6="http://claro.com.pe/esb/message/bscsix/infoClientePortado/v1/" xmlns:fault="http://claro.com.pe/esb/data/generico/claroFault/v1/" xmlns:ns3="http://claro.com.pe/esb/message/bscsix/obtenerProductosXCustomer/v1/" xmlns:WL5G3N11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ns7="http://claro.com.pe/esb/message/bscsix/infoClienteLinea/v1/" xmlns:soap11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:ns5="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:ns4="http://claro.com.pe/esb/message/bscsix/obtenerEstadoPo/v1/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:ns1="http://claro.com.pe/esb/message/bscsix/obtenerPenalidadCancelacion/v1/" xmlns:WL5G3N12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns="http://www.w3.org/2001/XMLSchema">
+      <import schemaLocation="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService?SCHEMA%2FDAT_BSCSIX%2FSRV_BSCSIX%2FResources%2FXSD%2FinfoClientePortado_v1" namespace="http://claro.com.pe/esb/message/bscsix/infoClientePortado/v1/" />
+    </schema>
+    <schema xmlns:tns="http://claro.com.pe/esb/postventa/bscsix/v1/" xmlns:ns2="http://claro.com.pe/esb/message/bscsix/obtenerNumTelefonoCoid/v1/" xmlns:header="http://claro.com.pe/esb/data/generico/claroGenericHeader/v1/" xmlns:ns6="http://claro.com.pe/esb/message/bscsix/infoClientePortado/v1/" xmlns:fault="http://claro.com.pe/esb/data/generico/claroFault/v1/" xmlns:ns3="http://claro.com.pe/esb/message/bscsix/obtenerProductosXCustomer/v1/" xmlns:WL5G3N11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ns7="http://claro.com.pe/esb/message/bscsix/infoClienteLinea/v1/" xmlns:soap11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:ns5="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:ns4="http://claro.com.pe/esb/message/bscsix/obtenerEstadoPo/v1/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:ns1="http://claro.com.pe/esb/message/bscsix/obtenerPenalidadCancelacion/v1/" xmlns:WL5G3N12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns="http://www.w3.org/2001/XMLSchema">
+      <import schemaLocation="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService?SCHEMA%2FDAT_BSCSIX%2FSRV_BSCSIX%2FResources%2FXSD%2FinfoClienteLinea_v1" namespace="http://claro.com.pe/esb/message/bscsix/infoClienteLinea/v1/" />
+    </schema>
+    <schema xmlns:tns="http://claro.com.pe/esb/postventa/bscsix/v1/" xmlns:ns2="http://claro.com.pe/esb/message/bscsix/obtenerNumTelefonoCoid/v1/" xmlns:header="http://claro.com.pe/esb/data/generico/claroGenericHeader/v1/" xmlns:ns6="http://claro.com.pe/esb/message/bscsix/infoClientePortado/v1/" xmlns:fault="http://claro.com.pe/esb/data/generico/claroFault/v1/" xmlns:ns3="http://claro.com.pe/esb/message/bscsix/obtenerProductosXCustomer/v1/" xmlns:WL5G3N11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ns7="http://claro.com.pe/esb/message/bscsix/infoClienteLinea/v1/" xmlns:soap11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:ns5="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:ns4="http://claro.com.pe/esb/message/bscsix/obtenerEstadoPo/v1/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:ns1="http://claro.com.pe/esb/message/bscsix/obtenerPenalidadCancelacion/v1/" xmlns:WL5G3N12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns="http://www.w3.org/2001/XMLSchema">
+      <import schemaLocation="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService?SCHEMA%2FDAT_BSCSIX%2FSRV_BSCSIX%2FResources%2FXSD%2FClaroGenericHeaders_v1" namespace="http://claro.com.pe/esb/data/generico/claroGenericHeader/v1/" />
+    </schema>
+    <xsd:schema xmlns:tns="http://claro.com.pe/esb/postventa/bscsix/v1/" xmlns:ns2="http://claro.com.pe/esb/message/bscsix/obtenerNumTelefonoCoid/v1/" xmlns:header="http://claro.com.pe/esb/data/generico/claroGenericHeader/v1/" xmlns:ns6="http://claro.com.pe/esb/message/bscsix/infoClientePortado/v1/" xmlns:fault="http://claro.com.pe/esb/data/generico/claroFault/v1/" xmlns:ns3="http://claro.com.pe/esb/message/bscsix/obtenerProductosXCustomer/v1/" xmlns:WL5G3N11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ns7="http://claro.com.pe/esb/message/bscsix/infoClienteLinea/v1/" xmlns:soap11="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:ns5="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:ns4="http://claro.com.pe/esb/message/bscsix/obtenerEstadoPo/v1/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:ns1="http://claro.com.pe/esb/message/bscsix/obtenerPenalidadCancelacion/v1/" xmlns:WL5G3N12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <xsd:import schemaLocation="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService?SCHEMA%2FDAT_BSCSIX%2FSRV_BSCSIX%2FResources%2FXSD%2FClaroFault_v1" namespace="http://claro.com.pe/esb/data/generico/claroFault/v1/" />
+    </xsd:schema>
+  </WL5G3N0:types>
+  <WL5G3N0:message name="obtenerPenalidadCancelacionRequestMessage">
+    <WL5G3N0:part name="obtenerPenalidadCancelacionRequest" element="WL5G3N1:obtenerPenalidadCancelacionRequest" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="obtenerPenalidadCancelacionResponseMessage">
+    <WL5G3N0:part name="obtenerPenalidadCancelacionResponse" element="WL5G3N1:obtenerPenalidadCancelacionResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="obtenerNumTelefonoCoidRequestMessage">
+    <WL5G3N0:part name="obtenerNumTelefonoCoidRequest" element="WL5G3N2:obtenerNumTelefonoCoidRequest" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="obtenerNumTelefonoCoidResponseMessage">
+    <WL5G3N0:part name="obtenerNumTelefonoCoidResponse" element="WL5G3N2:obtenerNumTelefonoCoidResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="obtenerProductosXCustomerRequestMessage">
+    <WL5G3N0:part name="obtenerProductosXCustomerRequest" element="WL5G3N3:obtenerProductosXCustomerRequest" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="obtenerProductosXCustomerResponseMessage">
+    <WL5G3N0:part name="obtenerProductosXCustomerResponse" element="WL5G3N3:obtenerProductosXCustomerResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="obtenerEstadoPoRequestMessage">
+    <WL5G3N0:part name="obtenerEstadoPoRequest" element="WL5G3N4:obtenerEstadoPoRequest" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="obtenerEstadoPoResponseMessage">
+    <WL5G3N0:part name="obtenerEstadoPoResponse" element="WL5G3N4:obtenerEstadoPoResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="spGetLineasContratoRequestMessage">
+    <WL5G3N0:part name="spGetLineasContratoRequest" element="WL5G3N5:spGetLineasContratoRequest" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="spGetLineasContratoResponseMessage">
+    <WL5G3N0:part name="spGetLineasContratoResponse" element="WL5G3N5:spGetLineasContratoResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="infoClientePortadoRequestMessage">
+    <WL5G3N0:part name="infoClientePortadoRequest" element="WL5G3N6:infoClientePortadoRequest" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="infoClientePortadoResponseMessage">
+    <WL5G3N0:part name="infoClientePortadoResponse" element="WL5G3N6:infoClientePortadoResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="infoClienteLineaRequestMessage">
+    <WL5G3N0:part name="infoClienteLineaRequest" element="WL5G3N7:infoClienteLineaRequest" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="infoClienteLineaResponseMessage">
+    <WL5G3N0:part name="infoClienteLineaResponse" element="WL5G3N7:infoClienteLineaResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="claroFault">
+    <WL5G3N0:part name="claroFault" element="WL5G3N8:claroFault" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="requestHeaderMessage">
+    <WL5G3N0:part name="header" element="WL5G3N9:headerRequest" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="responseHeaderMessage">
+    <WL5G3N0:part name="header" element="WL5G3N9:headerResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:portType name="bscsixPort">
+    <WL5G3N0:operation name="obtenerPenalidadCancelacion">
+      <WL5G3N0:input message="WL5G3N10:obtenerPenalidadCancelacionRequestMessage" />
+      <WL5G3N0:output message="WL5G3N10:obtenerPenalidadCancelacionResponseMessage" />
+      <WL5G3N0:fault name="fault" message="WL5G3N10:claroFault" />
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="obtenerNumTelefonoCoid">
+      <WL5G3N0:input message="WL5G3N10:obtenerNumTelefonoCoidRequestMessage" />
+      <WL5G3N0:output message="WL5G3N10:obtenerNumTelefonoCoidResponseMessage" />
+      <WL5G3N0:fault name="fault" message="WL5G3N10:claroFault" />
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="obtenerProductosXCustomer">
+      <WL5G3N0:input message="WL5G3N10:obtenerProductosXCustomerRequestMessage" />
+      <WL5G3N0:output message="WL5G3N10:obtenerProductosXCustomerResponseMessage" />
+      <WL5G3N0:fault name="fault" message="WL5G3N10:claroFault" />
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="obtenerEstadoPo">
+      <WL5G3N0:input message="WL5G3N10:obtenerEstadoPoRequestMessage" />
+      <WL5G3N0:output message="WL5G3N10:obtenerEstadoPoResponseMessage" />
+      <WL5G3N0:fault name="fault" message="WL5G3N10:claroFault" />
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="spGetLineasContrato">
+      <WL5G3N0:input message="WL5G3N10:spGetLineasContratoRequestMessage" />
+      <WL5G3N0:output message="WL5G3N10:spGetLineasContratoResponseMessage" />
+      <WL5G3N0:fault name="fault" message="WL5G3N10:claroFault" />
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="infoClientePortado">
+      <WL5G3N0:input message="WL5G3N10:infoClientePortadoRequestMessage" />
+      <WL5G3N0:output message="WL5G3N10:infoClientePortadoResponseMessage" />
+      <WL5G3N0:fault name="fault" message="WL5G3N10:claroFault" />
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="infoClienteLinea">
+      <WL5G3N0:input message="WL5G3N10:infoClienteLineaRequestMessage" />
+      <WL5G3N0:output message="WL5G3N10:infoClienteLineaResponseMessage" />
+      <WL5G3N0:fault name="fault" message="WL5G3N10:claroFault" />
+    </WL5G3N0:operation>
+  </WL5G3N0:portType>
+  <WL5G3N0:binding name="bscsixSOAP11Binding" type="WL5G3N10:bscsixPort">
+    <WL5G3N11:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <WL5G3N0:operation name="obtenerPenalidadCancelacion">
+      <WL5G3N11:operation soapAction="http://claro.com.pe/esb/postventa/bscsix/v1/obtenerPenalidadCancelacion" style="document" />
+      <WL5G3N0:input>
+        <WL5G3N11:body use="literal" parts="obtenerPenalidadCancelacionRequest" />
+        <WL5G3N11:header message="WL5G3N10:requestHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:input>
+      <WL5G3N0:output>
+        <WL5G3N11:body use="literal" parts="obtenerPenalidadCancelacionResponse" />
+        <WL5G3N11:header message="WL5G3N10:responseHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:output>
+      <WL5G3N0:fault name="fault">
+        <WL5G3N11:fault use="literal" name="fault" namespace="" />
+      </WL5G3N0:fault>
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="obtenerNumTelefonoCoid">
+      <WL5G3N11:operation soapAction="http://claro.com.pe/esb/postventa/bscsix/v1/obtenerNumTelefonoCoid" style="document" />
+      <WL5G3N0:input>
+        <WL5G3N11:body use="literal" parts="obtenerNumTelefonoCoidRequest" />
+        <WL5G3N11:header message="WL5G3N10:requestHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:input>
+      <WL5G3N0:output>
+        <WL5G3N11:body use="literal" parts="obtenerNumTelefonoCoidResponse" />
+        <WL5G3N11:header message="WL5G3N10:responseHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:output>
+      <WL5G3N0:fault name="fault">
+        <WL5G3N11:fault use="literal" name="fault" namespace="" />
+      </WL5G3N0:fault>
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="obtenerProductosXCustomer">
+      <WL5G3N11:operation soapAction="http://claro.com.pe/esb/postventa/bscsix/v1/obtenerProductosXCustomer" style="document" />
+      <WL5G3N0:input>
+        <WL5G3N11:body use="literal" parts="obtenerProductosXCustomerRequest" />
+        <WL5G3N11:header message="WL5G3N10:requestHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:input>
+      <WL5G3N0:output>
+        <WL5G3N11:body use="literal" parts="obtenerProductosXCustomerResponse" />
+        <WL5G3N11:header message="WL5G3N10:responseHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:output>
+      <WL5G3N0:fault name="fault">
+        <WL5G3N11:fault use="literal" name="fault" namespace="" />
+      </WL5G3N0:fault>
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="obtenerEstadoPo">
+      <WL5G3N11:operation soapAction="http://claro.com.pe/esb/postventa/bscsix/v1/obtenerEstadoPo" style="document" />
+      <WL5G3N0:input>
+        <WL5G3N11:body use="literal" parts="obtenerEstadoPoRequest" />
+        <WL5G3N11:header message="WL5G3N10:requestHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:input>
+      <WL5G3N0:output>
+        <WL5G3N11:body use="literal" parts="obtenerEstadoPoResponse" />
+        <WL5G3N11:header message="WL5G3N10:responseHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:output>
+      <WL5G3N0:fault name="fault">
+        <WL5G3N11:fault use="literal" name="fault" namespace="" />
+      </WL5G3N0:fault>
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="spGetLineasContrato">
+      <WL5G3N11:operation soapAction="http://claro.com.pe/esb/postventa/bscsix/v1/spGetLineasContrato" style="document" />
+      <WL5G3N0:input>
+        <WL5G3N11:body use="literal" parts="spGetLineasContratoRequest" />
+        <WL5G3N11:header message="WL5G3N10:requestHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:input>
+      <WL5G3N0:output>
+        <WL5G3N11:body use="literal" parts="spGetLineasContratoResponse" />
+        <WL5G3N11:header message="WL5G3N10:responseHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:output>
+      <WL5G3N0:fault name="fault">
+        <WL5G3N11:fault use="literal" name="fault" namespace="" />
+      </WL5G3N0:fault>
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="infoClientePortado">
+      <WL5G3N11:operation soapAction="http://claro.com.pe/esb/postventa/bscsix/v1/infoClientePortado" style="document" />
+      <WL5G3N0:input>
+        <WL5G3N11:body use="literal" parts="infoClientePortadoRequest" />
+        <WL5G3N11:header message="WL5G3N10:requestHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:input>
+      <WL5G3N0:output>
+        <WL5G3N11:body use="literal" parts="infoClientePortadoResponse" />
+        <WL5G3N11:header message="WL5G3N10:responseHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:output>
+      <WL5G3N0:fault name="fault">
+        <WL5G3N11:fault use="literal" name="fault" namespace="" />
+      </WL5G3N0:fault>
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="infoClienteLinea">
+      <WL5G3N11:operation soapAction="http://claro.com.pe/esb/postventa/bscsix/v1/infoClienteLinea" style="document" />
+      <WL5G3N0:input>
+        <WL5G3N11:body use="literal" parts="infoClienteLineaRequest" />
+        <WL5G3N11:header message="WL5G3N10:requestHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:input>
+      <WL5G3N0:output>
+        <WL5G3N11:body use="literal" parts="infoClienteLineaResponse" />
+        <WL5G3N11:header message="WL5G3N10:responseHeaderMessage" part="header" use="literal" />
+      </WL5G3N0:output>
+      <WL5G3N0:fault name="fault">
+        <WL5G3N11:fault use="literal" name="fault" namespace="" />
+      </WL5G3N0:fault>
+    </WL5G3N0:operation>
+  </WL5G3N0:binding>
+  <WL5G3N0:service name="bscsixSOAP11BindingQSService">
+    <WL5G3N0:documentation>OSB Service</WL5G3N0:documentation>
+    <WL5G3N0:port name="bscsixSOAP11BindingQSPort" binding="WL5G3N10:bscsixSOAP11Binding">
+      <WL5G3N11:address location="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService" />
+    </WL5G3N0:port>
+  </WL5G3N0:service>
+</WL5G3N0:definitions>

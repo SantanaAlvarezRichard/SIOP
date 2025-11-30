@@ -1,0 +1,15 @@
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.Negocios.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.Negocios.pdb
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\obj\Debug\ResolveAssemblyReference.cache
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\obj\Debug\Claro.SIGA.Negocios.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\obj\Debug\Claro.SIGA.Negocios.pdb
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.Datos.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.Entidades.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.Configuracion.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.DAAB.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.WS.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.Datos.pdb
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.Entidades.pdb
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.Configuracion.pdb
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.DAAB.pdb
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Negocios\bin\Debug\Claro.SIGA.WS.pdb

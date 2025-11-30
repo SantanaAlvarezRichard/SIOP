@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WL5G3N0:definitions xmlns:WL5G3N1="http://claro.com.pe/eai/oac/transaccionpagos/" xmlns:WL5G3N2="http://schemas.xmlsoap.org/wsdl/soap/" name="TransaccionPagos" targetNamespace="http://claro.com.pe/eai/oac/transaccionpagos/" xmlns:WL5G3N0="http://schemas.xmlsoap.org/wsdl/">
+  <WL5G3N0:types>
+    <xsd:schema xmlns:Q1="http://claro.com.pe/eai/servicecommons/" xmlns:tns="http://claro.com.pe/eai/oac/transaccionpagos/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" elementFormDefault="qualified" targetNamespace="http://claro.com.pe/eai/oac/transaccionpagos/" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+      <xsd:import schemaLocation="http://limdesosbv05.tim.com.pe:8909/OAC_Services/Transaction/TransaccionPagos?SCHEMA%2FUtilities%2Fxsd%2FAudit" namespace="http://claro.com.pe/eai/servicecommons/" />
+      <xsd:element name="crearPago">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="txId" type="xsd:string" />
+            <xsd:element name="pCodAplicacion" type="xsd:string" />
+            <xsd:element name="pExtorno" type="xsd:string" />
+            <xsd:element name="pCodBanco" type="xsd:string" />
+            <xsd:element name="pCodReenvia" type="xsd:string" />
+            <xsd:element name="pCodMoneda" type="xsd:string" />
+            <xsd:element name="pTipoIdentific" type="xsd:string" />
+            <xsd:element name="pDatoIdentific" type="xsd:string" />
+            <xsd:element name="pFechaHora" type="xsd:dateTime" />
+            <xsd:element name="pTrace" type="xsd:string" />
+            <xsd:element name="pNroOperacion" type="xsd:string" />
+            <xsd:element name="pNombreComercio" type="xsd:string" />
+            <xsd:element name="pNroComercio" type="xsd:string" />
+            <xsd:element name="pCodAgencia" type="xsd:string" />
+            <xsd:element name="pCodCanal" type="xsd:string" />
+            <xsd:element name="pCodCiudad" type="xsd:string" />
+            <xsd:element name="pNroTerminal" type="xsd:string" />
+            <xsd:element name="pPlaza" type="xsd:string" />
+            <xsd:element name="pMedioPago" type="xsd:string" />
+            <xsd:element name="pNroReferencia" type="xsd:string" />
+            <xsd:element name="pNroCheque1" type="xsd:string" />
+            <xsd:element name="pNroCheque2" type="xsd:string" />
+            <xsd:element name="pNroCheque3" type="xsd:string" />
+            <xsd:element name="pPlazaBcoCheque1" type="xsd:string" />
+            <xsd:element name="pPlazaBcoCheque2" type="xsd:string" />
+            <xsd:element name="pPlazaBcoCheque3" type="xsd:string" />
+            <xsd:element name="pBcoGiradCheque1" type="xsd:string" />
+            <xsd:element name="pBcoGiradCheque2" type="xsd:string" />
+            <xsd:element name="pBcoGiradCheque3" type="xsd:string" />
+            <xsd:element name="pPagoEfectivo" type="xsd:decimal" />
+            <xsd:element name="pPagoTotal" type="xsd:decimal" />
+            <xsd:element name="pDatoTransaccion" type="xsd:string" />
+            <xsd:element name="pDetDocumentos" type="tns:CrearPagoDetServiciosReqType">
+              <xsd:annotation>
+                <xsd:documentation>Estructura XML con los servicios y documentos que van a ser cancelados. Ver ComplexType="CrearPagoDetServiciosReqType"</xsd:documentation>
+              </xsd:annotation>
+            </xsd:element>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="crearPagoResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="audit" type="Q1:AuditType" />
+            <xsd:element name="xCodAplicacion" type="xsd:string" />
+            <xsd:element name="pExtorno" type="xsd:string" />
+            <xsd:element name="xCodMoneda" type="xsd:string" />
+            <xsd:element name="xTipoIdentific" type="xsd:string" />
+            <xsd:element name="xDatoIdentific" type="xsd:string" />
+            <xsd:element name="xNombreCliente" type="xsd:string" />
+            <xsd:element name="xTrace" type="xsd:string" />
+            <xsd:element name="xRucAcreedor" type="xsd:string" />
+            <xsd:element name="xNroIdentifCli" type="xsd:string" />
+            <xsd:element name="xNroOperacionCobr" type="xsd:string" />
+            <xsd:element name="xNroOperacionAcre" type="xsd:string" />
+            <xsd:element name="xNroReferencia" type="xsd:string" />
+            <xsd:element name="xCodZonaDeudor" type="xsd:string" />
+            <xsd:element name="xDatoTransaccion" type="xsd:string" />
+            <xsd:element name="xDetDocumentos" type="tns:CrearPagoDetServiciosRespType">
+              <xsd:annotation>
+                <xsd:documentation>Estructura XML con los servicios y documentos que van a ser cancelados. Ver ComplexType="CrearPagoDetServiciosRespType"</xsd:documentation>
+              </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="xErrStatus" type="xsd:string">
+              <xsd:annotation>
+                <xsd:documentation>Codigo de Mensaje</xsd:documentation>
+              </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="xErrMessage" type="xsd:string">
+              <xsd:annotation>
+                <xsd:documentation>Descripcion de Mensaje</xsd:documentation>
+              </xsd:annotation>
+            </xsd:element>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="crearAnulacion">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="txId" type="xsd:string" />
+            <xsd:element name="pCodAplicacion" type="xsd:string" />
+            <xsd:element name="pExtorno" type="xsd:string" />
+            <xsd:element name="pCodBanco" type="xsd:string" />
+            <xsd:element name="pCodReenvia" type="xsd:string" />
+            <xsd:element name="pCodMoneda" type="xsd:string" />
+            <xsd:element name="pTipoIdentific" type="xsd:string" />
+            <xsd:element name="pDatoidentific" type="xsd:string" />
+            <xsd:element name="pFechaHora" type="xsd:string" />
+            <xsd:element name="pTrace" type="xsd:string" />
+            <xsd:element name="pNroOperacion" type="xsd:string" />
+            <xsd:element name="pNombreComercio" type="xsd:string" />
+            <xsd:element name="pNroComercio" type="xsd:string" />
+            <xsd:element name="pCodAgencia" type="xsd:string" />
+            <xsd:element name="pCodCanal" type="xsd:string" />
+            <xsd:element name="pCodCiudad" type="xsd:string" />
+            <xsd:element name="pNroTerminal" type="xsd:string" />
+            <xsd:element name="pPlaza" type="xsd:string" />
+            <xsd:element name="pNroReferencia" type="xsd:string" />
+            <xsd:element name="pImportePago" type="xsd:string" />
+            <xsd:element name="pCodTipoServicio" type="xsd:string" />
+            <xsd:element name="pCodBancoOrig" type="xsd:string" />
+            <xsd:element name="pCodReenviaOrig" type="xsd:string" />
+            <xsd:element name="pTraceOrig" type="xsd:string" />
+            <xsd:element name="pFechaHoraOrig" type="xsd:string" />
+            <xsd:element name="pNroOperCobrOrig" type="xsd:string" />
+            <xsd:element name="pNroOperAcreOrig" type="xsd:string" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="crearAnulacionResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="audit" type="Q1:AuditType" />
+            <xsd:element name="xCodAplicacion" type="xsd:string" />
+            <xsd:element name="xExtorno" type="xsd:string" />
+            <xsd:element name="xCodMoneda" type="xsd:string" />
+            <xsd:element name="xTipoIdentific" type="xsd:string" />
+            <xsd:element name="xDatoIdentific" type="xsd:string" />
+            <xsd:element name="xNombreCliente" type="xsd:string" />
+            <xsd:element name="xTrace" type="xsd:string" />
+            <xsd:element name="xRucAcreedor" type="xsd:string" />
+            <xsd:element name="xNroIdentifCli" type="xsd:string" />
+            <xsd:element name="xNroOperacionCobr" type="xsd:string" />
+            <xsd:element name="xNroOperacionAcre" type="xsd:string" />
+            <xsd:element name="xNroReferencia" type="xsd:string" />
+            <xsd:element name="xImportePago" type="xsd:string" />
+            <xsd:element name="xCodZonaDeudor" type="xsd:string" />
+            <xsd:element name="xNroServAnulados" type="xsd:string" />
+            <xsd:element name="xDetDocumentos" type="tns:CrearAnulDetServiciosRespType">
+              <xsd:annotation>
+                <xsd:documentation>Estructura XML con los servicios y documentos que van a ser cancelados. Ver ComplexType="CrearAnulDetServiciosRespType"</xsd:documentation>
+              </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="xErrStatus" type="xsd:string">
+              <xsd:annotation>
+                <xsd:documentation>Codigo de Mensaje</xsd:documentation>
+              </xsd:annotation>
+            </xsd:element>
+            <xsd:element name="xErrMessage" type="xsd:string">
+              <xsd:annotation>
+                <xsd:documentation>Descripcion de Mensaje</xsd:documentation>
+              </xsd:annotation>
+            </xsd:element>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:complexType name="CrearPagoDetServiciosReqType">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="pDetServicio" type="tns:CrearPagoDetServicioReqType" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CrearPagoDetServicioReqType">
+        <xsd:sequence>
+          <xsd:element name="pEstadoDeudor" type="xsd:string" />
+          <xsd:element name="pCodTipoServicio" type="xsd:string" />
+          <xsd:element name="pNroDocs" type="xsd:decimal" />
+          <xsd:element name="pMontoPagado" type="xsd:decimal" />
+          <xsd:element name="pDatoServicio" type="xsd:string" />
+          <xsd:element name="pDetalleDocs" type="tns:CrearPagoDetDocumentosReqType" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CrearPagoDetDocumentosReqType">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="pDetDocumento" type="tns:CrearPagoDetDocumentoReqType" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CrearPagoDetDocumentoReqType">
+        <xsd:sequence>
+          <xsd:element name="pTipoServicio" type="xsd:string" />
+          <xsd:element name="pNumeroDoc" type="xsd:string" />
+          <xsd:element name="pMontoOrigDeuda" type="xsd:decimal" />
+          <xsd:element name="pMontoPagado" type="xsd:decimal" />
+          <xsd:element name="pPeriodoCotizacion" type="xsd:string" />
+          <xsd:element name="pCodConcepto1" type="xsd:string" />
+          <xsd:element name="pCodConcepto2" type="xsd:string" />
+          <xsd:element name="pCodConcepto3" type="xsd:string" />
+          <xsd:element name="pCodConcepto4" type="xsd:string" />
+          <xsd:element name="pCodConcepto5" type="xsd:string" />
+          <xsd:element name="pImporteConcepto1" type="xsd:decimal" />
+          <xsd:element name="pImporteConcepto2" type="xsd:decimal" />
+          <xsd:element name="pImporteConcepto3" type="xsd:decimal" />
+          <xsd:element name="pImporteConcepto4" type="xsd:decimal" />
+          <xsd:element name="pImporteConcepto5" type="xsd:decimal" />
+          <xsd:element name="pDatoDocumento" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CrearPagoDetServiciosRespType">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="xDetServicio" type="tns:CrearPagoDetServicioRespType" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CrearPagoDetServicioRespType">
+        <xsd:sequence>
+          <xsd:element name="xNroDocsPagado" type="xsd:decimal" />
+          <xsd:element name="xMontoTotalPagado" type="xsd:decimal" />
+          <xsd:element name="xCodMoneda" type="xsd:string" />
+          <xsd:element name="xCodTipoServicio" type="xsd:string" />
+          <xsd:element name="xOpcionRecaudacion" type="xsd:string" />
+          <xsd:element name="xDatoServicio" type="xsd:string" />
+          <xsd:element name="xMensaje1" type="xsd:string" />
+          <xsd:element name="xMensaje2" type="xsd:string" />
+          <xsd:element name="xDetalleDocs" type="tns:CrearPagoDetDocumentosRespType" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CrearPagoDetDocumentosRespType">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="xDetDocumento" type="tns:CrearPagoDetDocumentoRespType" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CrearPagoDetDocumentoRespType">
+        <xsd:sequence>
+          <xsd:element name="xTipoServicio" type="xsd:string" />
+          <xsd:element name="xDescripServ" type="xsd:string" />
+          <xsd:element name="xNumeroDoc" type="xsd:string" />
+          <xsd:element name="xMontoOrigDeuda" type="xsd:decimal" />
+          <xsd:element name="xMontoPagado" type="xsd:decimal" />
+          <xsd:element name="xFechaEmision" type="xsd:dateTime" />
+          <xsd:element name="xFechaVenc" type="xsd:dateTime" />
+          <xsd:element name="xCodIndicadorFact" type="xsd:string" />
+          <xsd:element name="xNumeroFactura" type="xsd:string" />
+          <xsd:element name="xPeriodoCotizacion" type="xsd:string" />
+          <xsd:element name="xReferenciaDeuda" type="xsd:string" />
+          <xsd:element name="xTipoDocDeudor" type="xsd:string" />
+          <xsd:element name="xNumeroDocDeudor" type="xsd:string" />
+          <xsd:element name="xCodConcepto1" type="xsd:string" />
+          <xsd:element name="xCodConcepto2" type="xsd:string" />
+          <xsd:element name="xCodConcepto3" type="xsd:string" />
+          <xsd:element name="xCodConcepto4" type="xsd:string" />
+          <xsd:element name="xCodConcepto5" type="xsd:string" />
+          <xsd:element name="xImporteConcepto1" type="xsd:decimal" />
+          <xsd:element name="xImporteConcepto2" type="xsd:decimal" />
+          <xsd:element name="xImporteConcepto3" type="xsd:decimal" />
+          <xsd:element name="xImporteConcepto4" type="xsd:decimal" />
+          <xsd:element name="xImporteConcepto5" type="xsd:decimal" />
+          <xsd:element name="xDatoDocumento" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CrearAnulDetServiciosRespType">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="xDeudaServicio" type="tns:CrearAnulDetServicioRespType" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CrearAnulDetServicioRespType">
+        <xsd:sequence>
+          <xsd:element name="xNroDocsAnul" type="xsd:decimal" />
+          <xsd:element name="xMontoTotalAnul" type="xsd:decimal" />
+          <xsd:element name="xCodMoneda" type="xsd:string" />
+          <xsd:element name="xCodTipoServicio" type="xsd:string" />
+          <xsd:element name="xOpcionRecaudacion" type="xsd:string" />
+          <xsd:element name="xMensaje1" type="xsd:string" />
+          <xsd:element name="xMensaje2" type="xsd:string" />
+          <xsd:element name="xDetalleDocs" type="tns:CrearAnulDetDocumentosRespType" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CrearAnulDetDocumentosRespType">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="xDeudaDocumento" type="tns:CrearAnulDetDocumentoRespType" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CrearAnulDetDocumentoRespType">
+        <xsd:sequence>
+          <xsd:element name="xTipoServicio" type="xsd:string" />
+          <xsd:element name="xDescripServ" type="xsd:string" />
+          <xsd:element name="xNumeroDoc" type="xsd:string" />
+          <xsd:element name="xMontoAnulado" type="xsd:decimal" />
+          <xsd:element name="xFechaEmision" type="xsd:dateTime" />
+          <xsd:element name="xFechaVenc" type="xsd:dateTime" />
+          <xsd:element name="xCodIndicadorFact" type="xsd:string" />
+          <xsd:element name="xNumeroFactura" type="xsd:string" />
+          <xsd:element name="xPeriodoCotizacion" type="xsd:string" />
+          <xsd:element name="xReferenciaDeuda" type="xsd:string" />
+          <xsd:element name="xTipoDocDeudor" type="xsd:string" />
+          <xsd:element name="xNumeroDocDeudor" type="xsd:string" />
+          <xsd:element name="xCodConcepto1" type="xsd:string" />
+          <xsd:element name="xCodConcepto2" type="xsd:string" />
+          <xsd:element name="xCodConcepto3" type="xsd:string" />
+          <xsd:element name="xCodConcepto4" type="xsd:string" />
+          <xsd:element name="xCodConcepto5" type="xsd:string" />
+          <xsd:element name="xImporteConcepto1" type="xsd:decimal" />
+          <xsd:element name="xImporteConcepto2" type="xsd:decimal" />
+          <xsd:element name="xImporteConcepto3" type="xsd:decimal" />
+          <xsd:element name="xImporteConcepto4" type="xsd:decimal" />
+          <xsd:element name="xImporteConcepto5" type="xsd:decimal" />
+        </xsd:sequence>
+      </xsd:complexType>
+    </xsd:schema>
+  </WL5G3N0:types>
+  <WL5G3N0:message name="crearPagoRequest">
+    <WL5G3N0:part name="parameters" element="WL5G3N1:crearPago" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="crearPagoResponse">
+    <WL5G3N0:part name="parameters" element="WL5G3N1:crearPagoResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="crearAnulacionRequest">
+    <WL5G3N0:part name="parameters" element="WL5G3N1:crearAnulacion" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="crearAnulacionResponse">
+    <WL5G3N0:part name="parameters" element="WL5G3N1:crearAnulacionResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:portType name="TransaccionPagos">
+    <WL5G3N0:operation name="crearPago">
+      <WL5G3N0:input message="WL5G3N1:crearPagoRequest" />
+      <WL5G3N0:output message="WL5G3N1:crearPagoResponse" />
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="crearAnulacion">
+      <WL5G3N0:input message="WL5G3N1:crearAnulacionRequest" />
+      <WL5G3N0:output message="WL5G3N1:crearAnulacionResponse" />
+    </WL5G3N0:operation>
+  </WL5G3N0:portType>
+  <WL5G3N0:binding name="TransaccionPagosSOAP" type="WL5G3N1:TransaccionPagos">
+    <WL5G3N2:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <WL5G3N0:operation name="crearPago">
+      <WL5G3N2:operation soapAction="http://claro.com.pe/eai/oac/transaccionpagos/crearPago" />
+      <WL5G3N0:input>
+        <WL5G3N2:body use="literal" />
+      </WL5G3N0:input>
+      <WL5G3N0:output>
+        <WL5G3N2:body use="literal" />
+      </WL5G3N0:output>
+    </WL5G3N0:operation>
+    <WL5G3N0:operation name="crearAnulacion">
+      <WL5G3N2:operation soapAction="http://claro.com.pe/eai/oac/transaccionpagos/crearAnulacion" />
+      <WL5G3N0:input>
+        <WL5G3N2:body use="literal" />
+      </WL5G3N0:input>
+      <WL5G3N0:output>
+        <WL5G3N2:body use="literal" />
+      </WL5G3N0:output>
+    </WL5G3N0:operation>
+  </WL5G3N0:binding>
+  <WL5G3N0:service name="TransaccionPagos">
+    <WL5G3N0:port name="TransaccionPagosSOAP" binding="WL5G3N1:TransaccionPagosSOAP">
+      <WL5G3N2:address location="http://limdesosbv05.tim.com.pe:8909/OAC_Services/Transaction/TransaccionPagos" />
+    </WL5G3N0:port>
+  </WL5G3N0:service>
+</WL5G3N0:definitions>

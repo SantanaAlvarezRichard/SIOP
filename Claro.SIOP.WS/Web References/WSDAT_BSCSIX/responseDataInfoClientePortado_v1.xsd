@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xsd:schema xmlns:tns="http://claro.com.pe/esb/data/generico/responseDataInfoClientePortado/v1/" elementFormDefault="qualified" targetNamespace="http://claro.com.pe/esb/data/generico/responseDataInfoClientePortado/v1/" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <xsd:element name="responseData" type="tns:ResponseDataType">
+    <xsd:annotation>
+      <xsd:documentation>Esta estructura tiene por objetivo informar los datos de respuesta propios del servicio
+            </xsd:documentation>
+    </xsd:annotation>
+  </xsd:element>
+  <xsd:complexType name="ResponseDataType">
+    <xsd:sequence>
+      <xsd:element minOccurs="1" maxOccurs="unbounded" name="lista" type="tns:ListaType" />
+      <xsd:element name="errNum" type="xsd:decimal" />
+      <xsd:element name="errMsj" type="xsd:string" />
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="ListaType">
+    <xsd:sequence>
+      <xsd:element name="customerId" type="xsd:decimal" />
+      <xsd:element name="chValidFromFormat" type="xsd:string" />
+      <xsd:element name="rsDesc" type="xsd:string" />
+      <xsd:element name="dnNum" type="xsd:string" />
+      <xsd:element name="coId" type="xsd:decimal" />
+      <xsd:element name="chValidFrom" type="xsd:string" />
+      <xsd:element name="chStatus" type="xsd:string" />
+      <xsd:element name="des" type="xsd:string" />
+      <xsd:element name="custnum" type="xsd:string" />
+    </xsd:sequence>
+  </xsd:complexType>
+</xsd:schema>

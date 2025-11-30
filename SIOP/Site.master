@@ -1,0 +1,74 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" Inherits="SIOP.Site" Codebehind="Site.Master.vb" %>
+
+<%@ Register TagPrefix="cc1" Namespace="skmMenu" Assembly="skmMenu" %>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head id="Head1" runat="server">
+<meta http-equiv="X-UA-Compatible" content="IE=EmulateIE8; charset=ISO-8859-1"/>
+    <title>SISTEMA DE OPERACIONES</title>
+
+    <link href="~/Styles/General.css" rel="stylesheet" type="text/css" />
+    <link href="~/Styles/Menu.css" rel="stylesheet" type="text/css" />
+    <link href="~/Styles/Opcional.css" rel="stylesheet" type="text/css" />
+
+    <script src="../script/calendar/calendar.js" type="text/javascript"></script>
+	<script src="../script/calendar/calendar_es.js" type="text/javascript"></script>
+	<script src="../script/calendar/calendar_setup.js" type="text/javascript"></script>
+    <script src="Scripts/General.js" type="text/javascript"></script>
+    <script language=javascript type="text/javascript">
+        function validaVentana(nombre,ruta) {
+            if (window.name != nombre) {
+                window.location.href(ruta);
+                }
+        }
+    </script>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="Form1" runat="server">
+   
+    <table cellspacing="0" cellpadding="3" width="100%" border="1">
+        <tr>
+            <td class="marco_top">
+                <table cellpadding="3" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td align="center" valign="middle" rowspan="2" width="40">
+                            <img src="~/images/logos/logo_claro_blanco.gif" border="0" alt="" runat="server" />
+                        </td>
+                        <td class="styleTop1">
+                            SIOP - Sistema de Operaciones
+                        </td>
+                        <td valign="middle" align="right" class="styleTop2" rowspan="2">
+                            Usuario:&nbsp;<%=Trim(Session("LOGIN"))%>
+                            -
+                            <%=Trim(Session("NombreUsuario"))%>
+                            <br />
+                            <asp:HyperLink ID="hlPrincipal" NavigateUrl="~/redirect.aspx?action=I" runat="server" CssClass="LinkGrid">Página Principal</asp:HyperLink>
+                            |<asp:HyperLink ID="hlCerrar" NavigateUrl="~/redirect.aspx?action=C" runat="server" CssClass="LinkGrid">Cerrar Sesión</asp:HyperLink>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <cc1:Menu ID="Menu1" runat="server" Layout="Horizontal" HighlightTopMenu="True" Font-Bold="False">
+                            </cc1:Menu>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+    <br />
+    <table cellspacing="0" cellpadding="3" width="100%" border="0">
+        <tr>
+            <td>
+                <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+            </td>
+        </tr>
+    </table>
+    <script language="javascript" type="text/javascript">
+        function alerta(x) {alert(x);}
+    </script>
+    </form>
+</body>
+</html>

@@ -1,0 +1,515 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{BFBDAE49-0A96-40FA-A675-ED6D6ED25A94}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Claro.SIOP.WS</RootNamespace>
+    <AssemblyName>Claro.SIOP.WS</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxPro, Version=1.0.6473.33724, Culture=neutral">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\AjaxPro.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net">
+      <HintPath>..\SIOP\bin\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>bin\Debug\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AuditDP\RestSaveAudit.cs" />
+    <Compile Include="ConsulSeguridad.cs" />
+    <Compile Include="consultarDatosOCCRest\consultarDatosOCCRest.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Settings1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings.settings</DependentUpon>
+    </Compile>
+    <Compile Include="RestReference\RestCargaMasivaFinanciamientoWS.cs" />
+    <Compile Include="RestReference\RestConsultarFraccionamientoMasivo.cs" />
+    <Compile Include="RestReference\RestIngresoExtornoWS.cs" />
+    <Compile Include="RestServiceDP\DES.cs" />
+    <Compile Include="RestServiceDP\RestServiceDP.cs" />
+    <Compile Include="RestServiceGeneral.cs" />
+    <Compile Include="RestServices\RestServiceNewDP.cs" />
+    <Compile Include="Service References\ConsultaClavesWS\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\BookingOCCService\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\ConsultaEstadoCuenta\Reference.cs" />
+    <Compile Include="Web References\ConsultaLineaCuentaCBIOWS\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\ConsultaPagos\Reference.cs" />
+    <Compile Include="Web References\ConsultaSeguridad\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\CON_CONTRACTS_SEARCH_WS\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\CON_CREATE_OCC_WS\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\TransaccionPagos\Reference.cs" />
+    <Compile Include="Web References\WSConAddressReadCliente\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WSConsultaLineaCuenta\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WSDAT_BSCSIX\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WSEnvioCorreo\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\WSSeguridad\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings1.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Service References\ConsultaClavesWS\ebsConsultaClavesSB11.wsdl" />
+    <None Include="Web References\BookingOCCService\bookingRequestWriteResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\BookingOCCService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\BookingOCCService\ws_CIL_7_BookingRequestWriteService.wsdl" />
+    <None Include="Web References\ConsultaEstadoCuenta\Audit.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\ConsultaEstadoCuenta\AuditType.datasource" />
+    <None Include="Web References\ConsultaEstadoCuenta\ConsultaEstadoCuenta.wsdl" />
+    <None Include="Web References\ConsultaEstadoCuenta\DetalleEstadoCuentaCabType.datasource" />
+    <None Include="Web References\ConsultaEstadoCuenta\Reference.map" />
+    <None Include="Web References\ConsultaLineaCuentaCBIOWS\ConsultaLineaCuentaWS.wsdl" />
+    <None Include="Web References\ConsultaLineaCuentaCBIOWS\consultarLineaCuentaResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\ConsultaLineaCuentaCBIOWS\ebsConsultaLineaCuentaWSSB11.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\ConsultaLineaCuentaCBIOWS\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\ConsultaPagos\Audit.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\ConsultaPagos\AuditType.datasource" />
+    <None Include="Web References\ConsultaPagos\ConsultaPagos.wsdl" />
+    <None Include="Web References\ConsultaPagos\DeudaServicioType.datasource" />
+    <None Include="Web References\ConsultaPagos\Reference.map" />
+    <None Include="Web References\ConsultaSeguridad\ConsultaSeguridad.wsdl" />
+    <None Include="Web References\ConsultaSeguridad\menuType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\ConsultaSeguridad\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\ConsultaSeguridad\seguridadType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\CON_CONTRACTS_SEARCH_WS\contractsSearchResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\CON_CONTRACTS_SEARCH_WS\CON_CONTRACTS_SEARCH.wsdl" />
+    <None Include="Web References\CON_CONTRACTS_SEARCH_WS\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\CON_CREATE_OCC_WS\bookingRequestWriteResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\CON_CREATE_OCC_WS\CON_CREATE_OCC.wsdl" />
+    <None Include="Web References\CON_CREATE_OCC_WS\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\TransaccionPagos\Audit.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\TransaccionPagos\AuditType.datasource" />
+    <None Include="Web References\TransaccionPagos\CrearAnulDetServicioRespType.datasource" />
+    <None Include="Web References\TransaccionPagos\CrearPagoDetServicioRespType.datasource" />
+    <None Include="Web References\TransaccionPagos\Reference.map" />
+    <None Include="Web References\TransaccionPagos\TransaccionPagos.wsdl" />
+    <None Include="Web References\WSConAddressReadCliente\addressReadResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSConAddressReadCliente\CON_ADDRESS_READ.wsdl" />
+    <None Include="Web References\WSConAddressReadCliente\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WSConsultaLineaCuenta\ConsultaLineaCuentaWS.wsdl" />
+    <None Include="Web References\WSConsultaLineaCuenta\consultarLineaCuentaResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSConsultaLineaCuenta\ebsConsultaLineaCuentaWSSB11.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSConsultaLineaCuenta\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\ClaroFault_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\ClaroGenericHeaders_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\DAT_BSCSIX.wsdl" />
+    <None Include="Web References\WSDAT_BSCSIX\infoClienteLineaResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\infoClienteLinea_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\infoClientePortadoResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\infoClientePortado_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\obtenerEstadoPoResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\obtenerEstadoPo_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\obtenerNumTelefonoCoidResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\obtenerNumTelefonoCoid_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\obtenerPenalidadCancelacionResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\obtenerPenalidadCancelacion_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\obtenerProductosXCustomerResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\obtenerProductosXCustomer_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\responseDataInfoClienteLinea_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\responseDataInfoClientePortado_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\responseDataObtenerEstadoPo_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\responseDataObtenerNumTelefonoCoid_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\responseDataObtenerPenalidadCancelacion_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\responseDataObtenerProductosXCustomer_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\responseDataSpGetLineasContrato_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\responseStatus_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\spGetLineasContratoResponseType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSDAT_BSCSIX\spGetLineasContrato_v1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSEnvioCorreo\AuditTypeResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSEnvioCorreo\EnvioCorreoSB.wsdl" />
+    <None Include="Web References\WSEnvioCorreo\EnvioCorreoSB.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\WSEnvioCorreo\ParametroOpcionalComplexType.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSEnvioCorreo\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WSSeguridad\AccesoResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\AplicativoResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\DireccionResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\EbsAuditoriaServiceDefinitions.wsdl" />
+    <None Include="Web References\WSSeguridad\EmpleadoResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\JerarquiaResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\ModalidadResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\OpcionesUsuarioAppResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\OpcionesUsuarioResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\PaginaOpcionesUsuarioResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\PerfilResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\RangosHLRResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Web References\WSSeguridad\RegistroResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\WSSeguridad\UsuariosAppPerfilResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="http://172.19.110.42:20000/ConsultaLineaCuentaCBIOWS/ebsConsultaLineaCuentaWSSB11%3fwsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\ConsultaLineaCuentaCBIOWS\</RelPath>
+      <UpdateFromURL>http://172.19.110.42:20000/ConsultaLineaCuentaCBIOWS/ebsConsultaLineaCuentaWSSB11%3fwsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Claro_SIOP_WS_ConsultaLineaCuentaCBIOWS_ConsultaLineaCuentaWSService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://172.17.26.37:20000/ConsultaLineaCuentaWS/ebsConsultaLineaCuentaWSSB11%3fWSDL">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WSConsultaLineaCuenta\</RelPath>
+      <UpdateFromURL>http://172.17.26.37:20000/ConsultaLineaCuentaWS/ebsConsultaLineaCuentaWSSB11%3fWSDL</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Claro_SIOP_WS_WSConsultaLineaCuenta_ConsultaLineaCuentaWSService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://172.19.133.98/EnvioCorreoSB/proxy_services/EnvioCorreoSB%3fWSDL">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WSEnvioCorreo\</RelPath>
+      <UpdateFromURL>http://172.19.133.98/EnvioCorreoSB/proxy_services/EnvioCorreoSB%3fWSDL</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Claro_SIOP_WS_WSEnvioCorreo_EnvioCorreoSBPortTypeSOAP11BindingQSService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://172.19.73.62:8909/AuditoriaWS/EbsAuditoria%3fWSDL">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WSSeguridad\</RelPath>
+      <UpdateFromURL>http://172.19.73.62:8909/AuditoriaWS/EbsAuditoria%3fWSDL</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Claro_SIOP_WS_WSSeguridad_EbsAuditoriaService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://172.19.74.141:8901/Utilities_Services/Seguridad/Inquiry/ConsultaSeguridad%3fWSDL">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\ConsultaSeguridad\</RelPath>
+      <UpdateFromURL>http://172.19.74.141:8901/Utilities_Services/Seguridad/Inquiry/ConsultaSeguridad%3fWSDL</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Claro_SIOP_WS_ConsultaSeguridad_ConsultaSeguridad</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://localhost:24000/CON_SOAP_BSCSiX/CON_CUSTOMER_READ/Services/Exposition/CON_CREATE_OCC%3fwsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\CON_CREATE_OCC_WS\</RelPath>
+      <UpdateFromURL>http://localhost:24000/CON_SOAP_BSCSiX/CON_CUSTOMER_READ/Services/Exposition/CON_CREATE_OCC%3fwsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Claro_SIOP_WS_CON_CREATE_OCC_WS_BookingRequestWriteServiceSoap11QSService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://localhost:24000/esb/api/con/CON_CONTRACTS_SEARCH%3fwsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\CON_CONTRACTS_SEARCH_WS\</RelPath>
+      <UpdateFromURL>http://localhost:24000/esb/api/con/CON_CONTRACTS_SEARCH%3fwsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Claro_SIOP_WS_CON_CONTRACTS_SEARCH_WS_ContractsSearchServiceSoap11QSService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://localhost:24020/CON_SOAP_BSCSiX/CON_BOOKING_REQUEST_WRITE/Service/Exposition/ws_CIL_7_BookingRequestWriteService%3fwsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\BookingOCCService\</RelPath>
+      <UpdateFromURL>http://localhost:24020/CON_SOAP_BSCSiX/CON_BOOKING_REQUEST_WRITE/Service/Exposition/ws_CIL_7_BookingRequestWriteService%3fwsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Claro_SIOP_WS_BookingOCCService_BookingRequestWriteService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService%3fWSDL">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WSDAT_BSCSIX\</RelPath>
+      <UpdateFromURL>http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService%3fWSDL</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Claro_SIOP_WS_WSDAT_BSCSIX_bscsixSOAP11BindingQSService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="http://localhost:24020/esb/api/con/CON_ADDRESS_READ%3fwsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\WSConAddressReadCliente\</RelPath>
+      <UpdateFromURL>http://localhost:24020/esb/api/con/CON_ADDRESS_READ%3fwsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>Settings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>Claro_SIOP_WS_WSConAddressReadCliente_AddressReadService</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Service References\ConsultaClavesWS\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\ConsultaClavesWS\configuration91.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\ConsultaClavesWS\configuration.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Service References\ConsultaClavesWS\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Claro.SIOP.Common\Claro.SIOP.Common.csproj">
+      <Project>{1CA37F05-F78D-48C3-AEB8-88DE020A8681}</Project>
+      <Name>Claro.SIOP.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Claro.SIOP.Entidades\Claro.SIOP.Entidades.csproj">
+      <Project>{33DB7E83-C77A-4BBC-89E0-80157A323255}</Project>
+      <Name>Claro.SIOP.Entidades</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

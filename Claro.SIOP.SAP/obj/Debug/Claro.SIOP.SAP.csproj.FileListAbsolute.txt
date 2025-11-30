@@ -1,0 +1,876 @@
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Alejandro\Conc Bancaria\Fase 2\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes_SIOP_EFlores\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\04.05.2012\Fuentes Fase2 Original\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes Fase2 Original\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Fuentes Fase2 Original\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Desa_DRamirez\Conciliacion de Pago Fase 2 Fuentes 10-07-2011\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\SAP.Connector.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Conciliacion de Pago Fase 2 Fuentes 10-07-2011 (Con Log de Errores)\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\Erick\Concilacion de Pagos\Fase 2\Fuentes Alejo\Conciliacion de Pago Fase 2 Fuentes 16-07-2012\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\30-07-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\01-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\06-08-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\03-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\Conciliacion de Pago Fase 2 Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\09-09-2012\combinado\Aplicacion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P3 - Conciliacion de Pago Fase 2\Fuentes\combinado\Aplicacion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\SAP.Connector.dll
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\Erick\Concilacion de Pagos\Fase 2\PASE (25.09.2012)\Fuente_SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\Harvest\SIOP_CPF2\Desarrollo\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\Harvest\SIOP_CPF2_II\Desarrollo\Fuentes\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\23.01.2013\Pase Conciliacion de Pagos - Fase 2\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P8 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-05-31\Aplicacion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\comparacion\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\log4net.dll
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+C:\Documents and Settings\AGS\Escritorio\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\log4net.dll
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+C:\Users\cosapii\Desktop\SIOP - PQT-157266-TSK-29753\NUEVO_APLICATIVO_25_07\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyectos\P08 - Conciliacion de Pago Fase 2 con OAC\Documentacion Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\Eduardo Sanchez\2013-08-19\Fase2\Fase2\Fuentes 2013-08-06\SIOP fuentes para el pase Produccion\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\log4net.dll
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\AGS\Escritorio\compara fase2\PQT-157266-TSK-29753\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\log4net.dll
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+C:\Documents and Settings\t12905\Escritorio\Gayoso\Fase2\Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\AGS\Proyctos para Produccion\SIOP\PQT-157266-TSK-29753 - Conciliacion Fase 2\Fuentes\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\log4net.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\log4net.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.csprojResolveAssemblyReference.cache
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\log4net.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.csprojResolveAssemblyReference.cache
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.SAP.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\log4net.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Oracle.DataAccess.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Common.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\bin\Debug\Claro.SIOP.WS.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.csprojResolveAssemblyReference.cache
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.SAP\obj\Debug\Claro.SIOP.SAP.pdb

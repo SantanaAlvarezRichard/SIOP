@@ -1,0 +1,24 @@
+﻿body
+{
+}
+
+.modalBackground
+{
+	background-color: Gray;
+	filter: alpha(opacity=10);
+	opacity: 0.10;
+}
+
+
+
+.updateProgress
+{
+	border-width: 1px;
+	border-style: solid;
+	background-color: #FFFFFF;
+	position: absolute;
+	width: 180px;
+	height: 65px;
+    top: 102px;
+    left: 18px;
+}

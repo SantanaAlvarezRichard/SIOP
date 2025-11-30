@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{24D67FB6-1671-4705-90CD-8B05E84C9EFA}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Claro.SIOP.SAP</RootNamespace>
+    <AssemblyName>Claro.SIOP.SAP</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Claro.Padmin.Common">
+      <HintPath>bin\Debug\Claro.Padmin.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="SAP.Connector, Version=1.2.0.0, Culture=neutral, PublicKeyToken=50436dca5c7f7d23">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\SAP.Connector.dll</HintPath>
+    </Reference>
+    <Reference Include="sapnco">
+      <HintPath>bin\Debug\sapnco.dll</HintPath>
+    </Reference>
+    <Reference Include="sapnco_utils">
+      <HintPath>bin\Debug\sapnco_utils.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClaseSAP.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SAP\BAPIRET2.cs" />
+    <Compile Include="SAP\BAPIRET2Table.cs" />
+    <Compile Include="SAP\SAPConnector.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="SAP\SAPSystemConectar.cs" />
+    <Compile Include="SAP\ZST_RFC_COMP.cs" />
+    <Compile Include="SAP\ZST_RFC_COMPTable.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Claro.SIOP.Common\Claro.SIOP.Common.csproj">
+      <Project>{1CA37F05-F78D-48C3-AEB8-88DE020A8681}</Project>
+      <Name>Claro.SIOP.Common</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Claro.SIOP.Datos\Claro.SIOP.Datos.csproj">
+      <Project>{120A4E7F-869C-4DE2-97B9-DB534B2A9B6D}</Project>
+      <Name>Claro.SIOP.Datos</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Claro.SIOP.Entidades\Claro.SIOP.Entidades.csproj">
+      <Project>{33DB7E83-C77A-4BBC-89E0-80157A323255}</Project>
+      <Name>Claro.SIOP.Entidades</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

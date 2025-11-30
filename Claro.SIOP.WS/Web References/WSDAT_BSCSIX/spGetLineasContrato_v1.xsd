@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xsd:schema xmlns="http://www.example.org" xmlns:status="http://claro.com.pe/esb/data/generico/responseStatus/v1/" xmlns:base="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:data="http://claro.com.pe/esb/data/generico/responseDataSpGetLineasContrato/v1/" elementFormDefault="qualified" targetNamespace="http://claro.com.pe/esb/message/bscsix/spGetLineasContrato/v1/" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <xsd:import schemaLocation="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService?SCHEMA%2FDAT_BSCSIX%2FSRV_BSCSIX%2FResources%2FXSD%2FresponseDataSpGetLineasContrato_v1" namespace="http://claro.com.pe/esb/data/generico/responseDataSpGetLineasContrato/v1/" />
+  <xsd:import schemaLocation="http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService?SCHEMA%2FDAT_BSCSIX%2FSRV_BSCSIX%2FResources%2FXSD%2FresponseStatus_v1" namespace="http://claro.com.pe/esb/data/generico/responseStatus/v1/" />
+  <xsd:element name="spGetLineasContratoRequest" type="base:spGetLineasContratoRequestType" />
+  <xsd:element name="spGetLineasContratoResponse" type="base:spGetLineasContratoResponseType" />
+  <xsd:complexType name="spGetLineasContratoRequestType">
+    <xsd:sequence>
+      <xsd:element name="coid" type="xsd:int" />
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="spGetLineasContratoResponseType">
+    <xsd:sequence>
+      <xsd:element name="responseStatus" type="status:ResponseStatus" />
+      <xsd:element name="responseData" type="data:ResponseDataType" />
+    </xsd:sequence>
+  </xsd:complexType>
+</xsd:schema>

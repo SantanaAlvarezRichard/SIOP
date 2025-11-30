@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{33DB7E83-C77A-4BBC-89E0-80157A323255}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Claro.SIOP.Entidades</RootNamespace>
+    <AssemblyName>Claro.SIOP.Entidades</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AuditRest\AuditResponse\AuditSave\ClbeAuditResponseSave.cs" />
+    <Compile Include="AuditRest\AuditResponse\ClbeAuditBodyResponse.cs" />
+    <Compile Include="AuditRest\AuditResponse\ClbeAuditHeaderResponse.cs" />
+    <Compile Include="AuditRest\AuditResponse\ClbeAuditMessageResponse.cs" />
+    <Compile Include="AuditRest\AuditResponse\ClbeAuditRecordRequest.cs" />
+    <Compile Include="AuditRest\AuditResponse\ClbeAuditResponse.cs" />
+    <Compile Include="AuditRest\ClbeAuditBody.cs" />
+    <Compile Include="AuditRest\ClbeAuditHeader.cs" />
+    <Compile Include="AuditRest\ClbeAuditMessageRequest.cs" />
+    <Compile Include="AuditRest\ClbeAuditRecord.cs" />
+    <Compile Include="AuditRest\ClbeAuditRecordRequest.cs" />
+    <Compile Include="AuditRest\ClbeAuditRequest.cs" />
+    <Compile Include="CargaMasivaFinanciamiento\CargaMasivaFinanciamientoBodyRequest.cs" />
+    <Compile Include="CargaMasivaFinanciamiento\CargaMasivaFinanciamientoBodyResponse.cs" />
+    <Compile Include="CargaMasivaFinanciamiento\CargaMasivaFinanciamientoMessageRequest.cs" />
+    <Compile Include="CargaMasivaFinanciamiento\CargaMasivaFinanciamientoMessageResponse.cs" />
+    <Compile Include="CargaMasivaFinanciamiento\CargaMasivaFinanciamientoRequest.cs" />
+    <Compile Include="CargaMasivaFinanciamiento\CargaMasivaFinanciamientoResponse.cs" />
+    <Compile Include="CargaMasivaFinanciamiento\CargaMasivaFinanciamientoRequestType.cs" />
+    <Compile Include="CargaMasivaFinanciamiento\CargaMasivaFinanciamientoResponseStatus.cs" />
+    <Compile Include="CargaMasivaFinanciamiento\CargaMasivaFinanciamientoResponseType.cs" />
+    <Compile Include="clbeActualizacionFecha.cs" />
+    <Compile Include="clbeAjusteMasivo.cs" />
+    <Compile Include="clbeArchEstructura.cs" />
+    <Compile Include="clbeArchPlantilla.cs" />
+    <Compile Include="clbeATM.cs" />
+    <Compile Include="clbeAuditoriaRequest.cs" />
+    <Compile Include="clbeAuditReportConcil.cs" />
+    <Compile Include="clbeCabeceraProcesarIngresoAnulaciones.cs" />
+    <Compile Include="clbeCac.cs" />
+    <Compile Include="clbeCamposArchivo.cs" />
+    <Compile Include="clbeCiclo.cs" />
+    <Compile Include="clbeCliente.cs" />
+    <Compile Include="clbeClientePortado.cs" />
+    <Compile Include="clbeComision.cs" />
+    <Compile Include="clbeConsulSeguridad.cs" />
+    <Compile Include="clbeConsultaDatosClienteRequest.cs" />
+    <Compile Include="clbeCuentaCorriente.cs" />
+    <Compile Include="clbeCuentaSap.cs" />
+    <Compile Include="clbeDetalleProcesarIngresoAnulaciones.cs" />
+    <Compile Include="clbeEntidad.cs" />
+    <Compile Include="clbeEntidadRec.cs" />
+    <Compile Include="clbeEnvioCorreo.cs" />
+    <Compile Include="clbeEstado.cs" />
+    <Compile Include="clbeEstatusAfiliacion.cs" />
+    <Compile Include="clbeFecha.cs" />
+    <Compile Include="clbeFinanciamiento.cs" />
+    <Compile Include="clbeFinanciamientoSIOP.cs" />
+    <Compile Include="clbeFinanCuota.cs" />
+    <Compile Include="clbeInOut.cs" />
+    <Compile Include="clbeLogProceso.cs" />
+    <Compile Include="clbeMedioPago.cs" />
+    <Compile Include="clbeMoneda.cs" />
+    <Compile Include="clbeMontoAjuste.cs" />
+    <Compile Include="clbeOAC_Documento.cs" />
+    <Compile Include="clbeOAC_Financiamiento.cs" />
+    <Compile Include="clbeObjetoGenerico.cs" />
+    <Compile Include="clbeOCC.cs" />
+    <Compile Include="clbePagosDobles.cs" />
+    <Compile Include="clbeParametro.cs" />
+    <Compile Include="clbeParamFinanciamiento.cs" />
+    <Compile Include="clbeParametroDet.cs" />
+    <Compile Include="clbePlataforma.cs" />
+    <Compile Include="clbePrebilling.cs" />
+    <Compile Include="clbePrefijo.cs" />
+    <Compile Include="clbeProcesoPorta.cs" />
+    <Compile Include="clbeProducto.cs" />
+    <Compile Include="clbeRecibosPortabilidad.cs" />
+    <Compile Include="clbeReglasFinanciamiento.cs" />
+    <Compile Include="clbeReglasFin_DecisionDet.cs" />
+    <Compile Include="clbeReglasFin_Roaming.cs" />
+    <Compile Include="clbeReglasFin_RoamingDet.cs" />
+    <Compile Include="clbeRelacionEntidadRec.cs" />
+    <Compile Include="clbeReporteSeguimiento.cs" />
+    <Compile Include="clbeReporteSeguimientoDet.cs" />
+    <Compile Include="clbeReprocConcilCajas.cs" />
+    <Compile Include="clbeReprocesoConciliacion.cs" />
+    <Compile Include="clbeResultado.cs" />
+    <Compile Include="clbeServicio.cs" />
+    <Compile Include="clbeTipoPago.cs" />
+    <Compile Include="clbeSolicitud.cs" />
+    <Compile Include="clbeSeguimiento.cs" />
+    <Compile Include="clbeConsolidadoConciliacion.cs" />
+    <Compile Include="ConsConciIngresoExtornoRest\clbeConsConciIngresoExtornoBodyRequest.cs" />
+    <Compile Include="ConsConciIngresoExtornoRest\clbeConsConciIngresoExtornoBodyResponse.cs" />
+    <Compile Include="ConsConciIngresoExtornoRest\clbeConsConciIngresoExtornoMessageRequest.cs" />
+    <Compile Include="ConsConciIngresoExtornoRest\clbeConsConciIngresoExtornoMessageResponse.cs" />
+    <Compile Include="ConsConciIngresoExtornoRest\clbeConsConciIngresoExtornoRequest.cs" />
+    <Compile Include="ConsConciIngresoExtornoRest\clbeConsConciIngresoExtornoResponse.cs" />
+    <Compile Include="ConsConciIngresoExtornoRest\clbeConsConciListadoIngresoExtornoResponse.cs" />
+    <Compile Include="ConsProcIngresoExtornoRest\clbeConsProcIngresoExtornoBodyRequest.cs" />
+    <Compile Include="ConsProcIngresoExtornoRest\clbeConsProcIngresoExtornoBodyResponse.cs" />
+    <Compile Include="ConsProcIngresoExtornoRest\clbeConsProcIngresoExtornoMessageRequest.cs" />
+    <Compile Include="ConsProcIngresoExtornoRest\clbeConsProcIngresoExtornoMessageResponse.cs" />
+    <Compile Include="ConsProcIngresoExtornoRest\clbeConsProcIngresoExtornoRequest.cs" />
+    <Compile Include="ConsProcIngresoExtornoRest\clbeConsProcIngresoExtornoResponse.cs" />
+    <Compile Include="ConsProcIngresoExtornoRest\clbeConsProcListIngresoExtornoResponse.cs" />
+    <Compile Include="consultarDatosOCCRest\consultarDatosOCCRequest.cs" />
+    <Compile Include="consultarDatosOCCRest\consultarDatosOCCRequestType.cs" />
+    <Compile Include="consultarDatosOCCRest\consultarDatosOCCResponseType.cs" />
+    <Compile Include="consultarDatosOCCRest\datosOCC.cs" />
+    <Compile Include="consultarDatosOCCRest\HeaderRequest.cs" />
+    <Compile Include="consultarDatosOCCRest\listaOpcional.cs" />
+    <Compile Include="consultarDatosOCCRest\MessageResponseConsultarOCC.cs" />
+    <Compile Include="consultarDatosOCCRest\responseAudit.cs" />
+    <Compile Include="consultarDatosOCCRest\responseData.cs" />
+    <Compile Include="ConsultarFraccionamiento\Request\ConsultarFraccionamientoBodyRequest.cs" />
+    <Compile Include="ConsultarFraccionamiento\Request\ConsultarFraccionamientoDataRequest.cs" />
+    <Compile Include="ConsultarFraccionamiento\Request\ConsultarFraccionamientoDtpRequest.cs" />
+    <Compile Include="ConsultarFraccionamiento\Request\ConsultarFraccionamientoMessageRequest.cs" />
+    <Compile Include="ConsultarFraccionamiento\Request\ConsultarFraccionamientoRequest.cs" />
+    <Compile Include="ConsultarFraccionamiento\Response\ConsultarFraccionamientoBodyResponse.cs" />
+    <Compile Include="ConsultarFraccionamiento\Response\ConsultarFraccionamientoClaroFaultResponse.cs" />
+    <Compile Include="ConsultarFraccionamiento\Response\ConsultarFraccionamientoConsultarResponse.cs" />
+    <Compile Include="ConsultarFraccionamiento\Response\ConsultarFraccionamientoDataResponse.cs" />
+    <Compile Include="ConsultarFraccionamiento\Response\ConsultarFraccionamientoDtpResponse.cs" />
+    <Compile Include="ConsultarFraccionamiento\Response\ConsultarFraccionamientoListaCabeceraResponse.cs" />
+    <Compile Include="ConsultarFraccionamiento\Response\ConsultarFraccionamientoListaDetalleResponse.cs" />
+    <Compile Include="ConsultarFraccionamiento\Response\ConsultarFraccionamientoMessageResponse.cs" />
+    <Compile Include="ConsultarFraccionamiento\Response\ConsultarFraccionamientoStatusResponse.cs" />
+    <Compile Include="CreacionOCCs\clbeCreacionOCCCab.cs" />
+    <Compile Include="CreacionOCCs\clbeCreacionOCCDet.cs" />
+    <Compile Include="DataPowerRest\Arg.cs" />
+    <Compile Include="DataPowerRest\AuditRequest.cs" />
+    <Compile Include="DataPowerRest\AuditResponse.cs" />
+    <Compile Include="DataPowerRest\HeaderRequest.cs" />
+    <Compile Include="DataPowerRest\HeaderResponse.cs" />
+    <Compile Include="DataPowerRest\HeadersRequest.cs" />
+    <Compile Include="DataPowerRest\HeadersResponse.cs" />
+    <Compile Include="DataPowerRest\Status.cs" />
+    <Compile Include="DataPowerRest\VarArg.cs" />
+    <Compile Include="ENMessage.cs" />
+    <Compile Include="ProcesarIngresoExtornoRest\clbeProcesarIngresoExtornoBodyRequest.cs" />
+    <Compile Include="ProcesarIngresoExtornoRest\clbeProcesarIngresoExtornoBodyResponse.cs" />
+    <Compile Include="ProcesarIngresoExtornoRest\clbeProcesarIngresoExtornoMessageRequest.cs" />
+    <Compile Include="ProcesarIngresoExtornoRest\clbeProcesarIngresoExtornoMessageResponse.cs" />
+    <Compile Include="ProcesarIngresoExtornoRest\clbeProcesarIngresoExtornoRequest.cs" />
+    <Compile Include="ProcesarIngresoExtornoRest\clbeProcesarIngresoExtornoResponse.cs" />
+    <Compile Include="ProcesarIngresoExtornoRest\clbeProcesarListDetalleIngresoExtornoRequest.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="clbeUsuario.cs" />
+    <Compile Include="clbeWSMenu.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

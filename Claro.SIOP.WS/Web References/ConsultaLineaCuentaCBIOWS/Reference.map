@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DiscoveryClientResultsFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Results>
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.SchemaReference" url="http://172.19.110.42:20000/ConsultaLineaCuentaCBIOWS/ebsConsultaLineaCuentaWSSB11?xsd=1" filename="ebsConsultaLineaCuentaWSSB11.xsd" />
+    <DiscoveryClientResult referenceType="System.Web.Services.Discovery.ContractReference" url="http://172.19.110.42:20000/ConsultaLineaCuentaCBIOWS/ebsConsultaLineaCuentaWSSB11?wsdl" filename="ConsultaLineaCuentaWS.wsdl" />
+  </Results>
+</DiscoveryClientResultsFile>

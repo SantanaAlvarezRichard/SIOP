@@ -1,0 +1,273 @@
+﻿legend
+{
+    font-family:Arial;
+    font-size:11px;
+    font-weight:bold;
+    color:Navy;
+}
+
+h2
+{
+    width:100%;
+    margin-top:20px;
+    text-align:center;
+    font-size:20px;
+    color:Navy;
+}
+
+#wrapper
+{   
+    margin-left:auto;
+    margin-right:auto;
+    width:1000px; /*950px;*/
+    height:100%;
+}
+
+.rangoFechas
+{    
+    width:99.5%;
+    height:60px;
+}
+
+.filtros-1
+{
+    width:99.5%;
+    height:110px; 
+}
+
+.fila-1
+{      
+    width:100%;
+    height:23px;
+    margin-bottom:0px;
+}
+
+
+.textoControl, .controlFecha, .controlBtn, .controlImg, .controlCombo, .a1
+{
+    float:left;
+    line-height:23px;
+}
+.textoControl
+{
+    text-align:right;
+    padding-right:5px;
+    width:118px;
+    height:23px;
+}
+
+.estiloTexto
+{
+    font-family:Arial;
+    font-size:11px;    
+    color:Navy;
+    font-weight: 700;
+}
+
+.controlFecha
+{
+    width:80px; 
+    height:23px;    
+}
+
+.controlBtn, .controlBtn-2
+{    
+    text-align:center;
+    width:97px;
+    height:23px;
+}
+
+.controlBtn-2
+{    
+    float:right;
+    text-align:center;
+    width:110px;
+    line-height:23px;    
+}
+
+.controlImg
+{     
+    text-align:center;    
+    padding-top:0px;
+    width:40px;
+    height:22px;
+    line-height:23px;
+}
+
+.controlCombo
+{
+    width:200px;
+}
+
+.fieldsetTabla-1, .fieldsetTabla-2
+{
+    float: left;
+    margin-bottom: 10px;
+}
+.fieldsetTabla-1
+{    
+    width:510px; /* 590px;/*510px;*/
+    height: 340px;            
+}
+.fieldsetTabla-2
+{          
+    width: 368px; /*358px; /*368px;*/
+    height: 340px;
+    margin-left: 15px;
+    
+    padding-left:10px;
+}
+
+.fieldsetTabla-3
+{
+    width:99.5%;
+    height:330px;
+}
+
+.panelTabla-1, .panelTabla-2
+{
+    margin-left:auto;
+    margin-right:auto;
+}
+.panelTabla-1
+{  
+    width:95%;
+    height:300px;    
+}
+.panelTabla-2
+{
+    width: 952px; /* 902 */
+    height: 255px;    
+}
+
+
+.panelTablaReg-1
+{          
+    width:95%;
+    min-height:150px;       
+}
+.panelTablaReg-2
+{ 
+    width: 940px; /*890px;*/
+    min-height:150px;
+}
+
+
+.separar
+{    
+    width:100%;
+    height:5px;
+    margin-bottom:0px;
+}
+
+.borrarFloat
+{
+    clear:both;
+}
+
+.a1
+{
+    margin-left:2px;
+}
+.a2
+{
+    width:200px;
+}
+.a3
+{
+    width:80px;
+}
+.a4
+{
+    width:50px;   
+}
+.a5
+{
+    margin-left:80px;
+}
+.a6
+{
+    margin-top:0px;    
+    padding-right:10px;
+    float:right;    
+}
+.a7
+{    
+    float:right;    
+    padding-right:30px;
+}
+.textoIzq
+{
+    text-align:left;    
+}
+
+/***********************************/
+.CajaDialogo-1, .CajaDialogo-2, .CajaDialogo-3
+{    
+    margin-top: 5%;
+    background-color: White;
+    padding: 0px;
+    font-weight: bold;
+    font-style: italic;
+    border: 4px outset #3980F4;
+ }
+.CajaDialogo-1
+{    
+    width: 270px;  
+    height: 150px;    
+}
+.CajaDialogo-2
+{
+    width: 375px;
+    height:175px;
+}
+.CajaDialogo-3
+{
+    width: 290px;
+    height:200px;
+}
+
+.filaPanel-1
+{  
+    width: 100%;
+    height: 35px;
+    text-align:center;
+}
+
+.filaBotonesPopup-1
+{    
+    width: 179px;
+    height: 33px;    
+    padding-top:10px;
+    padding-left: 91px;
+    border-top: 4px outset Gray;
+}
+
+.FondoAplicacion
+{
+    background-color: Gray;
+    filter: alpha(opacity=70);
+    opacity: 0.7;
+}
+
+
+.pag
+{
+    width: 100%;
+    padding-left: 10px;   
+    margin-top: 0;
+}
+
+
+.tituloTab
+{
+    color: Black;       
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.tituloTab:hover
+{
+    color: Navy;   
+    font-size: 12px;
+}

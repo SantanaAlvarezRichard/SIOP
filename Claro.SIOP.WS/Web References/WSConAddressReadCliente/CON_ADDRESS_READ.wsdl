@@ -1,0 +1,555 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WL5G3N0:definitions xmlns:WL5G3N2="http://ericsson.com/services/ws_CIL_7" xmlns:WL5G3N1="http://ericsson.com/services/ws_CIL_7/addressread" xmlns:WL5G3N3="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://ericsson.com/services/ws_CIL_7" xmlns:WL5G3N0="http://schemas.xmlsoap.org/wsdl/">
+  <WL5G3N0:types>
+    <xs:schema xmlns:sch1="http://lhsgroup.com/lhsws/svlany" xmlns:tns="http://ericsson.com/services/ws_CIL_7" xmlns:sch0="http://lhsgroup.com/lhsws/money" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:sch2="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:lhsws="http://lhsgroup.com/lhsws/money" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope" xmlns:sch3="http://ericsson.com/services/ws_CIL_7/addressread" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://lhsgroup.com/lhsws/money" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+      <xs:complexType name="money">
+        <xs:sequence>
+          <xs:element name="amount" type="xs:double" />
+          <xs:element name="currency" type="xs:string" />
+        </xs:sequence>
+      </xs:complexType>
+    </xs:schema>
+    <xs:schema xmlns:sch1="http://lhsgroup.com/lhsws/svlany" xmlns:tns="http://ericsson.com/services/ws_CIL_7" xmlns:sch0="http://lhsgroup.com/lhsws/money" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:sch2="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:lhsws="http://lhsgroup.com/lhsws/svlany" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope" xmlns:sch3="http://ericsson.com/services/ws_CIL_7/addressread" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://lhsgroup.com/lhsws/svlany" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+      <xs:complexType name="svlany">
+        <xs:sequence>
+          <xs:element name="content" type="xs:string" />
+        </xs:sequence>
+      </xs:complexType>
+    </xs:schema>
+    <xs:schema xmlns:sch1="http://lhsgroup.com/lhsws/svlany" xmlns:tns="http://ericsson.com/services/ws_CIL_7" xmlns:sch0="http://lhsgroup.com/lhsws/money" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:sch2="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:wsi="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ericsson="http://ericsson.com/schemas" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope" xmlns:sch3="http://ericsson.com/services/ws_CIL_7/addressread" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+      <xs:complexType name="sessionChangeResponse" />
+      <xs:complexType name="valuesListpartRequest">
+        <xs:all>
+          <xs:element name="key" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+													&lt;p&gt; Name of the value that shall be changed. See release dependent documentation for supported keys&lt;/p&gt;
+												</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="value" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+													&lt;p&gt;New value for a named value.&lt;/p&gt;
+												</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+        </xs:all>
+      </xs:complexType>
+      <xs:complexType name="valuesRequest">
+        <xs:annotation>
+          <xs:documentation>
+								&lt;p&gt;A list of all named values that shall be changed with this command.&lt;/p&gt;
+							</xs:documentation>
+        </xs:annotation>
+        <xs:sequence>
+          <xs:element maxOccurs="unbounded" name="item" type="wsi:valuesListpartRequest" />
+        </xs:sequence>
+      </xs:complexType>
+      <xs:complexType name="sessionChangeRequest">
+        <xs:annotation>
+          <xs:documentation>
+					&lt;p&gt;
+					
+					&lt;/p&gt;
+				</xs:documentation>
+        </xs:annotation>
+        <xs:all>
+          <xs:element minOccurs="0" name="values" type="wsi:valuesRequest" />
+        </xs:all>
+      </xs:complexType>
+    </xs:schema>
+    <xs:schema xmlns:sch1="http://lhsgroup.com/lhsws/svlany" xmlns:tns="http://ericsson.com/services/ws_CIL_7" xmlns:sch0="http://lhsgroup.com/lhsws/money" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:sch2="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:sessionchange="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:wsi="http://ericsson.com/services/ws_CIL_7/addressread" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ericsson="http://ericsson.com/schemas" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope" xmlns:sch3="http://ericsson.com/services/ws_CIL_7/addressread" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://ericsson.com/services/ws_CIL_7/addressread" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+      <xs:import namespace="http://ericsson.com/services/ws_CIL_7/sessionchange" />
+      <xs:element name="addressReadRequest" type="sch3:addressReadRequest" />
+      <xs:element name="addressReadResponse" type="sch3:addressReadResponse" />
+      <xs:complexType name="addressReadResponse">
+        <xs:annotation>
+          <xs:documentation>
+					&lt;p&gt; A list of all addresses with the required address role specified in
+					in-parameter &lt;code&gt;ADR_TYPE&lt;/code&gt;.  &lt;/p&gt;
+				</xs:documentation>
+        </xs:annotation>
+        <xs:all>
+          <xs:element minOccurs="0" name="adrSeq" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;sequence no of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrRoles" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;All address roles assigned to the party. This argument is modeled as a
+							&lt;code&gt;STRING&lt;/code&gt; containing the character encodings of the various
+							address roles, as defined in &lt;code&gt;ADDRESSROLES.READ&lt;/code&gt;.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrJurTaxOverridden" type="xs:boolean">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; jurisdiction address used for taxation different to billing address of customer by at least one of billling accounts. &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrTempbillOverridden" type="xs:boolean">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; temporary billing address is overridden by at least one of billling accounts. &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="ttlId" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Title of the customer.  &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="ttlIdPub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the title&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrLname" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; last name of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrName" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;company name if applicable&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrFname" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; first name of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrStreet" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;street of the postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrStreetno" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; street no of the postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrZip" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; zip of the postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrCity" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; city of the postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="lngCode" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; language code of the party&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="lngCodePub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the language&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrNote1" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; note 1 of the postal address&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrNote2" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; note 2 of the postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrNote3" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; note 3 of the postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrJbdes" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;job description of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrPhn1Area" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;phone no.1 areacode of the voice address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrPhn1" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; phone no.1 of the voice address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrPhn2Area" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;phone no.2 areacode of the voice address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrPhn2" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; phone no.2 of the voice address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrFaxArea" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; fax no.1 areacode of the fax address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrFax" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;fax no.1 of the fax address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrMname" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;middle initial name of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrEmail" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;email address of the party&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrSmsno" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; short message no of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrYears" type="xs:integer">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;years at this postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrState" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; state of the postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrCounty" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;county of the postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrValiddate" type="xs:dateTime">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;date of last address validation&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrInccode" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; incorporated city area of the postal address&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrUrgent" type="xs:boolean">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; address is of "urgent" type &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrForward" type="xs:boolean">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;address may be forwarded for commercial purposes &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrLocation1" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; additional address information 1 of the postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrLocation2" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; additional address information 2 of the postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrRemark" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;hints for installation workforce of the postal address &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrTaxno" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; tax registration number of the party&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrCompno" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; company registration number of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="idtypeCode" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;identity-type code of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrIdno" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; identity-number of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrBirthdt" type="xs:date">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; birth date of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrSocialseno" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; social security number of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrDrivelicence" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; driving licence number of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrSex" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; gender of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrEmployer" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; employer of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrCusttype" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; type of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="masCode" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; marital status of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="masCodePub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the marital status.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrNationality" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; nationality of the party &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrNationalityPub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the country&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrEmployee" type="xs:boolean">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; remark if customer is an employee &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="csId" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; internal BSCS customer id &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="csIdPub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Customers public key&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="countryId" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;country id of the postal address&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="countryIdPub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the country&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="adrCode" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Address code for external system usage&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+        </xs:all>
+      </xs:complexType>
+      <xs:complexType name="inputAttributes">
+        <xs:annotation>
+          <xs:documentation>
+					&lt;p&gt;&lt;/p&gt;
+				</xs:documentation>
+        </xs:annotation>
+        <xs:all>
+          <xs:element minOccurs="0" name="adrType" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Address type common to all addresses that should be retrieved. If omitted, the
+							default address role as delivered by &lt;code&gt;ADDRESSROLES.READ&lt;/code&gt; will be used. &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="csId" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; internal BSCS customer id &lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="csIdPub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Customers public key&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+        </xs:all>
+      </xs:complexType>
+      <xs:complexType name="addressReadRequest">
+        <xs:all>
+          <xs:element minOccurs="0" name="inputAttributes" type="sch3:inputAttributes" />
+          <xs:element minOccurs="0" name="sessionChangeRequest" type="sessionchange:sessionChangeRequest" />
+        </xs:all>
+      </xs:complexType>
+    </xs:schema>
+  </WL5G3N0:types>
+  <WL5G3N0:message name="addressReadRequest">
+    <WL5G3N0:part name="addressReadRequest" element="WL5G3N1:addressReadRequest" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="addressReadResponse">
+    <WL5G3N0:part name="addressReadResponse" element="WL5G3N1:addressReadResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:portType name="AddressReadService">
+    <WL5G3N0:operation name="addressRead">
+      <WL5G3N0:documentation>&lt;![CDATA[&lt;p&gt;Read the address of a particular customer, which are represents the given
+     address role. If no address role is given, the address for the default address role is returned.&lt;/p&gt;]]&gt;</WL5G3N0:documentation>
+      <WL5G3N0:input name="addressReadRequest" message="WL5G3N2:addressReadRequest" />
+      <WL5G3N0:output name="addressReadResponse" message="WL5G3N2:addressReadResponse" />
+    </WL5G3N0:operation>
+  </WL5G3N0:portType>
+  <WL5G3N0:binding name="AddressReadServiceSoap11" type="WL5G3N2:AddressReadService">
+    <WL5G3N3:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <WL5G3N0:operation name="addressRead">
+      <WL5G3N3:operation soapAction="" />
+      <WL5G3N0:input name="addressReadRequest">
+        <WL5G3N3:body use="literal" />
+      </WL5G3N0:input>
+      <WL5G3N0:output name="addressReadResponse">
+        <WL5G3N3:body use="literal" />
+      </WL5G3N0:output>
+    </WL5G3N0:operation>
+  </WL5G3N0:binding>
+  <WL5G3N0:service name="AddressReadService">
+    <WL5G3N0:documentation>OSB Service</WL5G3N0:documentation>
+    <WL5G3N0:port name="AddressReadServiceSoap11" binding="WL5G3N2:AddressReadServiceSoap11">
+      <WL5G3N3:address location="http://localhost:24020/esb/api/con/CON_ADDRESS_READ" />
+    </WL5G3N0:port>
+  </WL5G3N0:service>
+</WL5G3N0:definitions>

@@ -1,0 +1,118 @@
+﻿
+#fuente_header {
+  font-size: 12pt;
+}
+
+#containerBoostrap .container {
+  width: 100%;
+}
+
+.ui-accordion .ui-accordion-header
+{    
+    font-size: 11pt;
+    padding: 4px;
+}
+
+.ui-state-active 
+{
+    border: 1px solid #337ab7;
+    background: #337ab7;
+    font-size: 10pt;
+    font-family: Arial;
+}
+
+.ui-state-default
+{
+    border: 1px solid #337ab7;
+    background: #337ab7;
+    color: White;
+    font-size: 10pt;
+    font-family: Arial;
+}
+
+.myHeader 
+{
+    text-align: left;
+    font-size: 8pt;
+    height: 20px;
+}
+
+fieldset.scheduler-border {
+    border: 1px groove #ddd !important;
+    padding: 0 1.4em 1.4em 1.4em !important;
+    margin: 0 0 1.5em 0 !important;
+    -webkit-box-shadow:  0px 0px 0px 0px #000;
+            box-shadow:  0px 0px 0px 0px #000;
+}
+
+legend.scheduler-border {
+    font-size: 11px !important;
+    font-family: Arial;
+    font-weight: bold !important;
+    text-align: left !important;
+    width:auto;
+    padding:0 10px;
+    border-bottom:none;
+    color: Navy;
+}
+
+.label_body
+{
+    font-size: 12px;
+    font-family: Arial;
+    color: Navy;
+}
+
+.Boton
+{
+    margin-top: 0px; 
+}
+
+.distancia_boton
+{
+    width: 80%;
+}
+
+.ui-widget INPUT 
+{
+    font-size: 11px;
+}
+
+.container-4
+{
+   /* overflow: scroll;*/
+}
+
+#pnlPagBody
+{
+    width: 150% !important;
+}
+
+.controlPieTabla 
+{
+    text-align: center !important;
+}
+
+.textoPieTabla
+{
+    width: 120px;
+}
+
+.cssDatosGrillaCargaMasiva
+{
+    overflow-y: scroll;
+    height: 200px;
+}
+
+#divCargaMasiva
+{
+    /*height: 424px !important;*/
+}
+#divConsulta
+{
+    /*height: 400px !important;*/
+}
+#divPaginacionConsultar
+{
+    display: none;
+}

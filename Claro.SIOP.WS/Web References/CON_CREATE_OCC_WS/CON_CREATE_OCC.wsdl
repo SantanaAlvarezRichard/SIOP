@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WL5G3N0:definitions xmlns:WL5G3N2="http://ericsson.com/services/ws_CIL_7" xmlns:WL5G3N1="http://ericsson.com/services/ws_CIL_7/bookingrequestwrite" xmlns:WL5G3N3="http://schemas.xmlsoap.org/wsdl/soap/" targetNamespace="http://ericsson.com/services/ws_CIL_7" xmlns:WL5G3N0="http://schemas.xmlsoap.org/wsdl/">
+  <WL5G3N0:types>
+    <xs:schema xmlns:sch1="http://lhsgroup.com/lhsws/svlany" xmlns:tns="http://ericsson.com/services/ws_CIL_7" xmlns:sch0="http://lhsgroup.com/lhsws/money" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:sch2="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:lhsws="http://lhsgroup.com/lhsws/money" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope" xmlns:sch3="http://ericsson.com/services/ws_CIL_7/bookingrequestwrite" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://lhsgroup.com/lhsws/money" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+      <xs:complexType name="money">
+        <xs:sequence>
+          <xs:element name="amount" type="xs:double" />
+          <xs:element name="currency" type="xs:string" />
+        </xs:sequence>
+      </xs:complexType>
+    </xs:schema>
+    <xs:schema xmlns:sch1="http://lhsgroup.com/lhsws/svlany" xmlns:tns="http://ericsson.com/services/ws_CIL_7" xmlns:sch0="http://lhsgroup.com/lhsws/money" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:sch2="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:lhsws="http://lhsgroup.com/lhsws/svlany" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope" xmlns:sch3="http://ericsson.com/services/ws_CIL_7/bookingrequestwrite" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://lhsgroup.com/lhsws/svlany" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+      <xs:complexType name="svlany">
+        <xs:sequence>
+          <xs:element name="content" type="xs:string" />
+        </xs:sequence>
+      </xs:complexType>
+    </xs:schema>
+    <xs:schema xmlns:sch1="http://lhsgroup.com/lhsws/svlany" xmlns:tns="http://ericsson.com/services/ws_CIL_7" xmlns:sch0="http://lhsgroup.com/lhsws/money" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:sch2="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:wsi="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:ericsson="http://ericsson.com/schemas" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope" xmlns:sch3="http://ericsson.com/services/ws_CIL_7/bookingrequestwrite" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+      <xs:complexType name="sessionChangeResponse" />
+      <xs:complexType name="valuesListpartRequest">
+        <xs:all>
+          <xs:element name="key" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+													&lt;p&gt; Name of the value that shall be changed. See release dependent documentation for supported keys&lt;/p&gt;
+												</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="value" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+													&lt;p&gt;New value for a named value.&lt;/p&gt;
+												</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+        </xs:all>
+      </xs:complexType>
+      <xs:complexType name="valuesRequest">
+        <xs:annotation>
+          <xs:documentation>
+								&lt;p&gt;A list of all named values that shall be changed with this command.&lt;/p&gt;
+							</xs:documentation>
+        </xs:annotation>
+        <xs:sequence>
+          <xs:element maxOccurs="unbounded" name="item" type="wsi:valuesListpartRequest" />
+        </xs:sequence>
+      </xs:complexType>
+      <xs:complexType name="sessionChangeRequest">
+        <xs:annotation>
+          <xs:documentation>
+					&lt;p&gt;
+					
+					&lt;/p&gt;
+				</xs:documentation>
+        </xs:annotation>
+        <xs:all>
+          <xs:element minOccurs="0" name="values" type="wsi:valuesRequest" />
+        </xs:all>
+      </xs:complexType>
+    </xs:schema>
+    <xs:schema xmlns:sessionchange="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:sch2="http://ericsson.com/services/ws_CIL_7/sessionchange" xmlns:tns="http://ericsson.com/services/ws_CIL_7" xmlns:wsi="http://ericsson.com/services/ws_CIL_7/bookingrequestwrite" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope" xmlns:sch1="http://lhsgroup.com/lhsws/svlany" xmlns:money="http://lhsgroup.com/lhsws/money" xmlns:ericsson="http://ericsson.com/schemas" xmlns:sch3="http://ericsson.com/services/ws_CIL_7/bookingrequestwrite" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:sch0="http://lhsgroup.com/lhsws/money" attributeFormDefault="unqualified" elementFormDefault="qualified" targetNamespace="http://ericsson.com/services/ws_CIL_7/bookingrequestwrite" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+      <xs:import namespace="http://ericsson.com/services/ws_CIL_7/sessionchange" />
+      <xs:import namespace="http://lhsgroup.com/lhsws/money" />
+      <xs:element name="bookingRequestWriteRequest" type="sch3:bookingRequestWriteRequest" />
+      <xs:element name="bookingRequestWriteResponse" type="sch3:bookingRequestWriteResponse" />
+      <xs:complexType name="bookingRequestWriteResponse" />
+      <xs:complexType name="inputAttributes">
+        <xs:annotation>
+          <xs:documentation>
+					&lt;p&gt;&lt;/p&gt;
+				</xs:documentation>
+        </xs:annotation>
+        <xs:all>
+          <xs:element name="actionCode" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; Action Code.
+							&lt;ul&gt;&lt;li&gt;'I' : Insert&lt;/li&gt;&lt;li&gt;'D' : Delete&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;p&gt;For Delete action, booking request that have been billed will be deleted only if the DeleteAlreadyBilledOCC is set to true (which might be required for recurring charges that need to be canceled).&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="feeClass" type="xs:integer">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;
+							This parameter indicates the category of the booking request.
+							The following values are supported :&lt;ul&gt;&lt;li&gt;1 : credit on the invoice&lt;/li&gt;&lt;li&gt;2 : credit on the call&lt;/li&gt;&lt;li&gt;3 : credit/charge, based on an event service generated by a user (OCC)&lt;/li&gt;&lt;li&gt;4 : charge, based on an event service generated by the system&lt;/li&gt;&lt;li&gt;5 : free unit credit&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="rpcode" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Rate plan&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="rpcodePub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the rate plan&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="spcode" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Service Package Code&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="spcodePub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the service package&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="sncode" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Service Code&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="sncodePub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the service&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="rpVscode" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Version Code&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="eventCode" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Event Code&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="amount" type="sch0:money">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Amount of Booking Request, determines credit or debit&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="amountRel" type="xs:double">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;relative amount: use either &lt;code&gt;AMOUNT&lt;/code&gt; for absolute amounts or &lt;code&gt;AMOUNT_REL&lt;/code&gt; for relative amount (factor)&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="numPeriods" type="xs:integer">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; Number of Bills Booking Request will be applied to. Must be set to 1 for non recurring fees, greater than 1 or -1 for recurring fees. -1 means, that the fee is charged with every bill run.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="periodEndDate" type="xs:dateTime">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; Alternative to PERIOD. Is the date, up to which the fee is applied to the bill. A valid end date overrules PERIOD&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="firstPeriodProrate" type="xs:boolean">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt; First application of fee to bill is pro-rated.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="validFrom" type="xs:dateTime">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Booking Request is valid from this date&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="glcode" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;General Ledger account to be used by this Booking Request. Changing the default GLCODE is only possible if the registry entry "/CMS Settings/Accounting Settings/GLAccountOverrideAllowed" is set to true.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="remark" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;This field is generated by server for fee classes pertaining to Invoice(1), Call Record(2) and Service(3/4).&lt;/p&gt;&lt;p&gt;Any input provided by client is concatenated with the generated remark.&lt;/p&gt;&lt;p&gt;Following information are available through generated remark:&lt;ul&gt;&lt;li&gt;Invoice: Invoice Number, Date and Amount&lt;/li&gt;&lt;li&gt;Call Record: Market Name, Port and Amount&lt;/li&gt;&lt;li&gt;Service: Service Name&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;&lt;p&gt;No remark is generated for Fee Class 5, i.e. Free Unit.&lt;/p&gt;&lt;p&gt;Any additional information if needed, e.g. Directory Number or Call Date etc. should be passed in by client.
+							&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="seqno" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Sequence Number - This is needed for deleting a specified row&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element name="feeType" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;type of fee.&lt;ul&gt;&lt;li&gt;'R' : Recurring&lt;/li&gt;&lt;li&gt;'N' : Non-recurring&lt;/li&gt;&lt;/ul&gt;&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="billFormat" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Bill format string for this fee.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="jobcost" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Jobcost to be used by this Booking Request&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="jobcostPub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the job cost&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="jobcostdisc" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Jobcost Identifier for Discounts to be used by this Booking Request&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="jobcostdiscPub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the job cost&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="jobcostmin" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Jobcost Identifier for Minimal Commitments to be used by this Booking Request&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="jobcostminPub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the job cost&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="glcodedisc" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;General Ledger Account for Discounts to be used by this Booking Request. Changing the default discount GLCODE is only possible if the registry entry "/CMS Settings/Accounting Settings/GLAccountOverrideAllowed" is set to true.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="glcodemin" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;General Ledger Account for Minimal Commitments to be used by this Booking Request. Changing the default minimum commitments GLCODE is only possible if the registry entry "/CMS Settings/Accounting Settings/GLAccountOverrideAllowed" is set to true.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="ivId" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Invoice Id&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="servcatCode" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Service Category&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="servCode" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Service Code&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="servType" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Service Type&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="fuPackId" type="xs:integer">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;FreeUnit to apply through this booking request&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="fuPackIdPub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the free unit package&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="fuVer" type="xs:integer">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;FUP Element Version.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="fuPkver" type="xs:integer">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Free Units Package Version.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="fuPkelsq" type="xs:integer">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;FUP Element Sequence number.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="fuNum" type="xs:double">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Number of Free Units.&lt;/p&gt;&lt;p&gt;The &lt;code&gt;FU_NUM&lt;/code&gt;  value  will be converted to an internal unit of measurement by CMS and stored in the database.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="recordId" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;CallRecord information, only valid for FEE_CLASS=2. Reference to the call event from the RTX table.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="recordSubId" type="xs:integer">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Call Data Record Sub Identifier, only valid for FEE_CLASS=2. Reference to the call event from the RTX table.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="rerateSeqno" type="xs:integer">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Call record re-rating sequence number, only valid for FEE_CLASS=2.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="recordSummaryId" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Call record summary identifier, only valid for FEE_CLASS=2.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="basePartId" type="xs:integer">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;UDR Base Part Identifier, only valid for FEE_CLASS=2. Reference to the base part of a call event from the RTX table.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="chargePartId" type="xs:integer">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;UDR Charge Part Identifier, only valid for FEE_CLASS=2. Reference to the charge part of a call event from the RTX table.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="dirnum" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Directory number of the Calling (served) party, used for the remark of a fee with FEE_CLASS=2 only.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="devicenum" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Contract device (Storage medium / port) number, used for the remark of a fee with FEE_CLASS=2 only.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="callDate" type="xs:dateTime">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Start Date and Time of the call, used for the remark of a fee with FEE_CLASS=2 only.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="billingAccountCode" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public billing account key&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="billingAccountId" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Private billing account key&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="csId" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;internal BSCS customer id.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="csIdPub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Customers public key&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="coId" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Contract Id&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="coIdPub" type="xs:string">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Public key of the contract&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+          <xs:element minOccurs="0" name="payerCustomerId" type="xs:long">
+            <xs:annotation>
+              <xs:documentation>
+							&lt;p&gt;Customer identifier of the fee payment responsible.&lt;/p&gt;
+						</xs:documentation>
+            </xs:annotation>
+          </xs:element>
+        </xs:all>
+      </xs:complexType>
+      <xs:complexType name="bookingRequestWriteRequest">
+        <xs:all>
+          <xs:element minOccurs="0" name="inputAttributes" type="sch3:inputAttributes" />
+          <xs:element minOccurs="0" name="sessionChangeRequest" type="sch2:sessionChangeRequest" />
+        </xs:all>
+      </xs:complexType>
+    </xs:schema>
+  </WL5G3N0:types>
+  <WL5G3N0:message name="bookingRequestWriteRequest">
+    <WL5G3N0:part name="bookingRequestWriteRequest" element="WL5G3N1:bookingRequestWriteRequest" />
+  </WL5G3N0:message>
+  <WL5G3N0:message name="bookingRequestWriteResponse">
+    <WL5G3N0:part name="bookingRequestWriteResponse" element="WL5G3N1:bookingRequestWriteResponse" />
+  </WL5G3N0:message>
+  <WL5G3N0:portType name="BookingRequestWriteService">
+    <WL5G3N0:operation name="bookingRequestWrite">
+      <WL5G3N0:documentation><![CDATA[<![CDATA[<p>
+        This command is used to write booking requests (formerly known as OCC).</p><p>
+        The category of the booking request to be written is defined in the <code>FEE_CLASS</code>
+        parameter.
+    </p><p>The mode of action to be done should be given in the <code>ACTION_CODE</code> parameter.</p><p>The actions insert and delete of a booking request are supported.</p>]]]]>&gt;<![CDATA[]]></WL5G3N0:documentation>
+      <WL5G3N0:input name="bookingRequestWriteRequest" message="WL5G3N2:bookingRequestWriteRequest" />
+      <WL5G3N0:output name="bookingRequestWriteResponse" message="WL5G3N2:bookingRequestWriteResponse" />
+    </WL5G3N0:operation>
+  </WL5G3N0:portType>
+  <WL5G3N0:binding name="BookingRequestWriteServiceSoap11" type="WL5G3N2:BookingRequestWriteService">
+    <WL5G3N3:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <WL5G3N0:operation name="bookingRequestWrite">
+      <WL5G3N3:operation soapAction="" />
+      <WL5G3N0:input name="bookingRequestWriteRequest">
+        <WL5G3N3:body use="literal" />
+      </WL5G3N0:input>
+      <WL5G3N0:output name="bookingRequestWriteResponse">
+        <WL5G3N3:body use="literal" />
+      </WL5G3N0:output>
+    </WL5G3N0:operation>
+  </WL5G3N0:binding>
+  <WL5G3N0:service name="BookingRequestWriteServiceSoap11QSService">
+    <WL5G3N0:documentation>OSB Service</WL5G3N0:documentation>
+    <WL5G3N0:port name="BookingRequestWriteServiceSoap11QSPort" binding="WL5G3N2:BookingRequestWriteServiceSoap11">
+      <WL5G3N3:address location="http://localhost:24000/CON_SOAP_BSCSiX/CON_CUSTOMER_READ/Services/Exposition/CON_CREATE_OCC" />
+    </WL5G3N0:port>
+  </WL5G3N0:service>
+</WL5G3N0:definitions>

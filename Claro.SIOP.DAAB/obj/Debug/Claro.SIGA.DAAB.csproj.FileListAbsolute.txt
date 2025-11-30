@@ -1,0 +1,5 @@
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.DAAB\bin\Debug\Claro.SIGA.DAAB.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.DAAB\bin\Debug\Claro.SIGA.DAAB.pdb
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.DAAB\obj\Debug\ResolveAssemblyReference.cache
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.DAAB\obj\Debug\Claro.SIGA.DAAB.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.DAAB\obj\Debug\Claro.SIGA.DAAB.pdb

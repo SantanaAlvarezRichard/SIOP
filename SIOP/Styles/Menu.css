@@ -1,0 +1,109 @@
+﻿.menustyle
+{
+padding:0px; 
+margin:0px;
+/*background-color:#ffffff;
+color:#ffffff;*/ 
+/*background-color: #5991BB;
+color: #0059AA*/
+text-align:left; 
+font-family:Arial; 
+font-size:12px; 
+/*font-weight:bold; */
+text-decoration:none; 
+}
+.menuitem 
+{
+/*background-color:white;*/
+
+font-family:Arial;
+font-size:12px;
+padding:2px;
+padding-left:5px;
+padding-right:15px;
+cursor:crosshair;
+cursor:hand;
+/*background-color:#003366; 
+color:#dae8f5; */
+background-color: #3C7FAF;
+color: #FFFFFF;
+text-align:left; 
+text-decoration:none; 
+/*border-color:#000000;*/
+}
+.highlighteditem { font-size: 12px; font-family: Arial; color: #003366; background-color: #ffffff; cursor: default}
+.mouseover 
+{
+/*background-color:silver;*/
+/*color:black;*/
+
+font-family:Arial;
+font-size:12px;
+padding:2px;
+padding-left:5px;
+padding-right:15px;
+cursor:hand;
+background-color: #3C7FAF;
+color: #FFFFFF;
+text-decoration:none;
+}
+.submenu
+{
+/*cursor:hand;*/
+/***border:solid 1px #000000;*/
+/*background-color:#ffffff; 
+text-decoration:none; */
+/****BORDER-RIGHT: black 1px solid; 
+BORDER-TOP: black 1px  solid; 
+BORDER-LEFT: black 1px  solid; 
+BORDER-BOTTOM: black 1px  solid;*/
+/*color:#003366;*/
+/*****offset-width: 100px;*/
+}
+.submenu .menuitem 
+{
+/*background-color:white;*/
+
+font-family:Arial;
+font-size:12px;
+border-bottom:#a8c4ef 1px solid;
+/*border-left-color:White 1px;
+border-right-color:White 1px;
+border-top-color:White 
+1px;border-style:solid;*/
+
+padding:2px;
+padding-left:5px;
+padding-right:15px;
+cursor:hand;
+/*background-color:#ffffff; 
+color:#003366; */
+background-color: #3C7FAF;
+color: #FFFFFF;
+text-align:left; 
+text-decoration:none; 
+}
+/*background-color:#fefeab; 
+color:#003366; */
+
+.submenu.mouseover 
+{
+/*background-color:silver;*/
+/*color:black;*/
+font-family:Arial;
+font-size:12px;
+border-left: #0059AA 1px solid;
+border-right: #0059AA 1px solid;
+border-top: #0059AA 1px solid;
+border-bottom: #0059AA 1px solid;
+padding:2px;
+padding-left:5px;
+padding-right:15px;
+cursor:hand;
+/*background-color:#fefeab; 
+color:#003366; */
+background-color: #FFFFFF; 
+color: #0059AA; 
+text-align:left; 
+text-decoration:none; 
+}

@@ -1,0 +1,1401 @@
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Desarrollo\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\log4net.dll
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v 3.0\Siop 2.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v5.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\Siop v6.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.0\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\aaaaaa\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\Nueva carpeta\siop v7.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\siop v7.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Copia de siop v7.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\v7.4\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\FuentesProduccion\v7.5\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v 8.05\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v8.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop 8.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v8.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v9\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\All Users\Documentos\Compartido\Siop v10\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\T11528\Escritorio\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Siop v12\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Nueva carpeta\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Siop v13.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.3\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Para el Tigre\Siop v13.4\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v14\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Proyecto Claro\escenario 3 y 4\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\T11528\Escritorio\Siop v17\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\nuevo trigrillo\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\T11528\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.1\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\user\Escritorio\Piloto 2\Siop v17.2\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\SCARBAJAL\PROYECTOS\SIOP\VERSION_ULTIMO\PRODUCCION\SIOP\slnSIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP_PRODUCCION\SIOP_PREBILLING\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\OSILVA\Escritorio\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\FuentesProduccion\SIOP_AFDA\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\documentos\Fuentes\Envios\SIOP20110928B\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\documentos\Fuentes\Envios\SIOP20110929\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+E:\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+E:\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+E:\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+E:\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+E:\PP_20120131_PQT-50815-TSK-3007\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\F_SIOP_FV_FINAL\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\DART\SIOP_FUENTE\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\DART\SIOP_FUENTE_ALINEADA\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\FileZillaFiles\FINANCIAMIENTO\SIOP_PRODUCCION\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_SD307290\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_SD-326701_FINAN_INC2\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_SD-337791_FINAN_INC3\Desarrollo_RollBack_1\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_Recarga_Virtual\Desarrollo\Rollback_3\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_RV_SD-379979_FINAN_INC4\Desarrollo\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP_CONC_SD_406377_USR_FTP\Desarrollo\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\SIOP_Reproceso_conc_pagos\Desarrollo\Rollback_4\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\3 SIOP_SD_525973\Desarrollo\Fuentes\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\log4net.dll
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\4 SIOP Error carga de archivos recarga virtual (SD_495296)\Desarrollo\Pase1.Rollback1\SIOP_hv\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\SIOPLIC\1 Pase Inicial\Desarrollo\PQT-165292 -TSK-33937\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\FileZillaFiles\Financiamiento_OAC\SIOP_QA\SIOP_harvest\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03\aplicativos\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Requerimientos\SIOP\SD-\Aplicacion\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\FileZillaFiles\Financiamiento_OAC\PASE 03Documentacion_alineada_Miguel\Aplicacion\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+E:\Pierre\Analisis_20\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Documents and Settings\T13040\Escritorio\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+E:\Pierre\Analisis_20\APP EN CLARO\APLICACION\SIOP\SIOP\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\obj\Debug\ResolveAssemblyReference.cache
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Harvest\SIOP\Aplicacion\Copia de CAMBIOS\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.csprojResolveAssemblyReference.cache
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+D:\Fuentes Local\Sistemas de Operaciones\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.csprojResolveAssemblyReference.cache
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\CAMBIOS\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Datos.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Oracle.DataAccess.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Common.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Configuracion.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.DAAB.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.Entidades.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\bin\Debug\Claro.SIOP.WS.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.csprojResolveAssemblyReference.cache
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Datos\obj\Debug\Claro.SIOP.Datos.pdb

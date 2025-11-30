@@ -1,0 +1,6 @@
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.WS\bin\Debug\Claro.SIGA.WS.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.WS\bin\Debug\Claro.SIGA.WS.pdb
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.WS\obj\Debug\ResolveAssemblyReference.cache
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.WS\obj\Debug\Claro.SIGA.WS.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.WS\obj\Debug\Claro.SIGA.WS.pdb
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.WS\bin\Debug\Claro.SIGA.WS.dll.config

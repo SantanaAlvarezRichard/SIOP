@@ -1,0 +1,5 @@
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Entidades\bin\Debug\Claro.SIGA.Entidades.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Entidades\bin\Debug\Claro.SIGA.Entidades.pdb
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Entidades\obj\Debug\ResolveAssemblyReference.cache
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Entidades\obj\Debug\Claro.SIGA.Entidades.dll
+D:\Desarrollo\SIGA\slnSIGA\Claro.SIGA.Entidades\obj\Debug\Claro.SIGA.Entidades.pdb

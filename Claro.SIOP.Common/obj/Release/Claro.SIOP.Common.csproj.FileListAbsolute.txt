@@ -1,0 +1,17 @@
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Common\bin\Release\Claro.SIOP.Common.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Common\bin\Release\Claro.SIOP.Common.pdb
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Common\bin\Release\log4net.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Common\obj\Release\ResolveAssemblyReference.cache
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Common\obj\Release\Claro.SIOP.Common.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Common\obj\Release\Claro.SIOP.Common.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Common\bin\Release\Claro.SIOP.Common.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Common\bin\Release\Claro.SIOP.Common.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Common\bin\Release\log4net.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Common\obj\Release\Claro.SIOP.Common.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Common\obj\Release\Claro.SIOP.Common.pdb
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.Common\bin\Release\Claro.SIOP.Common.dll
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.Common\bin\Release\Claro.SIOP.Common.pdb
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.Common\bin\Release\log4net.dll
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.Common\obj\Release\Claro.SIOP.Common.csprojResolveAssemblyReference.cache
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.Common\obj\Release\Claro.SIOP.Common.dll
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.Common\obj\Release\Claro.SIOP.Common.pdb

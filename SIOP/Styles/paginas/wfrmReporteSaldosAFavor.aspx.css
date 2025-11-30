@@ -1,0 +1,190 @@
+﻿.hidencol
+        {
+            display:none;
+        }
+        .style10
+        {
+            width: 379px;
+            height: 16px;
+        }
+        .style11
+        {
+            border: 1px solid #95b7f3;
+            FONT-WEIGHT: bold;
+            FONT-SIZE: 7.5pt; /*   10pt; */;
+            COLOR: #003399;
+            FONT-FAMILY: Verdana;
+            TEXT-DECORATION: none;
+            BACKGROUND-IMAGE: url('../../images/toolgrad.gif');
+            BACKGROUND-REPEAT: repeat-x;
+            BACKGROUND-COLOR: #9ebff6;
+            height: 14px;
+        }
+        .style12
+        {
+            FONT-SIZE: 11px;
+            COLOR: navy;
+            FONT-FAMILY: Arial;
+            TEXT-DECORATION: none;
+            FONT-WEIGHT: bold;
+            text-align: left !important;
+            vertical-align: middle;
+            height: 60px;
+        }
+        .style13
+        {
+            margin-left:5px;
+        }
+        
+        .clsAnchoDate
+        {
+            min-width:160px;
+        }
+        .clsAnchoTime
+        {
+            min-width:110px;
+        }
+        .clsRegionValidacion
+        {
+            text-align:left;
+        }
+        
+        /* FORMULARIO NUEVO */
+        #FormularioBusqueda
+        {
+          width:89%;
+          min-width:85%;
+          float:left;    
+        }
+        #MainContent_button
+        {
+           width:10%;
+           float:right; 
+           text-align:center;
+        }
+            
+      .searchBoton {
+            background-color: #e9f2fe;
+            background-repeat: repeat-x;
+            border: 1px solid #95b7f3;
+            color: #003399;
+            font-family: Verdana;
+            font-size: 10px;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+            padding:5px;
+            cursor:pointer;
+      }
+      .searchBoton:hover
+      {
+          background-color: #BBDCFC;
+      }   
+      
+      .marginTop2
+      {
+          margin-top:5px;
+      }   
+      
+      .ModalPopupBG
+      {
+	    background-color: #666699;
+	    filter: alpha(opacity=50);
+	    opacity: 0.7;
+     }
+     
+     
+    .popup_Container {
+	    background-color:#fff;
+	    border:2px solid #000000;
+	    padding: 0px 0px 0px 0px;
+   
+    }
+    
+    .popup_Titlebar {
+	    background-color: #9ebff6;
+	    height: 29px;
+    }
+    
+    .TitlebarLeft 
+    {
+	   float:left;
+	   padding-left:5px;
+	   padding-top:2px;
+	   font-weight:bold;
+	   
+    }
+    .TitlebarRight 
+    {
+	    background:url(/images/cross_icon_normal.png);
+	    background-position:right;
+	    background-repeat:no-repeat;
+	    height:15px;
+	    width:16px;
+	    float:right;
+	    cursor:pointer;
+	    margin-right:3px;
+    }
+    
+    #mpe2_foregroundElement
+    {
+         z-index:10001 !important;
+    }
+    
+    /*** VALIDATION ***/
+    #e_msg
+    {
+     float: left;   
+    }
+    
+    ol#msg_list > li > label{
+        float: left;
+        text-align: left;
+    }
+    ol#msg_list > li{
+        margin: 2px;
+        list-style-type: circle;
+        /*display: inline-block;*/
+        min-width: 45%;
+        color: #ff3300;
+    }
+    
+    /* TIMER */
+    .cz-form-content-input-timer-visible
+    {
+    width: 90px;
+    height: 21px;
+    border: 1px solid #CCC;
+    position: absolute;
+    margin-top: -22px;
+    z-index: 0;
+    border-radius: 3px;
+    }
+
+    .cz-form-content-input-timer
+    {
+        width: 60px;
+        border: 0 none;
+        border-radius: 3px;
+        height: 19px;
+        margin: 1px 0 0 1px;
+        outline: medium none !important;
+        padding: 0 0 0 4px;
+        position: relative;
+        z-index: 1;
+    }
+    
+    .cz-form-content-input-calendar-visible-button {
+        float: right;
+        width: 20px;
+        height: 20px;
+        border-left: 1px solid #CCC;
+        background-repeat: no-repeat;
+        background-position: 8px;
+        cursor: pointer;
+        background: -webkit-gradient(linear, left top, left bottom, from(#fff), to(#D8D7D7));
+     }
+     .cz-form-content-input-calendar-visible-button:hover {
+        background-color: #f1f1f1;
+     }
+    /* FIN TIMER */

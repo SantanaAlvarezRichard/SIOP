@@ -1,0 +1,13 @@
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Entidades\bin\Release\Claro.SIOP.Entidades.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Entidades\bin\Release\Claro.SIOP.Entidades.pdb
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Entidades\obj\Release\ResolveAssemblyReference.cache
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Entidades\obj\Release\Claro.SIOP.Entidades.dll
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.Entidades\obj\Release\Claro.SIOP.Entidades.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Entidades\bin\Release\Claro.SIOP.Entidades.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Entidades\bin\Release\Claro.SIOP.Entidades.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Entidades\obj\Release\Claro.SIOP.Entidades.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.Entidades\obj\Release\Claro.SIOP.Entidades.pdb
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.Entidades\bin\Release\Claro.SIOP.Entidades.dll
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.Entidades\bin\Release\Claro.SIOP.Entidades.pdb
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.Entidades\obj\Release\Claro.SIOP.Entidades.dll
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.Entidades\obj\Release\Claro.SIOP.Entidades.pdb

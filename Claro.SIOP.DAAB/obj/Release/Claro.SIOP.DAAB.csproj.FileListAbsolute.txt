@@ -1,0 +1,12 @@
+D:\FuentesProduccion\SIOP_PREBILLING\Claro.SIOP.DAAB\obj\Release\ResolveAssemblyReference.cache
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.DAAB\bin\Release\Claro.SIOP.DAAB.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.DAAB\bin\Release\Claro.SIOP.DAAB.pdb
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.DAAB\bin\Release\Oracle.DataAccess.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.DAAB\obj\Release\Claro.SIOP.DAAB.dll
+C:\Users\T13040\Desktop\CAMBIOS_FV\COMPILADO\Claro.SIOP.DAAB\obj\Release\Claro.SIOP.DAAB.pdb
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.DAAB\bin\Release\Claro.SIOP.DAAB.dll
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.DAAB\bin\Release\Claro.SIOP.DAAB.pdb
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.DAAB\bin\Release\Oracle.DataAccess.dll
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.DAAB\obj\Release\Claro.SIOP.DAAB.csprojResolveAssemblyReference.cache
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.DAAB\obj\Release\Claro.SIOP.DAAB.dll
+E:\FileZillaFiles\SIOP\Pase_02_SD_173652\SIOP\Claro.SIOP.DAAB\obj\Release\Claro.SIOP.DAAB.pdb

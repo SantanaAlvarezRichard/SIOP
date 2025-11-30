@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xsd:schema xmlns:tns="http://claro.com.pe/esb/data/generico/responseDataObtenerEstadoPo/v1/" elementFormDefault="qualified" targetNamespace="http://claro.com.pe/esb/data/generico/responseDataObtenerEstadoPo/v1/" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <xsd:element name="responseData" type="tns:ResponseDataType">
+    <xsd:annotation>
+      <xsd:documentation>Esta estructura tiene por objetivo informar los datos de respuesta propios del servicio
+            </xsd:documentation>
+    </xsd:annotation>
+  </xsd:element>
+  <xsd:complexType name="ResponseDataType">
+    <xsd:sequence>
+      <xsd:element name="estadoPo" type="xsd:string" />
+    </xsd:sequence>
+  </xsd:complexType>
+</xsd:schema>

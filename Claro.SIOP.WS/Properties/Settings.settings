@@ -1,0 +1,45 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Claro.SIOP.WS.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="Claro_SIOP_WS_ConsultaPagos_ConsultaPagos" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://limdesosbv05.tim.com.pe:8909/OAC_Services/Inquiry/ConsultaPagos</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_TransaccionPagos_TransaccionPagos" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://limdesosbv05.tim.com.pe:8909/OAC_Services/Transaction/TransaccionPagos</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_ConsultaEstadoCuenta_ConsultaEstadoCuenta" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://limdesosbv05.tim.com.pe:8909/OAC_Services/Inquiry/ConsultaEstadoCuenta</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_WSConsultaLineaCuenta_ConsultaLineaCuentaWSService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://172.17.26.37:20000/ConsultaLineaCuentaWS/ebsConsultaLineaCuentaWSSB11</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_WSSeguridad_EbsAuditoriaService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://172.19.73.62:8909/AuditoriaWS/EbsAuditoria</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_WSEnvioCorreo_EnvioCorreoSBPortTypeSOAP11BindingQSService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://172.19.133.98:80/EnvioCorreoSB/proxy_services/EnvioCorreoSB</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_ConsultaSeguridad_ConsultaSeguridad" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://172.19.74.141:8901/Utilities_Services/Seguridad/Inquiry/ConsultaSeguridad</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_BookingOCCService_BookingRequestWriteService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:24020/CON_SOAP_BSCSiX/CON_BOOKING_REQUEST_WRITE/Service/Exposition/ws_CIL_7_BookingRequestWriteService</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_WSConAddressReadCliente_AddressReadService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:24020/esb/api/con/CON_ADDRESS_READ</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_ConsultaLineaCuentaCBIOWS_ConsultaLineaCuentaWSService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://172.19.110.42:20000/ConsultaLineaCuentaCBIOWS/ebsConsultaLineaCuentaWSSB11</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_CON_CREATE_OCC_WS_BookingRequestWriteServiceSoap11QSService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:24000/CON_SOAP_BSCSiX/CON_CUSTOMER_READ/Services/Exposition/CON_CREATE_OCC</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_CON_CONTRACTS_SEARCH_WS_ContractsSearchServiceSoap11QSService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:24000/esb/api/con/CON_CONTRACTS_SEARCH</Value>
+    </Setting>
+    <Setting Name="Claro_SIOP_WS_WSDAT_BSCSIX_bscsixSOAP11BindingQSService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://localhost:24020/DAT_BSCSIX/SRV_BSCSIX/Service/Exposition/EXP_BSCSIXSoapService</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

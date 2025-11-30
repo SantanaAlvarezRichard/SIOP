@@ -1,0 +1,3623 @@
+﻿
+.MyDataGridPager
+{
+	FONT-WEIGHT: bold;
+    FONT-SIZE: 6.5pt; 
+	/*COLOR: #003399; */
+	FONT-FAMILY: Verdana; 
+	TEXT-DECORATION: none;
+	BORDER-RIGHT: #95b7f3 1px solid; 
+	BORDER-TOP: #95b7f3 1px solid; 
+	/*BACKGROUND-IMAGE: url(../images/toolgrad.gif); */
+	BORDER-LEFT: #95b7f3 1px solid; 
+	BORDER-BOTTOM: #95b7f3 1px solid; 
+	/*BACKGROUND-REPEAT: repeat-x;*/ 
+	BACKGROUND-COLOR: #E2F0FE;
+	border-color :#95b7f3
+}
+.clsNormal
+{
+    FONT-SIZE: 10pt;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.EstiloTablaPlantilla
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+    /*BACKGROUND-COLOR: #eef6fb; *//*#f8f8ff #78ABDE #bbddff #D5D291*/
+	background-image: url(../images/fondoTab.jpg); 
+    background-repeat: repeat-x;     
+	border-right: white 1px solid;
+	border-left: white 1px solid;	
+}
+
+.modalBackground
+{
+	background-color:Gray;
+	filter:alpha(opacity=60);
+	opacity:0.6;
+}
+.modalPopup {
+	background-color:#d5e7f7;
+	border-width:1px;
+	border-style:solid;
+	border-color:#e8880d;
+	font-size:11px;
+	font-weight: bold;	
+	font-family:Tahoma,Arial,Sans-serif;
+	/* display: none; */	
+	padding:0px;
+}
+.modalcabecera
+{
+	background-color:#e8880d;
+	font-family: Tahoma, Arial;
+	color:#ffffff;
+	font-size:11px;
+	font-weight: bold;
+	padding:3px;
+}
+
+.EstiloTablaPlantillaCelda
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+    /*BACKGROUND-COLOR: #eef6fb; *//*#f8f8ff #78ABDE #bbddff #D5D291*/
+	background-image: url(../images/fondoTab.jpg); 
+    background-repeat: repeat-x;
+}
+.tab_activo
+{
+	PADDING-RIGHT: 10px; 
+	PADDING-LEFT: 10px; 
+	FONT-WEIGHT: bold; 
+	FONT-SIZE: 10px; 
+	PADDING-BOTTOM: 5px; 
+	COLOR:#000099;
+	PADDING-TOP: 5px; 
+	FONT-FAMILY: Verdana; 
+	BACKGROUND-COLOR:#5991bb; /*#78ABDE #bbddff #D5D291*/
+	background-image: url(../images/tab_activo_fondo.gif);	
+}
+.tab_activo a:link
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #000099;
+	text-decoration: none;
+}
+.tab_activo a:visited
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #000099;
+	text-decoration: none;
+}
+.tab_activo a:active
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #000099;
+	text-decoration: none;
+}
+.tab_activo a:hover
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #000099;
+	text-decoration: none;
+}
+.tab_inactivo
+{
+	border-right: white 1px solid;
+	padding-right: 15px;
+	border-top: white 1px solid;
+	padding-left: 15px;
+	font-weight: bold;
+	font-size: 10px;
+	padding-bottom: 3px;
+	border-left: white 1px solid;
+	color: #ffffff;
+	padding-top: 3px;
+	border-bottom: white 1px solid;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	background-color: darkgray;
+	text-align: center;
+}
+
+.tab_activo_citas
+{
+	PADDING-RIGHT: 10px; 
+	PADDING-LEFT: 10px; 
+	FONT-WEIGHT: bold; 
+	FONT-SIZE: 10px; 
+	PADDING-BOTTOM: 5px; 
+	border-left: white 1px solid #000099;
+	border-top: white 1px solid #000099;
+	border-right: white 1px solid #000099;	 
+	COLOR:#000099;
+	PADDING-TOP: 5px; 
+	FONT-FAMILY: Verdana; 
+	BACKGROUND-COLOR:#5991bb; /*#78ABDE #bbddff #D5D291*/
+	background-image: url(../images/tab_activo_fondo.gif);	
+}
+.tab_inactivo_citas
+{
+	border-right: white 1px solid;
+	padding-right: 15px;
+	border-top: white 1px solid;
+	padding-left: 15px;
+	font-weight: bold;
+	font-size: 10px;
+	padding-bottom: 3px;
+	border-left: white 1px solid;
+	color: #ffffff;
+	padding-top: 3px;
+	border-bottom: white 1px solid;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	background-color: darkgray;
+	text-align: center;
+}
+.tab_inactivo a:link
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #696969;
+	text-decoration: none;
+}
+.tab_inactivo a:visited
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #696969;
+	text-decoration: none;
+}
+.tab_inactivo a:active
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #696969;
+	text-decoration: none;
+}
+.tab_inactivo a:hover
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #000000;
+	text-decoration: none;
+}
+.PanelGroupBody {
+	BORDER-RIGHT: 1px solid #336699 /*#98d0ff 2px solid*/; 
+	BACKGROUND-POSITION: left bottom; 
+	BORDER-TOP: 1px solid #336699 /*#98d0ff 2px solid*/; 
+	PADDING-LEFT: 1px; 
+	FONT-WEIGHT: bold; 
+	FONT-SIZE: 10pt; 
+	PADDING-BOTTOM: 2px; 
+	BORDER-LEFT: 1px solid #336699/*#98d0ff 2px solid*/; 
+	PADDING-TOP: 2px; 
+	BORDER-BOTTOM: 1px solid #000000 /*#98d0ff 2px solid*/; 
+	BACKGROUND-REPEAT: no-repeat; 
+	background-image: url(../images/fondoTab.jpg); 
+    background-repeat: repeat-x; 
+	/*FONT-FAMILY: Arial; */
+	BACKGROUND-COLOR: #edecd1 /*#cceeff*/
+}
+
+.TablaTitulos
+{
+	FONT-WEIGHT: bold;
+    FONT-SIZE: 7.5pt; /*   10pt; */
+	COLOR: #003399; 
+	FONT-FAMILY: Verdana; 
+	TEXT-DECORATION: none;
+	BORDER-RIGHT: #95b7f3 1px solid; 
+	BORDER-TOP: #95b7f3 1px solid; 
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 
+	BORDER-LEFT: #95b7f3 1px solid; 
+	BORDER-BOTTOM: #95b7f3 1px solid; 
+	BACKGROUND-REPEAT: repeat-x; 
+	BACKGROUND-COLOR: #9ebff6;
+	border-color :#95b7f3
+}
+
+TABLE.titulos {
+	BORDER-RIGHT: #95b7f3 1px solid; 
+	BORDER-TOP: #95b7f3 1px solid; 
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 
+	BORDER-LEFT: #95b7f3 1px solid; 
+	BORDER-BOTTOM: #95b7f3 1px solid; 
+	BACKGROUND-REPEAT: repeat-x; 
+	BACKGROUND-COLOR: #9ebff6;
+	border-color :#95b7f3
+}
+
+.clsTxtFlat
+{
+    FONT-SIZE: 10px;
+    /*FONT-WEIGHT:bold;*/
+    /*COLOR: #000000;*/
+    background-color: #ffffff;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+	border: #999999 1px solid;	
+	padding: 2px;
+	line-height: 15px;
+	height: 19px;
+}
+
+.clsTxtFlatMayuscula
+{
+    FONT-SIZE: 10px;    
+    background-color: #ffffff;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+	border: #999999 1px solid;	
+	padding: 2px;
+	line-height: 15px;
+	height: 19px;
+	text-transform:uppercase;
+}
+.clsTxtFlatHora
+{
+    FONT-SIZE: 10px;
+    /*FONT-WEIGHT:bold;*/
+    /*COLOR: #000000;*/
+    background-color: #ffffff;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+	/*border: #999999 0px solid;	*/
+	border: 0px;
+	padding: 2px;
+	line-height: 15px;
+	height: 19px;
+}
+
+.clsBtnFlat
+{
+	border: #999999 1px solid;
+	padding: 4px;	
+	font-size: 11px;
+	background: #ececec;
+	color: #336699;
+	line-height: 10px;/*0.7em;*/
+	font-family: Verdana, Sans-Serif;
+	font-weight: bold;
+	text-align: center;
+	cursor: hand;
+	margin-right: 4px;
+	text-decoration:none;
+}
+.clsBtnFlatPopup
+{
+	border: #999999 1px solid;
+	background: #ececec;
+	font-size: 12.5px;
+	text-align: center;
+	font-weight: bold;
+	cursor: hand;	
+}
+
+.clsNormalOpcion
+{
+    FONT-SIZE: 10pt;
+    CURSOR: default;
+    COLOR: #2625a7;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.clsNormalNegrita
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 10pt;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.clsDirectorioSeleccionado
+{
+    FONT-SIZE: 10pt;
+    COLOR: white;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #303094;
+    TEXT-DECORATION: none
+}
+.clsDirectorioNoSeleccionado
+{
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: white
+}
+.clsNormalLink
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10pt;
+    CURSOR: hand;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.clsSobreLink
+{
+    FONT-SIZE: 10pt;
+    CURSOR: hand;
+    COLOR: darkblue;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: underline
+}
+TR.clsSobrePregunta
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 10pt;
+    CURSOR: hand;
+    COLOR: darkblue;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #dbe9f5;
+    TEXT-DECORATION: none
+}
+TR.clsFueraPregunta
+{
+    FONT-SIZE: 10pt;
+    CURSOR: default;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #ffffff;
+    TEXT-DECORATION: none
+}
+.clsMenu
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 7pt;
+    COLOR: #2625a7;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.clsMenuOver
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 7pt;
+    COLOR: green;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.clsArchivo
+{
+    FONT-SIZE: 8pt;
+    COLOR: black;
+    FONT-FAMILY: TheSansCorrespondence
+}
+.clsNormalMsj
+{
+    FONT-SIZE: 13pt;
+    COLOR: #ffffff;
+    FONT-FAMILY: TheSansCorrespondence
+}
+.clsNormalLinkSeleccionado
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10pt;
+    COLOR: white;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #303094;
+    TEXT-DECORATION: none
+}
+.clsNormalItalica
+{
+    FONT-SIZE: 10pt;
+    COLOR: #303094;
+    FONT-STYLE: italic;
+    FONT-FAMILY: TheSansCorrespondence
+}
+.clsNormalRegistroSeleccionado
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10pt;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #dbe9f5;
+    TEXT-DECORATION: none
+}
+TD.clsDocumentoNoSeleccionado
+{
+    FONT-SIZE: 10pt;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence
+}
+TD.clsDocumentoSeleccionado
+{
+    FONT-SIZE: 10pt;
+    COLOR: white;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #303094
+}
+TD.clsDocumentoSeleccionado A
+{
+    COLOR: white;
+    FONT-FAMILY: TheSansCorrespondence
+}
+.clsArial10
+{
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsSobrePLantilla
+{
+    FONT-SIZE: 10pt;
+    CURSOR: hand;
+    COLOR: darkblue;
+    FONT-FAMILY: 'Arial Narrow';
+    TEXT-DECORATION: underline
+}
+
+.clsCourier10
+{
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsCourier10B
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsArial12
+{
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.ClsArial08
+{
+    FONT-SIZE: 8pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.ClsArial08S
+{
+    FONT-SIZE: 8pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow';
+    TEXT-DECORATION: line-through
+}
+.clsArial18
+{
+    FONT-SIZE: 18pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.ClsNormal_1
+{
+    FONT-SIZE: 7pt;
+    COLOR: navy;
+    FONT-FAMILY: ' TheSansCorrespondence'
+}
+.clsArial10b
+{
+    FONT-SIZE: 10pt;
+    COLOR: white;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsArial10r
+{
+    FONT-SIZE: 10pt;
+    COLOR: #ff0000;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsArial10v
+{
+    FONT-SIZE: 10pt;
+    COLOR: #000080;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsArial10a
+{
+    FONT-SIZE: 10pt;
+    COLOR: #1f3c86;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsArial12b
+{
+    FONT-SIZE: 12pt;
+    COLOR: white;
+    FONT-FAMILY: 'Arial Narrow'
+}
+
+.clsArial13b
+{
+    FONT-SIZE: 13pt;
+    COLOR: white;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsCabCliente
+{
+    FONT-SIZE: 11pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow';
+    BACKGROUND-COLOR: silver
+}
+.SaludoIngreso
+{
+    FONT-SIZE: 13px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.MenuOpciones
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 10px;
+    COLOR: white;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none
+}
+.TituloConsulta
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 14px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial12BldB
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 12px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial12B
+{
+    FONT-SIZE: 12px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial12BV
+{
+    FONT-SIZE: 11px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none
+}
+.Arial13B
+{
+    FONT-SIZE: 13px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial14B
+{
+    FONT-SIZE: 14px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial15B
+{
+    FONT-SIZE: 15px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial13
+{
+    FONT-SIZE: 13px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial13W
+{
+    FONT-SIZE: 13px;
+    COLOR: white;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial11B
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial11BV{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+}
+.TituloOpciones
+{
+    FONT-SIZE: 20px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none
+}
+
+.Arial12BV
+{
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none
+}
+.Arial11BVNegrita
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+    FONT-WEIGHT:bold
+}
+.Arial11BV1
+{
+	font-size: 10px;
+	color: navy;
+	font-family: Verdana;
+	text-decoration: none;
+}
+.Arial9B
+{
+    FONT-SIZE: 9px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Resaltado
+{
+    BACKGROUND-COLOR: #00007b
+}
+.Resaltado
+{
+    BACKGROUND-COLOR: #00007b
+}
+.ResultadoRes
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #CDE3FE;
+    TEXT-DECORATION: none
+}
+.ArialFrm
+{
+    FONT-SIZE: 11px;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial11Link
+{
+    FONT-SIZE: 11px;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.login01
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 11px;
+    COLOR: #001b78;
+    FONT-FAMILY: Verdana
+}
+INPUT.clsInputDisable
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 10px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #bfbee9
+}
+INPUT.clsInputDisableB
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 11px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #bfbee9
+}
+INPUT.clsInputEnable
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 10px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 150px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnableC
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 190px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable2
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 100px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable2h
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    VISIBILITY: hidden;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 100px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable3
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 500px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable4
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 400px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable4h
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    VISIBILITY: hidden;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 400px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable5
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 200px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable6
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 225px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+TEXTAREA.clsTextAreaEnable
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 11px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectDisable
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #bfbee9
+}
+SELECT.clsSelectDisable4
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: #bfbee9 1px solid;
+    WIDTH: 400px;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #bfbee9
+}
+DIV.frame
+{
+    SCROLLBAR-FACE-COLOR: #bfbee9;
+    SCROLLBAR-HIGHLIGHT-COLOR: #f4d1a7;
+    SCROLLBAR-SHADOW-COLOR: #c67718;
+    SCROLLBAR-DLIGHT-COLOR: #bfbee9;
+    SCROLLBAR-ARROW-COLOR: #ffffff;
+    SCROLLBAR-TRACK-COLOR: #efefef;
+    SCROLLBAR-DARKSHADOW-COLOR: #bfbee9
+}
+DIV.frame2
+{
+    SCROLLBAR-FACE-COLOR: #dbe0f1;
+    SCROLLBAR-HIGHLIGHT-COLOR: #b1c1ff;
+    SCROLLBAR-SHADOW-COLOR: #9ba9d8;
+    SCROLLBAR-DLIGHT-COLOR: #ffffff;
+    SCROLLBAR-ARROW-COLOR: #3f56a1;
+    SCROLLBAR-TRACK-COLOR: #eaedf7;
+    SCROLLBAR-DARKSHADOW-COLOR: #657bc3;
+    SCROLLBAR-BASE-COLOR: #dbe0f1
+}
+
+.colorBase
+{
+    COLOR: #003399;
+}
+
+.colorRojo
+{
+    COLOR: red
+}
+.colorVerde
+{
+    COLOR: green
+}
+.colorNegro
+{
+    COLOR: black
+}
+.colorAzul
+{
+    COLOR: darkblue
+}
+.colorNaranja
+{
+    COLOR: orange
+}
+.colorMorado
+{
+    COLOR: purple
+}
+.colorAmarillo
+{
+    COLOR: yellow
+}
+BODY.barra
+{
+    SCROLLBAR-FACE-COLOR: #ffffff;
+    SCROLLBAR-HIGHLIGHT-COLOR: #000000;
+    SCROLLBAR-SHADOW-COLOR: #000000;
+    SCROLLBAR-DLIGHT-COLOR: #ffffff;
+    SCROLLBAR-ARROW-COLOR: #cc0000;
+    SCROLLBAR-TRACK-COLOR: #ecf0f9;
+    SCROLLBAR-DARKSHADOW-COLOR: #ffffff;
+    SCROLLBAR-BASE-COLOR: #ffffff
+}
+.Arial14B
+{
+    FONT-SIZE: 14px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.clsCourier10P
+{
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+DIV.clsGridHeader
+{
+    OVERFLOW: hidden
+}
+DIV.clsGridHeader TABLE
+{
+    PADDING-RIGHT: 1px;
+    PADDING-LEFT: 1px;
+    PADDING-BOTTOM: 1px;
+    PADDING-TOP: 1px;
+    POSITION: relative;
+    BORDER-COLLAPSE: separate;
+    CELL-SPACING: 1px
+}
+DIV.clsGridHeader TABLE TR
+{
+    FONT-SIZE: 12px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+DIV.clsGridHeader TABLE TR TD
+{
+    BORDER-RIGHT: #999999 1px solid;
+    BORDER-TOP: #999999 1px solid;
+    BORDER-LEFT: #999999 1px solid;
+    BORDER-BOTTOM: #999999 1px solid
+}
+DIV.clsGridRow
+{
+    OVERFLOW: auto;
+    SCROLLBAR-FACE-COLOR: #ffffff;
+    SCROLLBAR-HIGHLIGHT-COLOR: #000000;
+    SCROLLBAR-SHADOW-COLOR: #000000;
+    SCROLLBAR-DLIGHT-COLOR: #ffffff;
+    SCROLLBAR-ARROW-COLOR: #cc0000;
+    SCROLLBAR-TRACK-COLOR: #ecf0f9;
+    SCROLLBAR-DARKSHADOW-COLOR: #ffffff;
+    SCROLLBAR-BASE-COLOR: #ffffff
+}
+DIV.clsGridRow TABLE
+{
+    PADDING-RIGHT: 1px;
+    PADDING-LEFT: 1px;
+    PADDING-BOTTOM: 1px;
+    PADDING-TOP: 1px;
+    POSITION: relative;
+    BORDER-COLLAPSE: separate;
+    CELL-SPACING: 1px
+}
+DIV.clsGridRow TABLE TR
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #ecf0f9;
+    TEXT-DECORATION: none
+}
+DIV.clsGridRowLevel2
+{
+    OVERFLOW: auto
+}
+DIV.clsGridRowLevel2 TABLE
+{
+    PADDING-RIGHT: 1px;
+    PADDING-LEFT: 1px;
+    PADDING-BOTTOM: 1px;
+    PADDING-TOP: 1px;
+    POSITION: relative;
+    BORDER-COLLAPSE: separate;
+    CELL-SPACING: 1px
+}
+DIV.clsGridRowLevel2 TABLE TR
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #e8e9ea;
+    TEXT-DECORATION: none
+}
+.TituloRConsulta
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 14px;
+    COLOR: #ff0000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.BotonOptm
+{
+    BORDER-RIGHT: #000080 1px solid;
+    BORDER-TOP: #000080 1px solid;
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 11px;
+    BORDER-LEFT: #000080 1px solid;
+    CURSOR: hand;
+    COLOR: #000080;
+    BORDER-BOTTOM: #000080 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #bbcaeb;
+    TEXT-ALIGN: center
+}
+.Arial12BR
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 12px;
+    COLOR: #ff0000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.tabla_borde
+{
+    BORDER-RIGHT: #336699 2px solid;
+    BORDER-TOP: #336699 2px solid;
+    FONT-SIZE: 12px;
+    BORDER-LEFT: #336699 2px solid;
+    COLOR: #ff0000;
+    BORDER-BOTTOM: #336699 2px solid;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.tabla_interna_borde2
+{
+    BORDER-RIGHT: #999999 1px solid;
+    BORDER-TOP: #999999 1px solid;
+    FONT-SIZE: 12px;
+    BORDER-LEFT: #999999 1px solid;
+    COLOR: navy;
+    BORDER-BOTTOM: #999999 1px solid;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.tabla_interna_borde1
+{
+    BORDER-RIGHT: #ffffff 1px solid;
+    BORDER-TOP: #ffffff 1px solid;
+    FONT-SIZE: 12px;
+    BORDER-LEFT: #ffffff 1px solid;
+    COLOR: navy;
+    BORDER-BOTTOM: #ffffff 1px solid;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+DIV.clsGridRow TABLE TR.clsRowOn
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #e9ebee;
+    TEXT-DECORATION: none
+}
+DIV.clsGridRow TABLE TR.clsRowOff
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #dddee2;
+    TEXT-DECORATION: none
+}
+
+/* NUEVAS CLASES */
+.RowEven
+{
+	background-color: #dddee2;
+}
+.RowOdd
+{
+	background-color: #e9ebee;
+}
+.ColumnHeader
+{
+	border : 1px solid #999999;
+}
+.divGrilla{
+BORDER-RIGHT:1px;
+BORDER-TOP:1px;
+OVERFLOW-Y:scroll;
+OVERFLOW-X:scroll;
+BORDER-LEFT:1px;
+WIDTH:100%;
+BORDER-BOTTOM:1px;
+HEIGHT:100%;
+TEXT-ALIGN:center}
+.txtIco {
+padding-left:0px; 
+padding-bottom:6px; 
+font-family:arial,verdana; 
+font-size:11px; 
+font-weight:bold; 
+color:white; 
+text-decoration:none; 
+padding-top:6px 
+}
+.BotonResaltado
+{
+	
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;
+	border-left: #95b7f3 1px solid;
+	cursor: hand;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	text-align: center;
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 	
+	border-color :#95b7f3
+	
+}
+.Boton
+{
+	border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;
+	border-left: #95b7f3 1px solid;
+	cursor: hand;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	text-align: center;
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x;
+	/*background-color: #e9f2fe;*/
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 
+	border-color :#95b7f3	
+}
+.BotonOut
+{
+	PADDING-LEFT:4px;
+	PADDING-RIGHT:4px;
+	CURSOR:hand;
+	color: #003399;
+	border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	border-bottom: #95b7f3 1px solid;
+	border-left: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;
+	font-family: Verdana;
+	BACKGROUND-REPEAT: repeat-x; 
+	background-color: #95b7f3;
+	TEXT-DECORATION: none;
+	
+	}
+table.Header
+{
+
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 11px;
+	border-left: #95b7f3 1px solid;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	text-align: center;
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 	
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 	
+	border-color :#95b7f3	
+}
+table.Contenido
+{
+	
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;
+	border-left: #95b7f3 1px solid;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+	border-color :#95b7f3
+}
+/*--/ultimo/--*/
+table.Cnoborde
+{
+	font-weight: bold;
+	font-size: 10px;
+	color: #003399;
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+}
+/*--/fin/--*/
+td.Header
+{	
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 11px;
+	border-left: #95b7f3 1px solid;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	/*text-align: center;*/
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 	
+	border-color :#95b7f3	
+}
+td.HeaderCentral
+{	
+    /*border-right: #95b7f3 1px solid;*/
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 11px;
+	border-left: #95b7f3 1px solid;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	/*text-align: center;*/
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 
+	height:16px;	
+	BACKGROUND-IMAGE: url(../images/toolgrad_largo.gif); 
+	border-color :#95b7f3	
+}
+td.HeaderDerecha
+{	
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 11px;
+	border-left: #95b7f3 1px solid;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	/*text-align: center;*/
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 
+	height:16px;	
+	BACKGROUND-IMAGE: url(../images/toolgrad_largo.gif); 
+	border-color :#95b7f3	
+}
+td.Contenido
+{   
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;	
+	font-weight: bold;
+	font-size: 10px;
+	border-left: #95b7f3 1px solid;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+	border-color :#95b7f3
+}
+
+td.ContenidoCentral
+{   
+    /*border-right: #95b7f3 1px solid;*/
+	border-top: #95b7f3 1px solid;
+	border-left: #95b7f3 1px solid;
+	border-bottom: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;	
+	color: #003399;	
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+	border-color :#95b7f3
+}
+
+td.ContenidoCerradoLeft
+{   
+    /*border-right: #95b7f3 1px solid;*/
+	/*border-top: #95b7f3 1px solid;*/
+	border-left: #95b7f3 1px solid;
+	border-bottom: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;	
+	color: #003399;	
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+	border-color :#95b7f3
+}
+td.ContenidoCerradoRight
+{   
+    border-right: #95b7f3 1px solid;
+	/*border-top: #95b7f3 1px solid;*/
+	border-left: #95b7f3 1px solid;
+	border-bottom: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;	
+	color: #003399;	
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+	border-color :#95b7f3
+}
+div.dimmer 
+{
+	visibility: hidden;
+	/*position:static;*/
+	position:absolute;
+	left:0px;
+	top:0px;
+	font-family:verdana;
+	font-weight:bold;
+	padding:40px;
+	/*background-image:url(images/honey.png);*/
+	background-image:url(../images/gray.png);	
+	/* ieWin only stuff */
+	_background-image:none;	
+	_filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(enabled=true, sizingMethod=scale src='../images/gray.png',sizingMethod='fit');
+}
+
+
+div.dimming {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	background-color: #ffffff;
+	position:absolute;
+	/* set z-index higher than possible */
+	z-index:10000;
+	visibility: hidden;	
+	border-style: solid;
+	border-color: #999999;
+	border-width: 1px;
+}
+
+table.floatingHeader
+{
+	background-color: #0000ff;
+	color:#ffffff;
+}
+.LinkGrid 
+{	
+	FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    text-decoration:underline;
+    color:blue;	 
+}
+.LinkGrid a:visited
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;	
+	text-decoration: none;
+	color:blue;
+	text-decoration:underline;
+}
+.LinkGrid a:link
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color:blue;	 
+	text-decoration: none;
+	text-decoration:underline;
+}
+.LinkGrid a:hover
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: red;
+	text-decoration: none;
+}
+td.HeaderPrint
+{	
+    border-right: #000000 1px solid;
+	border-top: #000000 1px solid;
+	font-weight: bold;
+	font-size: 11px;
+	border-left: #000000 1px solid;
+	color: #000000;
+	border-bottom: #000000 1px solid;
+	font-family: Verdana;		
+	TEXT-DECORATION: none;	
+	background-color:f8f8ff;
+}
+td.ContenidoPrint
+{       
+	border-top: #000000 1px solid;
+	border-left: #000000 1px solid;
+	border-bottom: #000000 1px solid;
+	font-weight: bold;
+	font-size: 10px;	
+	color: #000000;	
+	font-family: Verdana;	
+	TEXT-DECORATION: none;
+	border-color :#000000
+}
+td.ContenidoCentralPrint
+{       
+	border-top: #000000 1px solid;
+	border-left: #000000 1px solid;
+	border-right: #000000 1px solid;
+	border-bottom: #000000 1px solid;
+	font-weight: bold;
+	font-size: 10px;	
+	color: #000000;	
+	font-family: Verdana;	
+	TEXT-DECORATION: none;
+	border-color :#000000
+}
+
+.AltRow th { 
+	font-size: 70%; font-weight: normal; text-align: left; vertical-align: top;
+	padding: 2px;
+	border-top: 1px solid #3d84cc; border-right: 1px solid #3d84cc;
+	background-color: #f7f8fa; color: #000000;
+	white-space: nowrap;
+	color: #000000;
+	}
+
+.AltRow td { 
+	font-size: 70%;
+	padding: 2px;
+	border-top: 1px solid #3d84cc; border-right: 1px solid #3d84cc;
+	vertical-align: top;
+	background-color: #e6eff7; 
+	color: #000000;
+	}
+
+.Row th { 
+	font-size: 70%; font-weight: normal; text-align: left; vertical-align: top;
+	padding: 2px;
+	border-top: 1px solid #3d84cc; border-right: 1px solid #3d84cc;
+	background-color: #f7f8fa; color: #000000;
+	white-space: nowrap;
+	color: #000000;
+	}
+.Row td { 
+	font-size: 70%;
+	padding: 2px;
+	border-top: 1px solid #3d84cc; border-right: 1px solid #3d84cc;
+	vertical-align: top;
+	background-color: #f7f8fa; 
+	color: #000000;
+}
+.Record { 
+	border-left: 1px solid #3d84cc; border-bottom: 1px solid #3d84cc;
+	width: 100%;
+	}
+	
+.grid_cabecera th { 
+	font-size: 12px; font-weight:bold; text-align: left; vertical-align: top;
+	padding: 2px;
+	border-top: 1px solid #3d84cc; border-right: 1px solid #3d84cc;
+	background-color: #f7f8fa; color: #000000;
+	white-space: nowrap;
+	color: #000000;
+	}
+
+.grid_cabecera td { 
+	font-size: 12px; font-weight:bold;
+	padding: 2px;
+	border-top: 1px solid #3d84cc; border-right: 1px solid #3d84cc;
+	vertical-align: top;
+	background-color: #e6eff7; 
+	color: #000000;
+	}
+
+.grid_detalle th { 
+	font-size: 12px; font-weight: normal; text-align: left; vertical-align: top;
+	padding: 2px;
+	border-top: 1px solid #3d84cc; border-right: 1px solid #3d84cc;
+	background-color: #f7f8fa; color: #000000;
+	white-space: nowrap;
+	color: #000000;
+	}
+.grid_detalle td { 
+	font-size: 12px;
+	padding: 2px;
+	border-top: 1px solid #3d84cc; border-right: 1px solid #3d84cc;
+	vertical-align: top;
+	background-color: #f7f8fa; 
+	color: #000000;
+}
+
+.RowAsesor th { 
+	font-size: 70%; font-weight: normal; text-align: left; vertical-align: top;
+	padding: 0px;
+	border-top: 1px solid #3d84cc; border-right: 1px solid #3d84cc;
+	border-left: 1px solid #3d84cc; border-bottom: 1px solid #3d84cc;
+	background-color: #f7f8fa; color: #000000;
+	white-space: nowrap;
+	color: #000000;
+	}
+.RowAsesor td { 
+	font-size: 70%;
+	padding: 0px;
+	/*border: 1px solid #3d84cc; 	*/
+	vertical-align: top;
+	background-color: #f7f8fa; 
+	color: #000000;
+}
+.RowConsultor th { 
+	font-size: 70%; font-weight: normal; text-align: left; vertical-align: top;
+	padding: 0px;
+	background-color: #f7f8fa; color: #000000;
+	white-space: nowrap;
+	color: #000000;
+	}
+.RowConsultor td { 
+	font-size: 70%;
+	padding: 0px;
+	/*border:1px solid #3d84cc;*/
+	
+	vertical-align: top;	
+	background-color: #e6eff7; 
+	color: #000000;
+}
+
+.LinkPaginaPrincipal
+{	
+	FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    text-decoration:none;
+    color:White;	 
+}
+.FilaResaltada{
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;
+	border-left: #95b7f3 1px solid;	
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 	
+	border-color :#95b7f3;
+	background-color:#9ebff6;	
+}
+.MyDataGridHeader
+{
+	FONT-WEIGHT: bold;
+    FONT-SIZE: 7.5pt; /*   10pt; */
+	COLOR: #003399; 
+	FONT-FAMILY: Verdana; 
+	TEXT-DECORATION: none;
+	BORDER-RIGHT: #95b7f3 1px solid; 
+	BORDER-TOP: #95b7f3 1px solid; 
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 
+	BORDER-LEFT: #95b7f3 1px solid; 
+	BORDER-BOTTOM: #95b7f3 1px solid; 
+	BACKGROUND-REPEAT: repeat-x; 
+	BACKGROUND-COLOR: #9ebff6;
+	border-color :#95b7f3
+}
+.myHeader
+{
+	FONT-WEIGHT: bold;
+    FONT-SIZE: 7.5pt; /*   10pt; */
+	COLOR: #003399; 
+	FONT-FAMILY: Verdana; 
+	TEXT-DECORATION: none;
+	BORDER-RIGHT: #95b7f3 1px solid; 
+	BORDER-TOP: #95b7f3 1px solid; 
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 
+	BORDER-LEFT: #95b7f3 1px solid; 
+	BORDER-BOTTOM: #95b7f3 1px solid; 
+	BACKGROUND-REPEAT: repeat-x; 
+	BACKGROUND-COLOR: #9ebff6;
+	border-color :#95b7f3
+}
+.myHeader_old
+{
+	FONT-SIZE: 13px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold; 
+	background-color: #3C7FAF; font-weight:bold; color:#FFFFFF
+}
+.mySubHeader
+{
+	FONT-SIZE: 13px; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold;
+	
+}
+.TDRight
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold; 
+	BORDER-RIGHT-COLOR:#3C7FAF; text-align: right;
+    border-right-style: solid;
+    border-right-color: inherit;
+    border-right-width: 2px;
+}
+R-BOTTOM-COLOR:#0066cc; BORDER-BOTTOM: 2px solid;
+	BORDER-TOP-COLOR:#0066cc; BORDER-TOP: 2px solid;
+}
+.mySubHeader2
+{
+	FONT-SIZE: 13px; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold; 
+	background-color:White; font-weight:bold; color:navy; text-decoration: underline;
+}
+.redMessage
+{
+	FONT-SIZE: 10px;
+    COLOR: RED;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+	FONT-WEIGHT: bold;
+}
+.TDTextoLeft
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold;
+    text-align: left;
+}
+.TDTexto
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold;
+    text-align: right;
+}
+.TDLeftRight
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold; 
+	text-align: center; vertical-align: middle; 
+
+}
+.TDCenter
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold; 
+	text-align: center; vertical-align: middle; 
+
+}
+.TDLeft
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold; 
+	text-align:left ;vertical-align:middle;
+}
+.TDRight
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold; 
+	text-align:right ;vertical-align:middle;
+}
+.TDBotom
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold; 
+	BORDER-BOTTOM-COLOR:#3C7FAF; BORDER-BOTTOM: 2px solid;
+}
+.TDLeftBotom
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold; 
+	BORDER-LEFT-COLOR:#3C7FAF; BORDER-LEFT: 2px solid;
+	BORDER-BOTTOM-COLOR:#3C7FAF; BORDER-BOTTOM: 2px solid;
+}
+.TDRightBotom
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold; 
+	BORDER-RIGHT-COLOR:#3C7FAF; BORDER-RIGHT: 2px solid;
+	BORDER-BOTTOM-COLOR:#3C7FAF; BORDER-BOTTOM: 2px solid;
+}
+.TDLeftRightBotom
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold;
+}
+.TDLeftRightTopBotom
+{
+	FONT-SIZE: 11px; COLOR: navy; FONT-FAMILY: Arial; TEXT-DECORATION: none; FONT-WEIGHT: bold; 
+	BORDER-LEFT-COLOR:#3C7FAF; BORDER-LEFT: 2px solid;
+	BORDER-RIGHT-COLOR:#3C7FAF; BORDER-RIGHT: 2px solid;
+	BORDER-BOTTOM-COLOR:#3C7FAF; BORDER-BOTTOM: 2px solid;
+	BORDER-TOP-COLOR:#3C7FAF; BORDER-TOP: 2px solid;
+}
+.clsNormal
+{
+    FONT-SIZE: 10pt;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.EstiloTablaPlantilla
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+    /*BACKGROUND-COLOR: #eef6fb; *//*#f8f8ff #78ABDE #bbddff #D5D291*/
+	background-image: url(../images/fondoTab.jpg); 
+    background-repeat: repeat-x;     
+	border-right: white 1px solid;
+	border-left: white 1px solid;	
+}
+.EstiloTablaPlantillaCelda
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+    /*BACKGROUND-COLOR: #eef6fb; *//*#f8f8ff #78ABDE #bbddff #D5D291*/
+	background-image: url(../images/fondoTab.jpg); 
+    background-repeat: repeat-x;
+}
+
+.AltRow th2 { 
+	font-size: 70%; 
+	font-weight: normal; text-align: 
+	left; vertical-align: top;
+	padding: 2px;
+	border-top: 1px solid #3d84cc; border-right: 1px solid #3d84cc;
+	background-color: #f7f8fa; color: #000000;
+	white-space: nowrap;
+	color: #000000;
+	}
+
+.proximos_pasos td { 
+	FONT-SIZE: 10pt; 
+	FONT-FAMILY: Verdana; 	
+	PADDING-RIGHT: 2px; 
+	PADDING-LEFT: 2px; 
+	PADDING-BOTTOM: 3px; 
+	PADDING-TOP: 3px;
+	border-top: 1px solid #3d84cc; 
+	border-right: 1px solid #3d84cc;
+	border-left: 1px solid #3d84cc;
+	border-bottom: 1px solid #3d84cc;
+	vertical-align: top;	
+	color: navy;
+	FONT-WEIGHT: bold; 	
+	background-color:#3767b6; 
+	/*background-image: url(../images/titulo.gif); */
+	}
+
+	
+.eventos_titulo td { 
+	FONT-SIZE: 9pt; 
+	FONT-FAMILY: Verdana; 	
+	PADDING-RIGHT: 1px; 
+	PADDING-LEFT: 1px; 
+	PADDING-BOTTOM: 1px; 
+	PADDING-TOP: 1px;
+	border-top: 1px solid #b7c7df; 
+	border-right: 1px solid #b7c7df;
+	border-left: 1px solid #b7c7df;
+	border-bottom: 1px solid #b7c7df;
+	vertical-align: top;
+	background-color:#b7c7df; 
+	color: navy;
+	FONT-WEIGHT: bold; 
+	}
+.eventos2 td { 
+	FONT-SIZE: 8pt; 
+	FONT-FAMILY: Verdana; 	
+	PADDING-RIGHT: 1px; 
+	PADDING-LEFT: 1px; 
+	PADDING-BOTTOM: 1px; 
+	PADDING-TOP: 1px;
+	border-top: 1px solid #3d84cc; 
+	border-right: 1px solid #3d84cc;
+	border-left: 1px solid #3d84cc;
+	border-bottom: 1px solid #3d84cc;
+	vertical-align: top;
+	background-color: #e6eff7; 
+	color: navy;
+	FONT-WEIGHT: bold; 
+	}
+.eventos { 	
+	padding-right: 1px;
+	padding-left: 1px;
+	padding-bottom: 1px;
+	padding-top: 1px;
+	border-top: 1px solid #3d84cc; 
+	border-right: 1px solid #3d84cc;
+	border-left: 1px solid #3d84cc;
+	border-bottom: 1px solid #3d84cc;
+	/*vertical-align: top;*/
+	background-color: #e6eff7; 
+	color: navy;
+	font-size: 10px;
+	FONT-WEIGHT: bold; 
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+
+.fila_consulta  td{ 	
+	padding-right: 1px;
+	padding-left: 1px;
+	padding-bottom: 1px;
+	padding-top: 1px;
+	border-top: 1px solid #3d84cc; 
+	border-right: 1px solid #3d84cc;
+	border-left: 1px solid #3d84cc;
+	border-bottom: 1px solid #3d84cc;
+	vertical-align: top;
+	/*background-color: #e6eff7; */
+	color: navy;
+	font-size: 10px;
+	FONT-WEIGHT: bold; 
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+.mensaje { 	
+	padding-right: 1px;
+	padding-left: 1px;
+	padding-bottom: 1px;
+	padding-top: 1px;
+	border-top: 1px solid #3d84cc; 
+	border-right: 1px solid #3d84cc;
+	border-left: 1px solid #3d84cc;
+	border-bottom: 1px solid #3d84cc;
+	vertical-align: top;
+	/*background-color: #e6eff7; */
+	color: navy;
+	font-size: 14px;
+	FONT-WEIGHT: bold; 
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+}
+.evento_inactivo
+{
+	border-right: white 1px solid;
+	padding-right: 1px;
+	padding-left: 1px;
+	padding-bottom: 1px;
+	padding-top: 1px;
+	border-top: white 1px solid;
+	border-left: white 1px solid;
+	border-bottom: white 1px solid;
+	font-weight: bold;		
+	color: #ffffff;		
+	font-size: 10px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;	
+	background-color: darkgray; /* darkgray;	*/
+}
+.eventos a:link
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: navy;
+	text-decoration: none;
+}
+.eventos a:visited
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: navy;
+	text-decoration: none;
+}
+.eventos a:active
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: navy;
+	text-decoration: none;
+}
+.eventos a:hover
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: red;
+	text-decoration: none;
+}
+
+
+.evento_inactivo a:link
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #696969;
+	text-decoration: none;
+}
+.evento_inactivo a:visited
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #696969;
+	text-decoration: none;
+}
+.evento_inactivo a:active
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #696969;
+	text-decoration: none;
+}
+.evento_inactivo a:hover
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-decoration: none;
+}
+.Row th { 
+	font-size: 70%; font-weight: normal; text-align: left; vertical-align: top;
+	padding: 2px;
+	border-top: 1px solid #3d84cc; border-right: 1px solid #3d84cc;
+	background-color: #f7f8fa; color: #000000;
+	white-space: nowrap;
+	color: #000000;
+	}
+.Row td { 
+	FONT-SIZE: 10pt; 
+	padding: 2px;
+	border-top: 1px solid #3d84cc; 
+	border-right: 1px solid #3d84cc;
+	vertical-align: top;
+	background-color: #f7f8fa; 
+	color: #000000;
+}
+.Record { 
+	border-left: 1px solid #3d84cc; border-bottom: 1px solid #3d84cc;
+	width: 100%;
+	}
+
+.tab_activo
+{
+	PADDING-RIGHT: 10px; 
+	PADDING-LEFT: 10px; 
+	PADDING-BOTTOM: 3px; 
+	PADDING-TOP: 3px; 
+	FONT-WEIGHT: bold; 
+	FONT-SIZE: 10pt; 	
+	COLOR: white; 	
+	FONT-FAMILY: Verdana; 
+	BACKGROUND-COLOR: #3767b6; /* #5991bb  #78ABDE #bbddff #D5D291*/
+	cursor: hand;
+}
+
+.link_activo
+{
+	FONT-WEIGHT: bold; 
+	FONT-SIZE: 9pt; 	
+	COLOR: navy; 	
+	FONT-FAMILY: Verdana; 	
+	cursor: hand;
+}
+.tab_activo a:link
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #ffffff;
+	text-decoration: none;
+}
+.tab_activo a:visited
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #ffffff;
+	text-decoration: none;
+}
+.tab_activo a:active
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #ffffff;
+	text-decoration: none;
+}
+.tab_activo a:hover
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #ffffff;
+	text-decoration: none;
+}
+
+.link_consulta a:link
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: blue;
+	text-decoration: none;
+}
+.link_consulta a:visited
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: blue;
+	text-decoration: none;
+}
+.link_consulta a:active
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: blue;
+	text-decoration: none;
+}
+.link_consulta a:hover
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: red;
+	text-decoration: none;
+}
+
+.tab_inactivo
+{
+	border-right: white 1px solid;
+	padding-right: 10px;
+	padding-left: 10px;
+	padding-bottom: 3px;
+	padding-top: 3px;
+	border-top: white 1px solid;
+	font-weight: bold;
+	font-size: 10px;
+	border-left: white 1px solid;
+	color: #ffffff;	
+	border-bottom: white 1px solid;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	background-color: darkgray;	
+}
+.tab_inactivo a:link
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #696969;
+	text-decoration: none;
+}
+.tab_inactivo a:visited
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #696969;
+	text-decoration: none;
+}
+.tab_inactivo a:active
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #696969;
+	text-decoration: none;
+}
+.tab_inactivo a:hover
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: #FFFFFF;
+	text-decoration: none;
+}
+.PanelGroupBody {
+	BORDER-RIGHT: 1px solid #336699 /*#98d0ff 2px solid*/; 
+	BACKGROUND-POSITION: left bottom; 
+	BORDER-TOP: 1px solid #336699 /*#98d0ff 2px solid*/; 
+	PADDING-LEFT: 1px; 
+	FONT-WEIGHT: bold; 
+	FONT-SIZE: 10pt; 
+	PADDING-BOTTOM: 2px; 
+	BORDER-LEFT: 1px solid #336699/*#98d0ff 2px solid*/; 
+	PADDING-TOP: 2px; 
+	BORDER-BOTTOM: 1px solid #000000 /*#98d0ff 2px solid*/; 
+	BACKGROUND-REPEAT: no-repeat; 
+	background-image: url(../images/fondoTab.jpg); 
+    background-repeat: repeat-x; 
+	/*FONT-FAMILY: Arial; */
+	BACKGROUND-COLOR: #edecd1 /*#cceeff*/
+}
+
+.TablaTitulos
+{
+	FONT-WEIGHT: bold;
+    FONT-SIZE: 7.5pt; /*   10pt; */
+	COLOR: #003399; 
+	FONT-FAMILY: Verdana; 
+	TEXT-DECORATION: none;
+	BORDER-RIGHT: #95b7f3 1px solid; 
+	BORDER-TOP: #95b7f3 1px solid; 
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 
+	BORDER-LEFT: #95b7f3 1px solid; 
+	BORDER-BOTTOM: #95b7f3 1px solid; 
+	BACKGROUND-REPEAT: repeat-x; 
+	BACKGROUND-COLOR: #9ebff6;
+	border-color :#95b7f3
+}
+.TablaFilas
+{
+	FONT-SIZE: 11px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+	FONT-WEIGHT: bold;
+	text-transform:uppercase;
+	
+}
+.TablaFilasGrid
+{	
+	BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 9px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;
+    FONT-WEIGHT: bold;
+    COLOR: navy;
+    text-transform:uppercase;
+}
+TABLE.titulos {
+	BORDER-RIGHT: #95b7f3 1px solid; 
+	BORDER-TOP: #95b7f3 1px solid; 
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 
+	BORDER-LEFT: #95b7f3 1px solid; 
+	BORDER-BOTTOM: #95b7f3 1px solid; 
+	BACKGROUND-REPEAT: repeat-x; 
+	BACKGROUND-COLOR: #9ebff6;
+	border-color :#95b7f3
+}
+
+.clsTxtFlat
+{
+    FONT-SIZE: 10px;
+    /*FONT-WEIGHT:bold;*/
+    /*COLOR: #000000;*/
+    background-color: #ffffff;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+	border: #999999 1px solid;	
+	padding: 2px;
+	line-height: 15px;
+	height: 19px;
+}
+.clsTxtFlatHora
+{
+    FONT-SIZE: 10px;
+    /*FONT-WEIGHT:bold;*/
+    /*COLOR: #000000;*/
+    background-color: #ffffff;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+	/*border: #999999 0px solid;	*/
+	border: 0px;
+	padding: 2px;
+	line-height: 15px;
+	height: 19px;
+}
+
+.clsBtnFlat
+{
+	border: #999999 1px solid;
+	padding: 4px;	
+	font-size: 11px;
+	background: #ececec;
+	color: #336699;
+	line-height: 10px;/*0.7em;*/
+	font-family: Verdana, Sans-Serif;
+	font-weight: bold;
+	text-align: center;
+	cursor: hand;
+	margin-right: 4px;
+	text-decoration:none;
+}
+.clsBtnFlatPopup
+{
+	border: #999999 1px solid;
+	background: #ececec;
+	font-size: 12.5px;
+	text-align: center;
+	font-weight: bold;
+	cursor: hand;	
+}
+
+.clsNormalOpcion
+{
+    FONT-SIZE: 10pt;
+    CURSOR: default;
+    COLOR: #2625a7;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.clsNormalNegrita
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 10pt;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.clsDirectorioSeleccionado
+{
+    FONT-SIZE: 10pt;
+    COLOR: white;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #303094;
+    TEXT-DECORATION: none
+}
+.clsDirectorioNoSeleccionado
+{
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: white
+}
+.clsNormalLink
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10pt;
+    CURSOR: hand;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.clsSobreLink
+{
+    FONT-SIZE: 10pt;
+    CURSOR: hand;
+    COLOR: darkblue;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: underline
+}
+TR.clsSobrePregunta
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 10pt;
+    CURSOR: hand;
+    COLOR: darkblue;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #dbe9f5;
+    TEXT-DECORATION: none
+}
+TR.clsFueraPregunta
+{
+    FONT-SIZE: 10pt;
+    CURSOR: default;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #ffffff;
+    TEXT-DECORATION: none
+}
+.clsMenu
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 7pt;
+    COLOR: #2625a7;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.clsMenuOver
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 7pt;
+    COLOR: green;
+    FONT-FAMILY: TheSansCorrespondence;
+    TEXT-DECORATION: none
+}
+.clsArchivo
+{
+    FONT-SIZE: 8pt;
+    COLOR: black;
+    FONT-FAMILY: TheSansCorrespondence
+}
+.clsNormalMsj
+{
+    FONT-SIZE: 13pt;
+    COLOR: #ffffff;
+    FONT-FAMILY: TheSansCorrespondence
+}
+.clsNormalLinkSeleccionado
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10pt;
+    COLOR: white;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #303094;
+    TEXT-DECORATION: none
+}
+.clsNormalItalica
+{
+    FONT-SIZE: 10pt;
+    COLOR: #303094;
+    FONT-STYLE: italic;
+    FONT-FAMILY: TheSansCorrespondence
+}
+.clsNormalRegistroSeleccionado
+{
+    FONT-WEIGHT: bolder;
+    FONT-SIZE: 10pt;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #dbe9f5;
+    TEXT-DECORATION: none
+}
+TD.clsDocumentoNoSeleccionado
+{
+    FONT-SIZE: 10pt;
+    COLOR: #303094;
+    FONT-FAMILY: TheSansCorrespondence
+}
+TD.clsDocumentoSeleccionado
+{
+    FONT-SIZE: 10pt;
+    COLOR: white;
+    FONT-FAMILY: TheSansCorrespondence;
+    BACKGROUND-COLOR: #303094
+}
+TD.clsDocumentoSeleccionado A
+{
+    COLOR: white;
+    FONT-FAMILY: TheSansCorrespondence
+}
+.clsArial10
+{
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsSobrePLantilla
+{
+    FONT-SIZE: 10pt;
+    CURSOR: hand;
+    COLOR: darkblue;
+    FONT-FAMILY: 'Arial Narrow';
+    TEXT-DECORATION: underline
+}
+
+.clsCourier10
+{
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsCourier10B
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsArial12
+{
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.ClsArial08
+{
+    FONT-SIZE: 8pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.ClsArial08S
+{
+    FONT-SIZE: 8pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow';
+    TEXT-DECORATION: line-through
+}
+.clsArial18
+{
+    FONT-SIZE: 18pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.ClsNormal_1
+{
+    FONT-SIZE: 7pt;
+    COLOR: navy;
+    FONT-FAMILY: ' TheSansCorrespondence'
+}
+.clsArial10b
+{
+    FONT-SIZE: 10pt;
+    COLOR: white;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsArial10r
+{
+    FONT-SIZE: 10pt;
+    COLOR: #ff0000;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsArial10v
+{
+    FONT-SIZE: 10pt;
+    COLOR: #000080;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsArial10a
+{
+    FONT-SIZE: 10pt;
+    COLOR: #1f3c86;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsArial12b
+{
+    FONT-SIZE: 12pt;
+    COLOR: white;
+    FONT-FAMILY: 'Arial Narrow'
+}
+
+.clsArial13b
+{
+    FONT-SIZE: 13pt;
+    COLOR: white;
+    FONT-FAMILY: 'Arial Narrow'
+}
+.clsCabCliente
+{
+    FONT-SIZE: 11pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow';
+    BACKGROUND-COLOR: silver
+}
+.SaludoIngreso
+{
+    FONT-SIZE: 13px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.MenuOpciones
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 10px;
+    COLOR: white;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none
+}
+.TituloConsulta
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 14px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial12BldB
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 12px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial12B
+{
+    FONT-SIZE: 12px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+	FONT-WEIGHT: bold;
+}
+.Arial10B
+{
+    FONT-SIZE: 11px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+	FONT-WEIGHT: bold;
+}
+.Arial9B
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+	FONT-WEIGHT: bold;
+}
+
+.Arial10BMensaje
+{
+    FONT-SIZE: 12px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;    
+    TEXT-ALIGN: justify
+}
+.Arial10
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    font-family: Arial, Helvetica, sans-serif;
+    TEXT-DECORATION: none;	
+	FONT-WEIGHT: bold;
+}
+.Arial10BRed
+{
+    FONT-SIZE: 11px;
+    COLOR: red;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none;
+	FONT-WEIGHT: bold;
+}
+.Arial12BV
+{
+    FONT-SIZE: 11px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none
+}
+.Arial13B
+{
+    FONT-SIZE: 13px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial14B
+{
+    FONT-SIZE: 14px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial15B
+{
+    FONT-SIZE: 15px;
+    COLOR: navy;
+    FONT-FAMILY: "Ari
+.ArialFrm
+{
+    FONT-SIZE: 11px;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+ONT-FAMILY: Arial";
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+ONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial13W
+{
+    FONT-SIZE: 13px;
+    COLOR: white;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial11B
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial11BV
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;    
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none
+}
+
+.Arial12BVTelefono
+{
+    FONT-SIZE: 11px;
+    COLOR: navy;    
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none
+}
+.TituloOpciones
+{
+    FONT-SIZE: 20px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none
+}
+
+.Arial12BV
+{
+    FONT-SIZE: 12px;
+    COLOR: black;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none
+}
+.Arial11BVNegrita
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+    FONT-WEIGHT:bold
+}
+.Arial11BV1
+{
+	font-size: 10px;
+	color: navy;
+	font-family: Verdana;
+	text-decoration: none;
+}
+.Arial9B
+{
+    FONT-SIZE: 9px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Resaltado
+{
+    BACKGROUND-COLOR: #00007b
+}
+.Resaltado
+{
+    BACKGROUND-COLOR: #00007b
+}
+.ResultadoRes
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #d0d8f0;
+    TEXT-DECORATION: none
+}
+.ArialFrm
+{
+    FONT-SIZE: 11px;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.Arial11Link
+{
+    FONT-SIZE: 11px;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.login01
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 11px;
+    COLOR: #001b78;
+    FONT-FAMILY: Verdana
+}
+
+INPUT.TituloNroSEC
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 15px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;    
+	FONT-WEIGHT: bold;
+    BACKGROUND-COLOR: #e3efff /*#bfbee9*/    
+}
+
+INPUT.clsInputDisable
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 10px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;    
+	FONT-WEIGHT: bold;
+    BACKGROUND-COLOR: #e3efff /*#bfbee9*/    
+}
+INPUT.clsInputDisableB
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 11px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #bfbee9;
+    text-transform:uppercase;
+}
+INPUT.clsInputEnableB
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 10px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;    
+}
+
+INPUT.clsInputEnable
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 11px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;
+}
+.clsSoloLectura
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 10px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;    
+	FONT-WEIGHT: bold;
+    BACKGROUND-COLOR: #e3efff /*#bfbee9*/    
+}
+INPUT.clsInputEnableNroSEC
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 15px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial
+}
+.clsLblTituloNroSEC
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 15px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial
+}
+.clsLblTitulo
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #bfbee9
+    text-transform:uppercase;
+}
+
+SELECT.clsSelectEnable0
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 9px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 150px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnableC
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 190px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnableD
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 160px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable2
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 100px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable2h
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    VISIBILITY: hidden;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 100px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable3
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 500px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable4
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 400px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable4h
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    VISIBILITY: hidden;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 400px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable5
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 200px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectEnable6
+{
+    BORDER-RIGHT: black 1px solid;
+    BORDER-TOP: black 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: black 1px solid;
+    WIDTH: 225px;
+    BORDER-BOTTOM: black 1px solid;
+    FONT-FAMILY: Arial
+}
+TEXTAREA.clsTextAreaEnable
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 11px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial
+}
+SELECT.clsSelectDisable
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #bfbee9
+}
+SELECT.clsSelectDisable4
+{
+    BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 10px;
+    TEXT-TRANSFORM: uppercase;
+    BORDER-LEFT: #bfbee9 1px solid;
+    WIDTH: 400px;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #bfbee9
+}
+DIV.frame
+{
+    SCROLLBAR-FACE-COLOR: #bfbee9;
+    SCROLLBAR-HIGHLIGHT-COLOR: #f4d1a7;
+    SCROLLBAR-SHADOW-COLOR: #c67718;
+    SCROLLBAR-DLIGHT-COLOR: #bfbee9;
+    SCROLLBAR-ARROW-COLOR: #ffffff;
+    SCROLLBAR-TRACK-COLOR: #efefef;
+    SCROLLBAR-DARKSHADOW-COLOR: #bfbee9
+}
+DIV.frame2
+{
+    SCROLLBAR-FACE-COLOR: #dbe0f1;
+    SCROLLBAR-HIGHLIGHT-COLOR: #b1c1ff;
+    SCROLLBAR-SHADOW-COLOR: #9ba9d8;
+    SCROLLBAR-DLIGHT-COLOR: #ffffff;
+    SCROLLBAR-ARROW-COLOR: #3f56a1;
+    SCROLLBAR-TRACK-COLOR: #eaedf7;
+    SCROLLBAR-DARKSHADOW-COLOR: #657bc3;
+    SCROLLBAR-BASE-COLOR: #dbe0f1
+}
+.colorRojo
+{
+    COLOR: red
+}
+.colorVerde
+{
+    COLOR: green
+}
+.colorNegro
+{
+    COLOR: black
+}
+.colorAzul
+{
+    COLOR: darkblue
+}
+.colorNaranja
+{
+    COLOR: orange
+}
+.colorMorado
+{
+    COLOR: purple
+}
+BODY.barra
+{
+    SCROLLBAR-FACE-COLOR: #ffffff;
+    SCROLLBAR-HIGHLIGHT-COLOR: #000000;
+    SCROLLBAR-SHADOW-COLOR: #000000;
+    SCROLLBAR-DLIGHT-COLOR: #ffffff;
+    SCROLLBAR-ARROW-COLOR: #cc0000;
+    SCROLLBAR-TRACK-COLOR: #ecf0f9;
+    SCROLLBAR-DARKSHADOW-COLOR: #ffffff;
+    SCROLLBAR-BASE-COLOR: #ffffff
+}
+.Arial14B
+{
+    FONT-SIZE: 14px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.clsCourier10P
+{
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: 'Arial Narrow'
+}
+DIV.clsGridHeader
+{
+    OVERFLOW: hidden
+}
+DIV.clsGridHeader TABLE
+{
+    PADDING-RIGHT: 1px;
+    PADDING-LEFT: 1px;
+    PADDING-BOTTOM: 1px;
+    PADDING-TOP: 1px;
+    POSITION: relative;
+    BORDER-COLLAPSE: separate;
+    CELL-SPACING: 1px
+}
+DIV.clsGridHeader TABLE TR
+{
+    FONT-SIZE: 9px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+DIV.clsGridHeader TABLE TR TD
+{
+    BORDER-RIGHT: #999999 1px solid;
+    BORDER-TOP: #999999 1px solid;
+    BORDER-LEFT: #999999 1px solid;
+    BORDER-BOTTOM: #999999 1px solid
+}
+DIV.clsGridRow
+{
+    OVERFLOW: auto;
+    SCROLLBAR-FACE-COLOR: #ffffff;
+    SCROLLBAR-HIGHLIGHT-COLOR: #000000;
+    SCROLLBAR-SHADOW-COLOR: #000000;
+    SCROLLBAR-DLIGHT-COLOR: #ffffff;
+    SCROLLBAR-ARROW-COLOR: #cc0000;
+    SCROLLBAR-TRACK-COLOR: #ecf0f9;
+    SCROLLBAR-DARKSHADOW-COLOR: #ffffff;
+    SCROLLBAR-BASE-COLOR: #ffffff
+}
+DIV.clsGridRow TABLE
+{
+    PADDING-RIGHT: 1px;
+    PADDING-LEFT: 1px;
+    PADDING-BOTTOM: 1px;
+    PADDING-TOP: 1px;
+    POSITION: relative;
+    BORDER-COLLAPSE: separate;
+    CELL-SPACING: 1px
+}
+DIV.clsGridRow TABLE TR
+{
+    FONT-SIZE: 9px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #ecf0f9;
+    TEXT-DECORATION: none
+}
+DIV.clsGridRowLevel2
+{
+    OVERFLOW: auto
+}
+DIV.clsGridRowLevel2 TABLE
+{
+    PADDING-RIGHT: 1px;
+    PADDING-LEFT: 1px;
+    PADDING-BOTTOM: 1px;
+    PADDING-TOP: 1px;
+    POSITION: relative;
+    BORDER-COLLAPSE: separate;
+    CELL-SPACING: 1px
+}
+DIV.clsGridRowLevel2 TABLE TR
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #e8e9ea;
+    TEXT-DECORATION: none
+}
+.TituloRConsulta
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 14px;
+    COLOR: #ff0000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.BotonOptm
+{
+    BORDER-RIGHT: #000080 1px solid;
+    BORDER-TOP: #000080 1px solid;
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 11px;
+    BORDER-LEFT: #000080 1px solid;
+    CURSOR: hand;
+    COLOR: #000080;
+    BORDER-BOTTOM: #000080 1px solid;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #bbcaeb;
+    TEXT-ALIGN: center
+}
+.Arial12BR
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 12px;
+    COLOR: #ff0000;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.tabla_borde
+{
+    BORDER-RIGHT: #336699 1px solid;
+    BORDER-TOP: #336699 1px solid;
+    FONT-SIZE: 12px;
+    BORDER-LEFT: #336699 1px solid;
+    COLOR: #ff0000;
+    BORDER-BOTTOM: #336699 1px solid;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.tabla_interna_borde2
+{
+    BORDER-RIGHT: #999999 1px solid;
+    BORDER-TOP: #999999 1px solid;
+    FONT-SIZE: 12px;
+    BORDER-LEFT: #999999 1px solid;
+    COLOR: navy;
+    BORDER-BOTTOM: #999999 1px solid;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.tabla_interna_borde1
+{
+    BORDER-RIGHT: #ffffff 1px solid;
+    BORDER-TOP: #ffffff 1px solid;
+    FONT-SIZE: 12px;
+    BORDER-LEFT: #ffffff 1px solid;
+    COLOR: navy;
+    BORDER-BOTTOM: #ffffff 1px solid;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+DIV.clsGridRow TABLE TR.clsRowOn
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #e9ebee;
+    TEXT-DECORATION: none
+}
+DIV.clsGridRow TABLE TR.clsRowOff
+{
+    FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    BACKGROUND-COLOR: #dddee2;
+    TEXT-DECORATION: none
+}
+
+/* NUEVAS CLASES */
+.RowEven
+{
+	background-color: #dddee2;
+}
+.RowOdd
+{
+	background-color: #e9ebee;
+}
+.ColumnHeader
+{
+	border : 1px solid #999999;
+}
+.divGrilla{
+BORDER-RIGHT:1px;
+BORDER-TOP:1px;
+OVERFLOW-Y:scroll;
+OVERFLOW-X:scroll;
+BORDER-LEFT:1px;
+WIDTH:100%;
+BORDER-BOTTOM:1px;
+HEIGHT:100%;
+TEXT-ALIGN:center}
+.txtIco {
+padding-left:0px; 
+padding-bottom:6px; 
+font-family:arial,verdana; 
+font-size:11px; 
+font-weight:bold; 
+color:white; 
+text-decoration:none; 
+padding-top:6px 
+}
+.BotonResaltado
+{
+	
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;
+	border-left: #95b7f3 1px solid;
+	cursor: hand;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	text-align: center;
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 	
+	border-color :#95b7f3
+	
+}
+.Boton
+{
+	border: 1px solid #95b7f3;
+    font-weight: bold;
+	font-size: 10px;
+	cursor: hand;
+	color: #003399;
+	font-family: Verdana;
+	background-color: white;
+	text-align: center;
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x;
+	background-color: #e9f2fe;
+    }
+.BotonOut
+{
+	PADDING-LEFT:4px;
+	PADDING-RIGHT:4px;
+	CURSOR:hand;
+	color: #003399;
+	border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	border-bottom: #95b7f3 1px solid;
+	border-left: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;
+	font-family: Verdana;
+	BACKGROUND-REPEAT: repeat-x; 
+	background-color: #95b7f3;
+	TEXT-DECORATION: none;
+	
+	}
+table.Header_pagina
+{
+
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 11px;
+	border-left: #95b7f3 1px solid;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	text-align: center;
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 	
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 	
+	border-color :#95b7f3	
+}
+table.Header
+{
+
+	border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	border-left: #95b7f3 1px solid;
+	border-bottom: #95b7f3 1px solid;
+	
+	font-weight: bold;
+	font-size: 11px;
+	
+	color: #003399;
+	
+	font-family: Verdana;
+	background-color: white;
+	text-align: center;
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 	
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 	
+	border-color :#95b7f3
+}
+table.Contenido
+{
+	
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;
+	border-left: #95b7f3 1px solid;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+	border-color :#95b7f3
+}
+td.Header
+{	
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 11px;
+	border-left: #95b7f3 1px solid;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	/*text-align: center;*/
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 
+	BACKGROUND-IMAGE: url(../images/toolgrad.gif); 	
+	border-color :#95b7f3	
+}
+td.HeaderCentral
+{	
+    /*border-right: #95b7f3 1px solid;*/
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 11px;
+	border-left: #95b7f3 1px solid;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	/*text-align: center;*/
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 
+	height:16px;	
+	BACKGROUND-IMAGE: url(../images/toolgrad_largo.gif); 
+	border-color :#95b7f3	
+}
+td.HeaderCentral2
+{	
+    /*border-right: #95b7f3 1px solid;*/
+	border-top: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 11px;
+	/*border-left: #95b7f3 1px solid;*/
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	/*text-align: center;*/
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 
+	height:25px;	
+	BACKGROUND-IMAGE: url(../images/toolgrad_largo.gif); 
+	border-color :#95b7f3	
+}
+td.Contenido
+{   
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;	
+	font-weight: bold;
+	font-size: 10px;
+	border-left: #95b7f3 1px solid;
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+	border-color :#95b7f3
+}
+
+td.ContenidoCentral
+{   
+    /*border-right: #95b7f3 1px solid;*/
+	border-top: #95b7f3 1px solid;
+	border-left: #95b7f3 1px solid;
+	border-bottom: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;	
+	color: #003399;	
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+	border-color :#95b7f3
+}
+
+td.ContenidoCerradoLeft
+{   
+    /*border-right: #95b7f3 1px solid;*/
+	/*border-top: #95b7f3 1px solid;*/
+	border-left: #95b7f3 1px solid;
+	border-bottom: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;	
+	color: #003399;	
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+	border-color :#95b7f3
+}
+td.ContenidoCerradoRight
+{   
+    border-right: #95b7f3 1px solid;
+	/*border-top: #95b7f3 1px solid;*/
+	border-left: #95b7f3 1px solid;
+	border-bottom: #95b7f3 1px solid;
+	font-weight: bold;
+	font-size: 10px;	
+	color: #003399;	
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+	border-color :#95b7f3
+}
+div.dimmer 
+{
+	visibility: hidden;
+	/*position:static;*/
+	position:absolute;
+	left:0px;
+	top:0px;
+	font-family:verdana;
+	font-weight:bold;
+	padding:40px;
+	/*background-image:url(images/honey.png);*/
+	background-image:url(images/gray.png);	
+	/* ieWin only stuff */
+	_background-image:none;	
+	_filter:progid:DXImageTransform.Microsoft.AlphaImageLoader(enabled=true, sizingMethod=scale src='images/gray.png',sizingMethod='fit');
+}
+
+
+div.dimming {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	font-style: normal;
+	background-color: #ffffff;
+	position:absolute;
+	/* set z-index higher than possible */
+	z-index:10000;
+	visibility: hidden;	
+	border-style: solid;
+	border-color: #999999;
+	border-width: 1px;
+}
+
+table.floatingHeader
+{
+	background-color: #0000ff;
+	color:#ffffff;
+}
+.LinkGrid 
+{	
+	FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Verdana;
+    text-decoration:underline;
+    color:blue;	 
+}
+.LinkGrid a:visited
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;	
+	text-decoration: none;
+	color:blue;
+	text-decoration:underline;
+}
+.LinkGrid a:link
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color:blue;	 
+	text-decoration: none;
+	text-decoration:underline;
+}
+.LinkGrid a:hover
+{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: bold;
+	color: red;
+	text-decoration: none;
+}
+
+.FilaResaltada
+{
+    border-right: #95b7f3 1px solid;
+	border-top: #95b7f3 1px solid;
+/*	font-weight: bold;*/
+	font-size: 10px;
+	border-left: #95b7f3 1px solid;	
+	color: #003399;
+	border-bottom: #95b7f3 1px solid;
+	font-family: Verdana;
+	background-color: white;
+	text-align: center;
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 	
+	border-color :#95b7f3;
+	background-color:#9ebff6;
+	
+}
+.DatosCelda
+{
+	border-right: #9ebff6 1px solid;
+	border-top: #9ebff6 1px solid;
+	font-weight: bold;
+	font-size: 10px;
+	border-left: #9ebff6 1px solid;	
+	color: #003399;
+	border-bottom: #9ebff6 1px solid;
+	font-family: Verdana;
+	background-color: white;	
+	TEXT-DECORATION: none;
+	BACKGROUND-REPEAT: repeat-x; 	
+	border-color :#95b7f3;
+	/*background-color:#9ebff6;*/
+}
+
+.Estilo_TOTAL_BLOQUEO
+{
+	FONT-SIZE: 12px;
+    COLOR: #003399;
+    FONT-FAMILY: Verdana;
+    TEXT-DECORATION: none;
+    FONT-WEIGHT:bold;     
+}
+.marco_top { 	
+	
+	PADDING-RIGHT: 1px; 
+	PADDING-LEFT: 1px; 
+	PADDING-BOTTOM: 1px; 
+	PADDING-TOP: 1px;
+	border-top: 1px solid #3d84cc; 
+	border-right: 1px solid #3d84cc;
+	border-left: 1px solid #3d84cc;
+	border-bottom: 1px solid #3d84cc;
+	vertical-align: top;	
+	color: navy;
+	FONT-WEIGHT: bold; 
+	}
+.styleTop1 
+{	font-size: 21px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #3767b6;
+}
+.styleTop2
+{	font-size: 12px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	color: #3767b6;
+}
+.panelNormal {
+	BACKGROUND-POSITION: 50% bottom;  
+	BACKGROUND-REPEAT: repeat-x; 
+	BACKGROUND-COLOR: #ffffff;
+	FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+.panelOver {
+	BACKGROUND-POSITION: 50% bottom; 
+	BACKGROUND-REPEAT: repeat-x; 
+	BACKGROUND-COLOR: #e3efff;
+	FONT-SIZE: 10px;
+    COLOR: navy;
+    FONT-FAMILY: Arial;
+    TEXT-DECORATION: none
+}
+
+.inputTextArea
+{    
+	
+	BORDER-RIGHT: #bfbee9 1px solid;
+    BORDER-TOP: #bfbee9 1px solid;
+    FONT-SIZE: 10px;
+    BORDER-LEFT: #bfbee9 1px solid;
+    BORDER-BOTTOM: #bfbee9 1px solid;
+    FONT-FAMILY: Arial
+}
+
+.textoNoAutorizado 
+{
+    font-size: 22px;
+    color: #FF0000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold
+}
+
+/*Textbox Watermark*/
+
+.unwatermarked 
+{
+	height:20px;
+	width:100px;
+}
+
+.watermarked {
+	height:20px;
+	width:100px;
+	padding:2px 0 0 2px;
+	border:1px solid #BEBEBE;
+	background-color:#F0F8FF;
+	color:gray;
+}
+
+.validatorCalloutHighlight
+{
+    background-color:Highlight;
+}
